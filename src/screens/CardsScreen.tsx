@@ -37,7 +37,7 @@ export function CardsScreen() {
               <div className="t">{p.first.bank} {p.first.name}</div>
               <div className="s">
                 {p.first.status ? <span style={{ color: '#ffb79f' }}>{p.first.status} · </span> : null}Hoàn đến {fmtRate(p.maxRate)}
-                {p.cards.length > 1 ? ` · ${p.cards.length} bậc chi tiêu` : ''}
+                {p.cards.length > 1 ? ` · ${p.cards.length} bậc` : ''}
               </div>
             </div>
             {ownedProducts.has(p.product) && <span className="badge">Trong ví</span>}

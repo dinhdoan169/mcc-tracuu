@@ -41,3 +41,13 @@ cake_freedom,tong_ky,1.000.000,Kỳ sao kê,Tổng tiền hoàn tối đa/khách
 tpbank_evo_t1,online,500.000,Kỳ sao kê,Hoàn tối đa/KH/thẻ chính/kỳ (từ 21/10/2025)
 tpbank_evo_t2,online,500.000,Kỳ sao kê,Hoàn tối đa/KH/thẻ chính/kỳ (từ 21/10/2025)
 tpbank_evo_t3,online,500.000,Kỳ sao kê,Hoàn tối đa/KH/thẻ chính/kỳ (từ 21/10/2025)
+tcb_everyday_t1,online,700.000,Tháng dương lịch,"Tính bằng điểm U-Point (1 điểm = 1đ), tối đa mỗi khách hàng và mỗi tài khoản thẻ (gồm thẻ chính và phụ), gồm cả điểm thưởng thêm theo ngưỡng chi tiêu"
+tcb_everyday_t2,online,500.000,Tháng dương lịch,"Tính bằng điểm U-Point (1 điểm = 1đ), tối đa mỗi khách hàng và mỗi tài khoản thẻ (gồm thẻ chính và phụ), gồm cả điểm thưởng thêm theo ngưỡng chi tiêu"
+tcb_everyday_t3,online,500.000,Tháng dương lịch,"Tính bằng điểm U-Point (1 điểm = 1đ), tối đa mỗi khách hàng và mỗi tài khoản thẻ (gồm thẻ chính và phụ), gồm cả điểm thưởng thêm theo ngưỡng chi tiêu"
+vib_one_sig,tong,1.500.000,Kỳ sao kê,"Tổng điểm thưởng tối đa/kỳ (gồm cả mức 0,1%) - Chưa xác minh"
+vib_one_plat,tong,1.000.000,Kỳ sao kê,"Tổng điểm thưởng tối đa/kỳ (gồm cả mức 0,1%) - Chưa xác minh"
+vib_one_gold,tong,500.000,Kỳ sao kê,"Tổng điểm thưởng tối đa/kỳ (gồm cả mức 0,1%) - Chưa xác minh"
+vib_max_elite,tong,1.500.000,Kỳ sao kê,"Tổng điểm thưởng tối đa/kỳ (gồm cả mức 0,1%) - Chưa xác minh"
+vib_max_pro,tong,1.000.000,Kỳ sao kê,"Tổng điểm thưởng tối đa/kỳ (gồm cả mức 0,1%) - Chưa xác minh"
+vib_max_plus,tong,500.000,Kỳ sao kê,"Tổng điểm thưởng tối đa/kỳ (gồm cả mức 0,1%) - Chưa xác minh"
+vib_max_starter,tong,500.000,Kỳ sao kê,"Tổng điểm thưởng tối đa/kỳ (gồm cả mức 0,1%) - Chưa xác minh"

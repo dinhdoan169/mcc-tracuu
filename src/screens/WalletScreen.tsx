@@ -41,7 +41,7 @@ export function WalletScreen({ onboarding, onDone }: { onboarding?: boolean; onD
                 <BankLogo card={first} size={36} />
                 <button className="grow" style={{ textAlign: 'left' }} onClick={() => toggle(product)}>
                   <div className="t">{first.bank} {first.name}</div>
-                  {cards.length > 1 && <div className="s">{sel ? sel.tier : `${cards.length} bậc theo chi tiêu`}</div>}
+                  {cards.length > 1 && <div className="s">{sel ? sel.tier : `${cards.length} bậc, chọn bậc của bạn`}</div>}
                 </button>
                 <button className="round-btn" onClick={() => openCard(product)} aria-label={`Xem chi tiết ${first.bank} ${first.name}`}>
                   <Icon name="info" size={20} />
@@ -49,7 +49,7 @@ export function WalletScreen({ onboarding, onDone }: { onboarding?: boolean; onD
               </div>
               {sel && cards.length > 1 && (
                 <div style={{ padding: '0 16px 14px' }}>
-                  <div className="caption" style={{ marginBottom: 6 }}>Chi tiêu mỗi kỳ sao kê của bạn</div>
+                  <div className="caption" style={{ marginBottom: 6 }}>Bậc chi tiêu hoặc hạng thẻ của bạn</div>
                   <div className="pill-wrap">
                     {cards.map((c) => (
                       <button key={c.id} className="pill ghost" aria-pressed={c.id === sel.id} onClick={() => setTier(product, c.id)}>

@@ -39,7 +39,7 @@ export function CardSheet({ product }: { product: string }) {
 
       {cards.length > 1 && (
         <>
-          <p className="subhead" style={{ textAlign: 'center', margin: '6px 0 10px' }}>Mức hoàn tùy tổng chi tiêu mỗi kỳ sao kê</p>
+          <p className="subhead" style={{ textAlign: 'center', margin: '6px 0 10px' }}>Mức hoàn tùy bậc chi tiêu hoặc hạng thẻ</p>
           <div className="pill-row" style={{ justifyContent: 'center', flexWrap: 'wrap' }}>
             {cards.map((c) => (
               <button key={c.id} className="pill ghost" aria-pressed={c.id === card.id} onClick={() => setCardId(c.id)}>
