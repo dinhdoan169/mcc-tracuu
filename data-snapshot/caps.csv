@@ -1,0 +1,10 @@
+card_id,cap_group,cap_amount,period,note
+vcb_sig,yte_giaoduc,600.000,Kỳ sao kê,
+scb_cashback,sieuthi_dichuyen,680.000,Kỳ thông báo giao dịch,Dùng chung cho Siêu thị và Di chuyển
+uob_one,uu_dai,600.000,Kỳ sao kê tháng,"Dùng chung cho Di chuyển, Thanh toán định kỳ, Mua sắm, Bảo hiểm"
+vp_stepup_t1,online,1.500.000,Kỳ sao kê,
+vp_stepup_t1,an_uong,200.000,Kỳ sao kê,
+vp_stepup_t2,online,700.000,Kỳ sao kê,
+vp_stepup_t2,an_uong,200.000,Kỳ sao kê,
+vp_stepup_t3,online,300.000,Kỳ sao kê,
+vp_stepup_t3,an_uong,100.000,Kỳ sao kê,

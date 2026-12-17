@@ -1,0 +1,7 @@
+card_id,product_id,bank,card_name,tier,note,source
+vcb_sig,vcb_sig,Vietcombank,Visa Signature,,"Hoàn tối thiểu 100.000đ/kỳ xét (theo quý), chưa đủ thì cộng dồn sang kỳ sau, sau 12 tháng về 0. Không hoàn giao dịch nạp ví điện tử.",Thể lệ Vietcombank Visa Signature
+scb_cashback,scb_cashback,Sacombank,Visa Bạch Kim Hoàn Tiền,,"Chỉ hoàn giao dịch từ 100.000đ. Hoàn tối thiểu 10.000đ/kỳ. Không hoàn giao dịch bằng VND tại đơn vị ngoài Việt Nam (Agoda, Amazon...).",Quy định hoàn tiền Sacombank Visa Bạch Kim Hoàn Tiền
+uob_one,uob_one,UOB,One,,"Hạn mức 600.000đ/kỳ sao kê dùng chung cho 4 danh mục ưu đãi. Mức 0,3% không giới hạn.",Thể lệ UOB One
+vp_stepup_t1,vp_stepup,VPBank,StepUp,Chi tiêu từ 100 triệu/kỳ,Mức hoàn phụ thuộc tổng chi tiêu hợp lệ trong kỳ sao kê.,Thể lệ VPBank StepUp 21/11/2025 - 20/11/2026
+vp_stepup_t2,vp_stepup,VPBank,StepUp,Chi tiêu 10 đến dưới 100 triệu/kỳ,Mức hoàn phụ thuộc tổng chi tiêu hợp lệ trong kỳ sao kê.,Thể lệ VPBank StepUp 21/11/2025 - 20/11/2026
+vp_stepup_t3,vp_stepup,VPBank,StepUp,Chi tiêu dưới 10 triệu/kỳ,Mức hoàn phụ thuộc tổng chi tiêu hợp lệ trong kỳ sao kê.,Thể lệ VPBank StepUp 21/11/2025 - 20/11/2026

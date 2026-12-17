@@ -1,0 +1,100 @@
+brand_id,brand_name,category,aliases
+winmart,WinMart / WinMart+,"Siêu thị, tiện lợi","winmart, vinmart, wcm"
+bhx,Bách Hóa Xanh,"Siêu thị, tiện lợi","bhx, bach hoa xanh"
+coopmart,Co.opmart / Co.op Food,"Siêu thị, tiện lợi","coopmart, coop food, co.op, coopxtra"
+go_bigc,GO! / Big C,"Siêu thị, tiện lợi","go, big c, bigc"
+aeon,AEON,"Siêu thị, tiện lợi","aeon, aeon mall"
+lottemart,Lotte Mart,"Siêu thị, tiện lợi","lotte mart, lottemart"
+emart,Emart,"Siêu thị, tiện lợi","emart, e-mart"
+mmmega,MM Mega Market,"Siêu thị, tiện lợi","mega market, mm mega"
+tops,Tops Market,"Siêu thị, tiện lợi",tops market
+satra,Satrafoods,"Siêu thị, tiện lợi","satra, satrafoods"
+kingfood,Kingfoodmart,"Siêu thị, tiện lợi","kingfood, kingfoodmart"
+circlek,Circle K,"Siêu thị, tiện lợi","circle k, circlek"
+7eleven,7-Eleven,"Siêu thị, tiện lợi","7 eleven, 7-11, seven eleven"
+familymart,FamilyMart,"Siêu thị, tiện lợi","family mart, familymart"
+ministop,Ministop,"Siêu thị, tiện lợi",ministop
+gs25,GS25,"Siêu thị, tiện lợi",gs25
+highlands,Highlands Coffee,Ăn uống,"highlands, highland coffee"
+starbucks,Starbucks,Ăn uống,starbucks
+phuclong,Phúc Long,Ăn uống,phuc long
+katinat,Katinat,Ăn uống,katinat
+thecoffeehouse,The Coffee House,Ăn uống,"the coffee house, tch"
+phela,Phê La,Ăn uống,phe la
+trungnguyen,Trung Nguyên,Ăn uống,"trung nguyen, trung nguyen legend"
+gongcha,Gong Cha,Ăn uống,"gong cha, gongcha"
+tocotoco,TocoToco,Ăn uống,tocotoco
+kfc,KFC,Ăn uống,kfc
+mcdonalds,McDonald's,Ăn uống,"mcdonald, mcdonalds, mc donald"
+lotteria,Lotteria,Ăn uống,lotteria
+jollibee,Jollibee,Ăn uống,jollibee
+popeyes,Popeyes,Ăn uống,popeyes
+texas,Texas Chicken,Ăn uống,texas chicken
+burgerking,Burger King,Ăn uống,burger king
+pizzahut,Pizza Hut,Ăn uống,pizza hut
+dominos,Domino's Pizza,Ăn uống,"domino, dominos"
+pizza4ps,Pizza 4P's,Ăn uống,"pizza 4ps, 4p"
+gogi,Gogi House,Ăn uống,"gogi, gogi house"
+kichi,Kichi-Kichi,Ăn uống,"kichi, kichi kichi, lau bang chuyen"
+manwah,Manwah,Ăn uống,manwah
+sumo,Sumo BBQ,Ăn uống,"sumo, sumo bbq"
+isushi,iSushi,Ăn uống,isushi
+haidilao,Haidilao,Ăn uống,haidilao
+dookki,Dookki,Ăn uống,"dookki, topokki"
+longchau,Nhà thuốc Long Châu,"Nhà thuốc, y tế","long chau, fpt long chau"
+pharmacity,Pharmacity,"Nhà thuốc, y tế",pharmacity
+ankhang,Nhà thuốc An Khang,"Nhà thuốc, y tế",an khang
+vnvc,VNVC,"Nhà thuốc, y tế","vnvc, tiem chung"
+vinmec,Vinmec,"Nhà thuốc, y tế",vinmec
+tamanh,BV Tâm Anh,"Nhà thuốc, y tế",tam anh
+guardian,Guardian,"Mỹ phẩm, chăm sóc cá nhân",guardian
+watsons,Watsons,"Mỹ phẩm, chăm sóc cá nhân",watsons
+hasaki,Hasaki,"Mỹ phẩm, chăm sóc cá nhân",hasaki
+tgdd,Thế Giới Di Động,"Điện máy, điện thoại","tgdd, the gioi di dong"
+dmx,Điện Máy Xanh,"Điện máy, điện thoại","dmx, dien may xanh"
+fptshop,FPT Shop,"Điện máy, điện thoại","fpt shop, fptshop"
+cellphones,CellphoneS,"Điện máy, điện thoại","cellphones, cellphone s"
+nguyenkim,Nguyễn Kim,"Điện máy, điện thoại",nguyen kim
+uniqlo,Uniqlo,Thời trang,uniqlo
+zara,Zara,Thời trang,zara
+hm,H&M,Thời trang,"h&m, hm"
+canifa,Canifa,Thời trang,canifa
+ivymoda,IVY moda,Thời trang,ivy moda
+routine,Routine,Thời trang,routine
+bitis,Biti's,Thời trang,"bitis, biti's"
+pnj,PNJ,Trang sức,pnj
+decathlon,Decathlon,Thể thao,decathlon
+muji,Muji,Mua sắm,muji
+daiso,Daiso,Mua sắm,daiso
+miniso,Miniso,Mua sắm,miniso
+fahasa,Fahasa,Mua sắm,"fahasa, nha sach"
+shopee,Shopee,Sàn TMĐT,"shopee, shopee food"
+lazada,Lazada,Sàn TMĐT,lazada
+tiki,Tiki,Sàn TMĐT,tiki
+sendo,Sendo,Sàn TMĐT,sendo
+facebook,Facebook Ads,Dịch vụ số,"facebook, fb ads, meta"
+google,"Google (Play, One, Ads)",Dịch vụ số,"google, google play, youtube premium, google one"
+netflix,Netflix,Dịch vụ số,netflix
+spotify,Spotify,Dịch vụ số,spotify
+apple,"Apple (App Store, iCloud)",Dịch vụ số,"apple, app store, icloud, itunes"
+grab,Grab,Di chuyển,"grab, grabfood, grabcar"
+xanhsm,Xanh SM (GSM),Di chuyển,"xanh sm, gsm, taxi xanh"
+be,Be,Di chuyển,"be, becar, bebike"
+uber,Uber,Di chuyển,uber
+vietjet,Vietjet Air,Du lịch,vietjet
+vna,Vietnam Airlines,Du lịch,"vietnam airlines, vna"
+bamboo,Bamboo Airways,Du lịch,bamboo airways
+agoda,Agoda,Du lịch,agoda
+booking,Booking.com,Du lịch,"booking, booking.com"
+traveloka,Traveloka,Du lịch,traveloka
+airbnb,Airbnb,Du lịch,airbnb
+klook,Klook,Du lịch,klook
+vinpearl,Vinpearl,Du lịch,vinpearl
+cgv,CGV,Giải trí,"cgv, rap phim"
+lottecinema,Lotte Cinema,Giải trí,lotte cinema
+bhd,BHD Star,Giải trí,"bhd, bhd star"
+petrolimex,Petrolimex,Xăng dầu,"petrolimex, plx, xang dau"
+pvoil,PVOIL,Xăng dầu,"pvoil, xang dau"
+viettel,Viettel,Viễn thông,viettel
+mobifone,MobiFone,Viễn thông,mobifone
+vinaphone,VinaPhone,Viễn thông,vinaphone

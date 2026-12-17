@@ -1,0 +1,166 @@
+mcc,description
+0742,Thú y
+0763,Hợp tác xã nông nghiệp
+2012,Giao dịch qua VPBank NEO
+3000,Hãng hàng không
+4111,"Vận tải hành khách nội đô (metro, xe buýt)"
+4112,Đường sắt hành khách
+4121,"Taxi, xe công nghệ, limousine"
+4131,Xe khách liên tỉnh
+4214,"Vận chuyển hàng hóa, giao nhận"
+4511,Hãng hàng không
+4722,"Đại lý du lịch, đặt vé"
+4789,Dịch vụ vận tải khác
+4812,"Thiết bị, dịch vụ điện thoại"
+4814,Dịch vụ viễn thông
+4816,"Mạng máy tính, dịch vụ thông tin"
+4829,Chuyển tiền
+4899,"Truyền hình cáp, phát thanh"
+4900,"Điện, gas, nước"
+5013,Phụ tùng ô tô (bán buôn)
+5045,"Máy tính, thiết bị (bán buôn)"
+5047,"Thiết bị y tế, nha khoa"
+5065,Linh kiện điện tử
+5094,"Đá quý, kim loại quý, đồng hồ, trang sức"
+5111,Văn phòng phẩm (bán buôn)
+5122,Dược phẩm
+5137,Quần áo đồng phục
+5139,Giày dép (bán buôn)
+5172,Sản phẩm xăng dầu
+5192,"Sách, báo, tạp chí"
+5200,"Đồ gia dụng, vật liệu"
+5211,Vật liệu xây dựng
+5271,Đại lý nhà di động
+5309,Cửa hàng miễn thuế
+5310,Cửa hàng giảm giá
+5311,"Trung tâm thương mại, bách hóa"
+5331,Cửa hàng tạp hóa giá rẻ
+5399,Hàng hóa tổng hợp
+5411,"Siêu thị, cửa hàng tạp hóa"
+5422,"Cửa hàng thịt, hải sản"
+5441,Cửa hàng bánh kẹo
+5451,Cửa hàng sữa
+5462,Tiệm bánh
+5499,"Cửa hàng thực phẩm, tiện lợi"
+5511,Đại lý ô tô
+5521,Ô tô cũ
+5533,Phụ tùng ô tô
+5541,Trạm xăng
+5542,Cây xăng tự động
+5571,Cửa hàng xe máy
+5611,Quần áo nam
+5621,Quần áo nữ
+5631,Phụ kiện nữ
+5641,Quần áo trẻ em
+5651,Quần áo gia đình
+5655,Quần áo thể thao
+5661,Cửa hàng giày dép
+5681,Đồ lông thú
+5691,Quần áo nam nữ
+5697,"May đo, sửa quần áo"
+5698,Tóc giả
+5699,"Quần áo, phụ kiện khác"
+5712,Nội thất
+5719,Đồ trang trí nhà cửa
+5722,Đồ điện gia dụng
+5732,"Điện máy, điện tử"
+5733,Nhạc cụ
+5734,Phần mềm máy tính
+5735,Cửa hàng băng đĩa nhạc
+5811,Dịch vụ cung cấp suất ăn
+5812,Nhà hàng
+5813,"Quán bar, pub"
+5814,"Đồ ăn nhanh, cà phê"
+5815,"Nội dung số: sách, phim, nhạc"
+5816,Trò chơi điện tử (game số)
+5817,Ứng dụng số
+5818,Dịch vụ số khác
+5912,Nhà thuốc
+5921,Cửa hàng bia rượu
+5940,Xe đạp
+5941,Đồ thể thao
+5942,Nhà sách
+5943,Văn phòng phẩm
+5944,"Trang sức, đồng hồ"
+5945,"Đồ chơi, trò chơi"
+5946,Máy ảnh
+5947,"Quà tặng, lưu niệm"
+5948,"Đồ da, vali"
+5949,"Vải, đồ may"
+5960,Bảo hiểm tiếp thị trực tiếp
+5965,Bán hàng trực tiếp kết hợp
+5967,Bán hàng trực tiếp qua điện thoại
+5968,"Thanh toán định kỳ, thuê bao"
+5969,Bán hàng trực tiếp khác
+5970,"Đồ thủ công, mỹ thuật"
+5977,Mỹ phẩm
+5983,Đại lý nhiên liệu
+5992,Cửa hàng hoa
+5993,Thuốc lá
+5995,Thú cưng
+5999,Bán lẻ khác
+6010,Rút tiền mặt tại quầy
+6011,Rút tiền ATM
+6050,Giao dịch gần tiền mặt
+6051,"Gần tiền mặt, tiền mã hóa"
+6211,Chứng khoán
+6300,Bảo hiểm
+6513,"Bất động sản, cho thuê"
+6530,Chuyển tiền điện tử
+6538,"Nạp tiền, chuyển khoản"
+6540,Nạp thẻ trả trước
+7011,"Khách sạn, resort"
+7012,Căn hộ nghỉ dưỡng chia sẻ
+7230,"Tiệm tóc, làm đẹp"
+7251,Sửa giày
+7296,Cho thuê quần áo
+7297,Massage
+7298,"Spa, chăm sóc sức khỏe"
+7299,Dịch vụ cá nhân khác
+7311,Quảng cáo
+7333,"Nhiếp ảnh, thiết kế"
+7372,"Lập trình, dịch vụ máy tính"
+7399,Dịch vụ doanh nghiệp
+7512,Thuê ô tô
+7538,Sửa chữa ô tô
+7631,"Sửa đồng hồ, trang sức"
+7699,Sửa chữa khác
+7800,Xổ số nhà nước
+7801,Cá cược trực tuyến
+7802,"Đua ngựa, đua chó"
+7829,"Sản xuất, phát hành phim"
+7832,Rạp chiếu phim
+7929,"Ban nhạc, giải trí"
+7941,Thể thao chuyên nghiệp
+7991,Điểm tham quan du lịch
+7992,Sân golf công cộng
+7994,Trò chơi điện tử (arcade)
+7995,"Cá cược, đánh bạc"
+7996,Công viên giải trí
+7997,"Câu lạc bộ, phòng gym"
+7999,Giải trí khác
+8011,Bác sĩ
+8021,Nha khoa
+8031,Nắn xương
+8041,Trị liệu cột sống
+8042,Nhãn khoa
+8043,Kính mắt
+8049,Chuyên khoa chân
+8050,"Điều dưỡng, chăm sóc"
+8062,Bệnh viện
+8071,Xét nghiệm y khoa
+8099,Dịch vụ y tế khác
+8211,Trường phổ thông
+8220,"Đại học, cao đẳng"
+8241,Đào tạo từ xa
+8249,Trường nghề
+8299,"Giáo dục, đào tạo khác"
+8351,Nhà trẻ
+8398,Tổ chức từ thiện
+8999,Dịch vụ chuyên môn khác
+9311,Nộp thuế
+9399,Dịch vụ công
+9402,Bưu chính
+9406,Xổ số do chính phủ sở hữu
+9751,Siêu thị (mã đặc biệt)
+9754,"Cá cược đua ngựa, đua chó"

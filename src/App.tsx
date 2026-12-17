@@ -1,0 +1,107 @@
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { Ctx, type AppCtx, type Tab } from './context';
+import { loadDb, type Db } from './lib/data';
+import { useOwnedCards } from './lib/storage';
+import { Icon } from './components/Icon';
+import { Sheet } from './components/Sheet';
+import { SearchScreen } from './screens/SearchScreen';
+import { CardsScreen } from './screens/CardsScreen';
+import { WalletScreen } from './screens/WalletScreen';
+import { MerchantSheet } from './screens/MerchantSheet';
+import { CardSheet } from './screens/CardSheet';
+
+type SheetItem = { type: 'merchant'; key: string } | { type: 'card'; product: string };
+
+const TABS: { id: Tab; label: string; icon: string }[] = [
+  { id: 'search', label: 'Tra cứu', icon: 'search' },
+  { id: 'cards', label: 'Thẻ', icon: 'card' },
+  { id: 'wallet', label: 'Ví', icon: 'wallet' },
+];
+
+export default function App() {
+  const [db, setDb] = useState<Db | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [ownedRaw, setOwnedRaw] = useOwnedCards();
+  // Chỉ quyết định một lần lúc mở app, để việc chọn thẻ trong lúc onboarding không thoát màn hình
+  const [onboarding, setOnboarding] = useState(() => ownedRaw === null);
+  const [tab, setTab] = useState<Tab>('search');
+  const [sheets, setSheets] = useState<SheetItem[]>([]);
+
+  useEffect(() => {
+    loadDb().then(setDb).catch((e) => setError(String(e)));
+  }, []);
+
+  const push = useCallback((s: SheetItem) => setSheets((st) => [...st, s]), []);
+  const closeAll = useCallback(() => setSheets([]), []);
+  const back = useCallback(() => setSheets((st) => st.slice(0, -1)), []);
+
+  // Bỏ các thẻ không còn trong dữ liệu (ví dụ Sheet đổi card_id)
+  const owned = useMemo(
+    () => (db && ownedRaw ? ownedRaw.filter((id) => db.cardById.has(id)) : ownedRaw ?? []),
+    [db, ownedRaw],
+  );
+
+  const ctx: AppCtx | null = useMemo(() => db && {
+    db,
+    owned,
+    setOwned: (ids) => setOwnedRaw(ids),
+    openMerchant: (key) => push({ type: 'merchant', key }),
+    openCard: (product) => push({ type: 'card', product }),
+    goTab: (t) => { setSheets([]); setTab(t); window.scrollTo(0, 0); },
+  }, [db, owned, push, setOwnedRaw]);
+
+  if (error) return <Shell><div className="loading"><p>Không tải được dữ liệu. Kiểm tra mạng rồi thử lại.<br /><small>{error}</small></p></div></Shell>;
+  if (!ctx) return <Shell><div className="loading"><div><div className="spinner" />Đang tải dữ liệu…</div></div></Shell>;
+
+  // Lần đầu mở app: chọn thẻ
+  if (onboarding) {
+    return (
+      <Ctx.Provider value={ctx}>
+        <Shell>
+          <WalletScreen onboarding onDone={() => { setOwnedRaw(owned); setOnboarding(false); window.scrollTo(0, 0); }} />
+          {renderSheets()}
+        </Shell>
+      </Ctx.Provider>
+    );
+  }
+
+  return (
+    <Ctx.Provider value={ctx}>
+      <Shell>
+        {tab === 'search' && <SearchScreen />}
+        {tab === 'cards' && <CardsScreen />}
+        {tab === 'wallet' && <WalletScreen />}
+        <nav className="tabbar glass" role="tablist" aria-label="Điều hướng">
+          {TABS.map((t) => (
+            <button key={t.id} className="tab" role="tab" aria-selected={tab === t.id} aria-label={t.label}
+              onClick={() => { setTab(t.id); window.scrollTo({ top: 0 }); }}>
+              <Icon name={t.icon} /> <span>{t.label}</span>
+            </button>
+          ))}
+        </nav>
+        {renderSheets()}
+      </Shell>
+    </Ctx.Provider>
+  );
+
+  function renderSheets() {
+    if (!sheets.length) return null;
+    const top = sheets[sheets.length - 1];
+    const key = top.type === 'merchant' ? `m-${top.key}-${sheets.length}` : `c-${top.product}-${sheets.length}`;
+    return (
+      <Sheet key={key} onClose={closeAll} onBack={sheets.length > 1 ? back : undefined}
+        label={top.type === 'merchant' ? 'Chi tiết cửa hàng' : 'Chi tiết thẻ'}>
+        {top.type === 'merchant' ? <MerchantSheet entityKey={top.key} /> : <CardSheet product={top.product} />}
+      </Sheet>
+    );
+  }
+}
+
+function Shell({ children }: { children: React.ReactNode }) {
+  return (
+    <>
+      <div className="sky" />
+      <div className="app">{children}</div>
+    </>
+  );
+}
