@@ -223,10 +223,6 @@ button.row:active { background: rgba(255, 255, 255, 0.05); }
 
 .empty { text-align: center; padding: 32px 12px; color: var(--text-secondary); }
 .note { font-size: 13px; color: var(--text-secondary); padding: 0 4px; }
-.amount-input {
-  width: 150px; background: none; border: 0; outline: none; color: #fff; font-weight: 600; font-size: 15px;
-}
-.amount-input::placeholder { color: var(--text-secondary); font-weight: 400; }
 
 .cards-fan { position: relative; height: 150px; margin: 18px auto 26px; width: 250px; }
 .mini-card {

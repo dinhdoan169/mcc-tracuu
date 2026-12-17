@@ -3,7 +3,7 @@ import { cardLabel, useApp } from '../context';
 import { Icon } from '../components/Icon';
 import { BankLogo } from '../components/BankLogo';
 import { bestOfProduct, rank, suggest, variantsOf, type Result } from '../lib/engine';
-import { fmtMoney, fmtRate, fmtShortMoney } from '../lib/format';
+import { fmtRate, fmtShortMoney } from '../lib/format';
 import type { Channel } from '../lib/types';
 
 const CHANNEL_LABEL: Record<Channel, string> = { POS: 'Tại quầy', 'E-COMMERCE': 'Online' };
@@ -14,27 +14,19 @@ export function MerchantSheet({ entityKey }: { entityKey: string }) {
   const groups = useMemo(() => variantsOf(db, entity), [db, entity]);
   const [channel, setChannel] = useState<Channel>(groups[0].channel);
   const group = groups.find((g) => g.channel === channel) ?? groups[0];
-  const [mccSel, setMccSel] = useState<string | null>(null);
-  const variant = group.variants.find((v) => v.mcc === mccSel) ?? group.variants[0];
-  const [amountText, setAmountText] = useState('');
-  const amount = amountText ? parseInt(amountText.replace(/\D/g, ''), 10) || null : null;
+  // Merchant quẹt ra nhiều MCC: chốt MCC chiếm tỷ lệ giao dịch cao nhất trong kênh này
+  const variant = group.variants[0];
 
   const txn = { channel: group.channel, mcc: variant.mcc, name: variant.name };
   const ownedCards = owned.map((id) => db.cardById.get(id)!).filter(Boolean);
   const hasOwned = ownedCards.length > 0;
   // Chưa chọn thẻ: so sánh mọi sản phẩm (mỗi sản phẩm lấy bậc tốt nhất)
-  const pool = hasOwned ? ownedCards : [...db.products.values()].map((cards) => bestOfProduct(db, cards, txn, amount).card);
-  const results = rank(db, pool, txn, amount);
+  const pool = hasOwned ? ownedCards : [...db.products.values()].map((cards) => bestOfProduct(db, cards, txn, null).card);
+  const results = rank(db, pool, txn, null);
   const best = results.filter((r) => r.best);
   const others = results.filter((r) => !r.best);
-  const bestVal = best.length ? (amount != null ? best[0].cashback ?? 0 : best[0].rate) : 0;
-  const suggestions = hasOwned ? suggest(db, owned, txn, amount, bestVal) : [];
-
-  // Các MCC trong cùng kênh có cho cùng kết quả không?
-  const sameAcross = group.variants.length > 1 && group.variants.every((v) => {
-    const r = rank(db, pool, { channel: group.channel, mcc: v.mcc, name: v.name }, amount);
-    return r.every((x, i) => x.card.id === results[i].card.id && Math.abs(x.rate - results[i].rate) < 1e-9);
-  });
+  const bestVal = best.length ? best[0].rate : 0;
+  const suggestions = hasOwned ? suggest(db, owned, txn, null, bestVal) : [];
 
   const mccDesc = db.mcc[variant.mcc];
 
@@ -50,46 +42,27 @@ export function MerchantSheet({ entityKey }: { entityKey: string }) {
         </p>
       </div>
 
-      {/* Pill chọn bối cảnh: kênh · số tiền */}
-      <div className="pill-row" style={{ justifyContent: 'center', flexWrap: 'wrap' }}>
-        {groups.map((g) => (
-          <button key={g.channel} className="pill" aria-pressed={g.channel === group.channel}
-            onClick={() => { setChannel(g.channel); setMccSel(null); }}>
-            <Icon name={g.channel === 'POS' ? 'store' : 'globe'} size={18} /> {CHANNEL_LABEL[g.channel]}
-          </button>
-        ))}
-        <label className="pill" style={{ fontWeight: 400 }}>
-          <Icon name="coin" size={18} />
-          <input className="amount-input" inputMode="numeric" placeholder="Số tiền (tùy chọn)" aria-label="Số tiền giao dịch"
-            value={amount != null ? amount.toLocaleString('vi-VN') : ''}
-            onChange={(e) => setAmountText(e.target.value)} />
-        </label>
-      </div>
-
-      {/* MCC */}
-      <div style={{ textAlign: 'center', margin: '12px 0 4px' }}>
-        <span className="label">MCC {variant.mcc}{mccDesc ? ` · ${mccDesc}` : ''}</span>
-      </div>
-      {group.variants.length > 1 && (
-        <>
-          <div className="pill-row" style={{ justifyContent: 'center', flexWrap: 'wrap', marginTop: 6 }}>
-            {group.variants.slice(0, 6).map((v) => (
-              <button key={v.mcc} className="pill ghost" aria-pressed={v.mcc === variant.mcc} onClick={() => setMccSel(v.mcc)}>
-                {v.mcc} <small>{Math.round(v.share * 100)}%</small>
-              </button>
-            ))}
-          </div>
-          <p className="note" style={{ textAlign: 'center', marginTop: 8 }}>
-            {sameAcross
-              ? 'Merchant này có nhiều MCC nhưng kết quả giống nhau.'
-              : 'Merchant này quẹt ra nhiều MCC khác nhau, kết quả có thể đổi theo MCC. % là tỷ lệ trong dữ liệu.'}
-          </p>
-        </>
+      {/* Kênh giao dịch */}
+      {groups.length > 1 && (
+        <div className="pill-row" style={{ justifyContent: 'center', flexWrap: 'wrap' }}>
+          {groups.map((g) => (
+            <button key={g.channel} className="pill" aria-pressed={g.channel === group.channel} onClick={() => setChannel(g.channel)}>
+              <Icon name={g.channel === 'POS' ? 'store' : 'globe'} size={18} /> {CHANNEL_LABEL[g.channel]}
+            </button>
+          ))}
+        </div>
       )}
+
+      {/* MCC chốt: chiếm tỷ lệ giao dịch cao nhất */}
+      <div style={{ textAlign: 'center', margin: '12px 0 4px' }}>
+        <span className="label">
+          {groups.length === 1 ? `${CHANNEL_LABEL[group.channel]} · ` : ''}MCC {variant.mcc}{mccDesc ? ` · ${mccDesc}` : ''}
+        </span>
+      </div>
 
       {/* Kết quả */}
       <div className="section-label">{hasOwned ? 'Nên quẹt thẻ này' : 'Thẻ hoàn nhiều nhất'}</div>
-      {best.length ? best.map((r) => <Hero key={r.card.id} r={r} amount={amount} onOpen={() => openCard(r.card.product)} tie={best.length > 1} />) : (
+      {best.length ? best.map((r) => <Hero key={r.card.id} r={r} onOpen={() => openCard(r.card.product)} tie={best.length > 1} />) : (
         <div className="card"><p className="headline">Không thẻ nào hoàn tiền</p>
           <p className="subhead" style={{ marginTop: 4 }}>Giao dịch này bị loại trừ hoặc không được hoàn ở các thẻ {hasOwned ? 'của bạn' : 'trong dữ liệu'}.</p></div>
       )}
@@ -98,7 +71,7 @@ export function MerchantSheet({ entityKey }: { entityKey: string }) {
         <>
           <div className="section-label">{hasOwned ? 'Các thẻ khác của bạn' : 'Các thẻ khác'}</div>
           <div className="list">
-            {others.map((r) => <ResultRow key={r.card.id} r={r} amount={amount} onOpen={() => openCard(r.card.product)} />)}
+            {others.map((r) => <ResultRow key={r.card.id} r={r} onOpen={() => openCard(r.card.product)} />)}
           </div>
         </>
       )}
@@ -107,7 +80,7 @@ export function MerchantSheet({ entityKey }: { entityKey: string }) {
         <>
           <div className="section-label">Thẻ khác hoàn nhiều hơn</div>
           <div className="list">
-            {suggestions.map((r) => <ResultRow key={r.card.id} r={r} amount={amount} onOpen={() => openCard(r.card.product)} showTier />)}
+            {suggestions.map((r) => <ResultRow key={r.card.id} r={r} onOpen={() => openCard(r.card.product)} showTier />)}
           </div>
         </>
       )}
@@ -139,7 +112,7 @@ function reason(r: Result) {
   return parts.join(' · ');
 }
 
-function Hero({ r, amount, onOpen, tie }: { r: Result; amount: number | null; onOpen: () => void; tie: boolean }) {
+function Hero({ r, onOpen, tie }: { r: Result; onOpen: () => void; tie: boolean }) {
   return (
     <button className="hero" style={{ width: '100%', textAlign: 'left', display: 'block' }} onClick={onOpen}>
       <span className="badge best top-badge"><Icon name="star" size={13} stroke={2} /> {tie ? 'Đồng hạng' : 'Tốt nhất'}</span>
@@ -147,22 +120,18 @@ function Hero({ r, amount, onOpen, tie }: { r: Result; amount: number | null; on
       <div className="name">{r.card.name}</div>
       <div className="rate">
         {fmtRate(r.rate)}
-        {amount != null && r.cashback != null && <small>≈ {fmtMoney(r.cashback)}</small>}
       </div>
       <div className="label" style={{ marginTop: 6 }}>{r.rule?.category}</div>
       <div className="cond">
         {conditions(r).map((c) => <span key={c} className="badge">{c}</span>)}
         {r.blocked.map((b) => <span key={b.note} className="badge warn"><Icon name="info" size={13} /> {b.note.split(',')[0]}: không tính {b.appliesTo.toLowerCase()}</span>)}
       </div>
-      {r.missedMin && (
-        <p className="note" style={{ padding: 0, marginTop: 8 }}>Đạt {fmtShortMoney(r.missedMin.minAmount!)} sẽ được {fmtRate(r.missedMin.rate)}.</p>
-      )}
       {r.card.note && <p className="note" style={{ padding: 0, marginTop: 10 }}>{r.card.note}</p>}
     </button>
   );
 }
 
-function ResultRow({ r, amount, onOpen, showTier }: { r: Result; amount: number | null; onOpen: () => void; showTier?: boolean }) {
+function ResultRow({ r, onOpen, showTier }: { r: Result; onOpen: () => void; showTier?: boolean }) {
   return (
     <button className="row" onClick={onOpen}>
       <BankLogo card={r.card} size={36} />
@@ -175,7 +144,6 @@ function ResultRow({ r, amount, onOpen, showTier }: { r: Result; amount: number 
       </div>
       <div className="v">
         {fmtRate(r.rate)}
-        {amount != null && r.cashback != null && <div className="label" style={{ fontWeight: 400 }}>{fmtMoney(r.cashback)}</div>}
       </div>
     </button>
   );
