@@ -4,3 +4,6 @@ export const FEEDBACK_URL = '';
 
 // Tạm ẩn tab Quản lý (gửi góp ý) cho tới khi có cách ghi góp ý vào Sheet. Đổi thành true để hiện lại.
 export const SHOW_MANAGE_TAB = false;
+
+// Google Analytics 4 (property congcutienich.com, đo chung mọi subdomain)
+export const GA_ID = 'G-L7T3R6EG54';

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { useApp } from '../context';
 import { normalize } from '../lib/format';
+import { track } from '../lib/analytics';
 import { Icon } from '../components/Icon';
 import { BankLogo } from '../components/BankLogo';
 
@@ -18,6 +19,7 @@ export function WalletScreen({ onboarding, onDone }: { onboarding?: boolean; onD
     const rest = owned.filter((id) => !cards.some((c) => c.id === id));
     // Thẻ có nhiều bậc: mặc định chọn bậc giữa (thường gặp nhất)
     setOwned(has ? rest : [...rest, cards[Math.min(1, cards.length - 1)].id]);
+    track(has ? 'remove_card' : 'add_card', { card_product: product, card_name: `${cards[0].bank} ${cards[0].name}` });
   };
   const setTier = (product: string, id: string) => {
     const cards = db.products.get(product)!;

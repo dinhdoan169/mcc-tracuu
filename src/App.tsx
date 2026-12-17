@@ -13,6 +13,7 @@ import { MerchantSheet } from './screens/MerchantSheet';
 import { CardSheet } from './screens/CardSheet';
 import { InstallScreen } from './screens/InstallScreen';
 import { isStandalone } from './lib/pwa';
+import { track } from './lib/analytics';
 
 type SheetItem = { type: 'merchant'; key: string } | { type: 'card'; product: string };
 
@@ -52,14 +53,22 @@ export default function App() {
     db,
     owned,
     setOwned: (ids) => setOwnedRaw(ids),
-    openMerchant: (key) => push({ type: 'merchant', key }),
-    openCard: (product) => push({ type: 'card', product }),
-    goTab: (t) => { setSheets([]); setTab(t); window.scrollTo(0, 0); },
+    openMerchant: (key) => {
+      const e = db.entityByKey.get(key);
+      track('view_merchant', { merchant_name: e?.title, merchant_kind: e?.kind });
+      push({ type: 'merchant', key });
+    },
+    openCard: (product) => {
+      const c = db.products.get(product)?.[0];
+      track('view_card', { card_product: product, card_name: c ? `${c.bank} ${c.name}` : undefined });
+      push({ type: 'card', product });
+    },
+    goTab: (t) => { setSheets([]); setTab(t); window.scrollTo(0, 0); track('tab_view', { tab: t }); },
   }, [db, owned, push, setOwnedRaw]);
 
   // Hướng dẫn cài không cần dữ liệu nên hiện ngay, không chờ tải
   if (onboarding && installStep) {
-    return <Shell><InstallScreen onSkip={() => { setInstallStep(false); window.scrollTo(0, 0); }} /></Shell>;
+    return <Shell><InstallScreen onSkip={() => { setInstallStep(false); window.scrollTo(0, 0); track('install_skip'); }} /></Shell>;
   }
   if (error) return <Shell><div className="loading"><p>Không tải được dữ liệu. Kiểm tra mạng rồi thử lại.<br /><small>{error}</small></p></div></Shell>;
   if (!ctx) return <Shell><div className="loading"><div><div className="spinner" />Đang tải dữ liệu…</div></div></Shell>;
@@ -69,7 +78,7 @@ export default function App() {
     return (
       <Ctx.Provider value={ctx}>
         <Shell>
-          <WalletScreen onboarding onDone={() => { setOwnedRaw(owned); setOnboarding(false); window.scrollTo(0, 0); }} />
+          <WalletScreen onboarding onDone={() => { setOwnedRaw(owned); setOnboarding(false); window.scrollTo(0, 0); track('onboarding_done', { card_count: owned.length }); }} />
           {renderSheets()}
         </Shell>
       </Ctx.Provider>
@@ -86,7 +95,7 @@ export default function App() {
         <nav className="tabbar glass" role="tablist" aria-label="Điều hướng">
           {TABS.map((t) => (
             <button key={t.id} className="tab" role="tab" aria-selected={tab === t.id} aria-label={t.label}
-              onClick={() => { setTab(t.id); window.scrollTo({ top: 0 }); }}>
+              onClick={() => { setTab(t.id); window.scrollTo({ top: 0 }); track('tab_view', { tab: t.id }); }}>
               <Icon name={t.icon} /> <span>{t.label}</span>
             </button>
           ))}

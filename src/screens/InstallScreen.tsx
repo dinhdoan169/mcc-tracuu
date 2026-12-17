@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { canPrompt, onPwaChange, platform, promptInstall, wasInstalled } from '../lib/pwa';
+import { track } from '../lib/analytics';
 
 /** Bước đầu của onboarding khi mở bằng trình duyệt: hướng dẫn thêm app vào màn hình chính */
 export function InstallScreen({ onSkip }: { onSkip: () => void }) {
@@ -7,6 +8,7 @@ export function InstallScreen({ onSkip }: { onSkip: () => void }) {
   const [, force] = useState(0);
   const [copied, setCopied] = useState(false);
   useEffect(() => onPwaChange(() => force((n) => n + 1)), []);
+  useEffect(() => { track('install_guide_view', { platform: p }); }, [p]);
 
   const done = wasInstalled();
   const prompt = canPrompt();
@@ -70,7 +72,7 @@ export function InstallScreen({ onSkip }: { onSkip: () => void }) {
       )}
 
       <div className="install-actions">
-        {prompt && !done && <button className="btn-primary" onClick={() => promptInstall()}>Cài app</button>}
+        {prompt && !done && <button className="btn-primary" onClick={() => { track('install_click'); promptInstall(); }}>Cài app</button>}
         <button className={done ? 'btn-primary' : 'btn-secondary'} onClick={onSkip}>
           {done ? 'Tiếp tục trên trình duyệt' : 'Để sau, dùng trên trình duyệt'}
         </button>
