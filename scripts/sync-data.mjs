@@ -178,6 +178,10 @@ const data = {
   exclusions: t.exclusions.map((e) => ({
     product: e.product_id, type: upper(e.type), value: upper(e.type) === 'MCC' ? mcc(e.value) : upper(e.value),
     match: (e.match || 'CONTAINS').toUpperCase(), appliesTo: e.applies_to || 'ALL', note: e.note || '', source: e.source || '',
+    // channel: chỉ loại trừ ở kênh này (POS / E-COMMERCE), để trống = mọi kênh
+    channel: upper(e.channel || ''),
+    // except: tên merchant chứa một trong các chuỗi này thì không bị loại trừ (cách nhau bằng dấu phẩy)
+    except: (e.except || '').split(',').map(upper).filter(Boolean),
   })),
   brands: t.brands.map((b) => ({
     id: b.brand_id, name: b.brand_name, category: b.category,

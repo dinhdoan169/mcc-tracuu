@@ -35,6 +35,10 @@ export type Exclusion = {
   appliesTo: string;
   note: string;
   source: string;
+  /** Chỉ áp dụng ở kênh này; rỗng = mọi kênh */
+  channel: '' | Channel;
+  /** Tên merchant chứa một trong các chuỗi này thì được miễn loại trừ */
+  except: string[];
 };
 
 export type Brand = { id: string; name: string; category: string; aliases: string[] };

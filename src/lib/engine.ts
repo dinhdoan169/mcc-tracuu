@@ -25,8 +25,10 @@ export type Result = {
 const up = (s: string) => s.toUpperCase().replace(/\s+/g, ' ').trim();
 
 function exclusionMatches(e: Exclusion, txn: Txn): boolean {
-  if (e.type === 'MCC') return e.value === txn.mcc;
+  if (e.channel && e.channel !== txn.channel) return false;
   const name = up(txn.name);
+  if (e.except?.some((x) => name.includes(x))) return false;
+  if (e.type === 'MCC') return e.value === txn.mcc;
   return e.match === 'EXACT' ? name === e.value : name.includes(e.value);
 }
 
@@ -150,7 +152,7 @@ export type CategorySummary = {
   cap: Cap | null;
   minAmount: number | null;
 };
-export type ExclusionGroup = { appliesTo: string; note: string; type: Exclusion['type']; values: string[]; source: string };
+export type ExclusionGroup = { appliesTo: string; note: string; type: Exclusion['type']; values: string[]; source: string; channel: Exclusion['channel']; except: string[] };
 
 export function summarizeCard(db: Db, card: Card) {
   const rules = db.rulesByCard.get(card.id) ?? [];
@@ -172,9 +174,9 @@ export function summarizeCard(db: Db, card: Card) {
 
   const groups = new Map<string, ExclusionGroup>();
   for (const e of db.exclByProduct.get(card.product) ?? []) {
-    const key = `${e.appliesTo}|${e.note}|${e.type}`;
+    const key = `${e.appliesTo}|${e.note}|${e.type}|${e.channel}`;
     let g = groups.get(key);
-    if (!g) groups.set(key, (g = { appliesTo: e.appliesTo, note: e.note, type: e.type, values: [], source: e.source }));
+    if (!g) groups.set(key, (g = { appliesTo: e.appliesTo, note: e.note, type: e.type, values: [], source: e.source, channel: e.channel, except: e.except }));
     g.values.push(e.value);
   }
   const exclusions = [...groups.values()];

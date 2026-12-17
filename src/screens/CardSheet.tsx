@@ -165,7 +165,10 @@ function ExclRow({ e }: { e: ExclusionGroup }) {
       <button className="row" onClick={() => setOpen(!open)} aria-expanded={open}>
         <div className="grow">
           <div className="t" style={{ whiteSpace: 'normal' }}>{e.note.split('.')[0]}</div>
-          <div className="s">{what}{e.appliesTo !== 'ALL' ? ` · không tính vào ${e.appliesTo.toLowerCase()}` : ''}</div>
+          <div className="s">
+            {what}{e.channel ? ` · chỉ ${e.channel === 'POS' ? 'tại quầy' : 'online'}` : ''}
+            {e.appliesTo !== 'ALL' ? ` · không tính vào ${e.appliesTo.toLowerCase()}` : ''}
+          </div>
         </div>
         <span className="chev" style={{ transform: open ? 'rotate(90deg)' : undefined }}><Icon name="chevron" size={18} /></span>
       </button>
@@ -173,6 +176,7 @@ function ExclRow({ e }: { e: ExclusionGroup }) {
         <div className="chips">
           {e.type === 'MCC' && e.values.map((v) => <span key={v} className="chip"><b>{v}</b>{db.mcc[v] ?? ''}</span>)}
           {e.note.includes('.') && <span className="chip">{e.note.split('.').slice(1).join('.').trim()}</span>}
+          {e.except.length > 0 && <span className="chip">Trừ: {e.except.join(', ')}</span>}
           <span className="chip">Nguồn: {e.source}</span>
         </div>
       )}
