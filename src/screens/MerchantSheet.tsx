@@ -5,6 +5,9 @@ import { BankLogo } from '../components/BankLogo';
 import { bestOfProduct, isIssuing, rank, suggest, variantsOf, type Result } from '../lib/engine';
 import { fmtRate, fmtShortMoney } from '../lib/format';
 import type { Channel } from '../lib/types';
+import { shareText } from '../lib/native';
+import { track } from '../lib/analytics';
+import { SITE_URL } from '../config';
 
 const CHANNEL_LABEL: Record<Channel, string> = { POS: 'Tại quầy', 'E-COMMERCE': 'Online' };
 
@@ -29,6 +32,16 @@ export function MerchantSheet({ entityKey }: { entityKey: string }) {
   const suggestions = hasOwned ? suggest(db, owned, txn, null, bestVal) : [];
 
   const mccDesc = db.mcc[variant.mcc];
+  const [shareMsg, setShareMsg] = useState('');
+  const share = async () => {
+    const top = best[0];
+    const text = top
+      ? `Ở ${entity.title}, quẹt ${cardLabel(top.card)} được hoàn ${fmtRate(top.rate)}${best.length > 1 ? ` (và ${best.length - 1} thẻ khác cùng mức)` : ''}. Tra thẻ hoàn tiền nhiều nhất:`
+      : `Tra thẻ hoàn tiền nhiều nhất khi quẹt ở ${entity.title}:`;
+    const r = await shareText(`${entity.title} · Tra cứu Cashback`, text, SITE_URL);
+    if (r === 'copied') setShareMsg('Đã sao chép, dán để gửi cho bạn bè');
+    if (r !== 'none') track('share_result', { merchant_name: entity.title });
+  };
 
   return (
     <>
@@ -88,6 +101,11 @@ export function MerchantSheet({ entityKey }: { entityKey: string }) {
       {!hasOwned && (
         <button className="btn-primary" style={{ marginTop: 20 }} onClick={() => goTab('wallet')}>Chọn thẻ bạn đang có</button>
       )}
+
+      <button className="btn-secondary" style={{ marginTop: 12 }} onClick={share}>
+        <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}><Icon name="share" size={20} /> Chia sẻ kết quả</span>
+      </button>
+      {shareMsg && <p className="caption" style={{ textAlign: 'center', marginTop: 8 }}>{shareMsg}</p>}
 
       <p className="note" style={{ marginTop: 24 }}>
         Thông tin chỉ để tham khảo. Ngân hàng xét hoàn tiền theo MCC ghi nhận thực tế và có thể đổi thể lệ, vui lòng kiểm tra lại với ngân hàng.

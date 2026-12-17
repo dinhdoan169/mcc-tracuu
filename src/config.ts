@@ -7,3 +7,6 @@ export const SHOW_MANAGE_TAB = false;
 
 // Google Analytics 4 (property congcutienich.com, đo chung mọi subdomain)
 export const GA_ID = 'G-L7T3R6EG54';
+
+// Địa chỉ web của app. App iOS tải dữ liệu mới nhất từ đây mỗi lần mở.
+export const SITE_URL = 'https://cashback.congcutienich.com/';

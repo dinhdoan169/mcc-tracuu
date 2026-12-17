@@ -36,7 +36,7 @@ export default function App() {
   const [sheets, setSheets] = useState<SheetItem[]>([]);
 
   useEffect(() => {
-    loadDb().then(setDb).catch((e) => setError(String(e)));
+    loadDb(setDb).then(setDb).catch((e) => setError(String(e)));
   }, []);
 
   const push = useCallback((s: SheetItem) => setSheets((st) => [...st, s]), []);

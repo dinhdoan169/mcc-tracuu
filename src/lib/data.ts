@@ -1,3 +1,5 @@
+import { isNative } from './native';
+import { SITE_URL } from '../config';
 import type { Brand, Card, Cap, Entity, Exclusion, MerchantRow, RawData, Rule } from './types';
 import { normalize, prettyName } from './format';
 
@@ -86,8 +88,40 @@ export function buildDb(raw: RawData): Db {
   };
 }
 
-export async function loadDb(): Promise<Db> {
-  const res = await fetch(`${import.meta.env.BASE_URL}data.json`);
+async function fetchRaw(url: string, init?: RequestInit): Promise<RawData> {
+  const res = await fetch(url, init);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  return buildDb((await res.json()) as RawData);
+  return (await res.json()) as RawData;
+}
+
+/**
+ * Web: đọc data.json cùng chỗ với app (service worker lo bản offline).
+ * App iOS: mở ngay bằng bản đã lưu trên máy (hoặc bản đi kèm app), rồi tải bản mới nhất từ web;
+ * có bản mới thì lưu lại và gọi onUpdate để màn hình cập nhật. Không cần cập nhật app để có dữ liệu mới.
+ */
+export async function loadDb(onUpdate?: (db: Db) => void): Promise<Db> {
+  if (!isNative()) return buildDb(await fetchRaw(`${import.meta.env.BASE_URL}data.json`));
+
+  const { Filesystem, Directory, Encoding } = await import('@capacitor/filesystem');
+  const FILE = 'data.json';
+  let raw: RawData | null = null;
+  try {
+    const f = await Filesystem.readFile({ path: FILE, directory: Directory.Data, encoding: Encoding.UTF8 });
+    raw = JSON.parse(f.data as string) as RawData;
+  } catch { /* chưa có bản lưu */ }
+  const bundled = await fetchRaw(`${import.meta.env.BASE_URL}data.json`).catch(() => null);
+  // Dùng bản mới hơn giữa bản đã lưu và bản đi kèm app (khi app vừa được cập nhật)
+  if (!raw || (bundled && bundled.generatedAt > raw.generatedAt)) raw = bundled;
+  if (!raw) raw = await fetchRaw(`${SITE_URL}data.json`, { cache: 'no-store' });
+  const current = raw.generatedAt;
+
+  fetchRaw(`${SITE_URL}data.json`, { cache: 'no-store' })
+    .then(async (fresh) => {
+      if (fresh.generatedAt <= current) return;
+      await Filesystem.writeFile({ path: FILE, directory: Directory.Data, encoding: Encoding.UTF8, data: JSON.stringify(fresh) });
+      onUpdate?.(buildDb(fresh));
+    })
+    .catch(() => { /* không có mạng: dùng bản đang có */ });
+
+  return buildDb(raw);
 }

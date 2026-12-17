@@ -2,11 +2,24 @@
 // không gửi nội dung người dùng gõ vào ô tìm kiếm.
 import { GA_ID } from '../config';
 import { isStandalone } from './pwa';
+import { isNative } from './native';
 
 type Gtag = (...args: unknown[]) => void;
 declare global { interface Window { dataLayer?: unknown[]; gtag?: Gtag } }
 
-const enabled = !!GA_ID && import.meta.env.PROD && /(^|\.)congcutienich\.com$/.test(location.hostname);
+const enabled = !!GA_ID && import.meta.env.PROD && (isNative() || /(^|\.)congcutienich\.com$/.test(location.hostname));
+const mode = () => (isNative() ? 'ios_app' : isStandalone() ? 'installed' : 'browser');
+
+// Trong app iOS không dùng được cookie của trình duyệt, nên tự giữ mã người dùng ẩn danh
+function nativeClientId() {
+  const K = 'ga.client_id';
+  let id = localStorage.getItem(K);
+  if (!id) {
+    id = `${Math.floor(Math.random() * 1e10)}.${Math.floor(Date.now() / 1000)}`;
+    localStorage.setItem(K, id);
+  }
+  return id;
+}
 
 export function initAnalytics() {
   if (!enabled || window.gtag) return;
@@ -14,9 +27,16 @@ export function initAnalytics() {
   // gtag cần đúng đối tượng arguments
   window.gtag = function gtag() { window.dataLayer!.push(arguments); } as Gtag;
   window.gtag('js', new Date());
-  window.gtag('set', 'user_properties', { app_mode: isStandalone() ? 'installed' : 'browser' });
-  // cookie_domain 'auto' đặt cookie ở congcutienich.com để đo chung mọi subdomain
-  window.gtag('config', GA_ID, { cookie_domain: 'auto', app_mode: isStandalone() ? 'installed' : 'browser' });
+  window.gtag('set', 'user_properties', { app_mode: mode() });
+  if (isNative()) {
+    window.gtag('config', GA_ID, {
+      client_storage: 'none', client_id: nativeClientId(),
+      page_location: 'https://cashback.congcutienich.com/ios-app', page_title: 'Tra cứu Cashback (iOS)',
+    });
+  } else {
+    // cookie_domain 'auto' đặt cookie ở congcutienich.com để đo chung mọi subdomain
+    window.gtag('config', GA_ID, { cookie_domain: 'auto' });
+  }
   const s = document.createElement('script');
   s.async = true;
   s.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;

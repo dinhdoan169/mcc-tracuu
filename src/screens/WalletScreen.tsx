@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useApp } from '../context';
 import { normalize } from '../lib/format';
 import { track } from '../lib/analytics';
+import { tap } from '../lib/native';
 import { Icon } from '../components/Icon';
 import { BankLogo } from '../components/BankLogo';
 
@@ -14,6 +15,7 @@ export function WalletScreen({ onboarding, onDone }: { onboarding?: boolean; onD
     .filter(([, cards]) => !nq || normalize(`${cards[0].bank} ${cards[0].name}`).includes(nq));
 
   const toggle = (product: string) => {
+    tap();
     const cards = db.products.get(product)!;
     const has = cards.some((c) => owned.includes(c.id));
     const rest = owned.filter((id) => !cards.some((c) => c.id === id));
@@ -22,6 +24,7 @@ export function WalletScreen({ onboarding, onDone }: { onboarding?: boolean; onD
     track(has ? 'remove_card' : 'add_card', { card_product: product, card_name: `${cards[0].bank} ${cards[0].name}` });
   };
   const setTier = (product: string, id: string) => {
+    tap();
     const cards = db.products.get(product)!;
     setOwned([...owned.filter((x) => !cards.some((c) => c.id === x)), id]);
   };

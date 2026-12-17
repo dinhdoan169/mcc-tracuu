@@ -4,17 +4,24 @@ import './styles.css';
 import App from './App';
 import { initAnalytics, track } from './lib/analytics';
 
+import { isNative, setupNativeChrome } from './lib/native';
+import { restoreOwnedCards } from './lib/storage';
+
 initAnalytics();
 window.addEventListener('appinstalled', () => track('app_installed'));
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-);
+restoreOwnedCards().finally(() => {
+  createRoot(document.getElementById('root')!).render(
+    <StrictMode>
+      <App />
+    </StrictMode>,
+  );
+  setupNativeChrome();
+});
 
 // Service worker cho PWA (chạy offline, cài lên màn hình chính). Chỉ đăng ký khi build production.
-if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+// App iOS đã có sẵn file trong máy nên không cần service worker
+if (import.meta.env.PROD && !isNative() && 'serviceWorker' in navigator) {
   window.addEventListener('load', () => {
     navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {});
   });

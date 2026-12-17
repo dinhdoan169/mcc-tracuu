@@ -1,3 +1,4 @@
+import { isNative } from './native';
 // Nhận biết app đang mở từ màn hình chính (PWA) hay từ trình duyệt, và nền tảng để hướng dẫn cài
 
 type InstallPrompt = Event & { prompt: () => Promise<void>; userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }> };
@@ -34,7 +35,8 @@ export async function promptInstall(): Promise<boolean> {
 }
 
 export function isStandalone(): boolean {
-  return window.matchMedia?.('(display-mode: standalone)').matches
+  return isNative() ||
+    window.matchMedia?.('(display-mode: standalone)').matches
     || window.matchMedia?.('(display-mode: fullscreen)').matches
     || (navigator as Navigator & { standalone?: boolean }).standalone === true;
 }

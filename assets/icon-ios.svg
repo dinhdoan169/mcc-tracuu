@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="160" y1="80" x2="870" y2="960" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39208F"/>
+      <stop offset="1" stop-color="#111044"/>
+    </linearGradient>
+    <linearGradient id="backCard" x1="300" y1="260" x2="710" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BDA7FF"/>
+      <stop offset=".52" stop-color="#7960E8"/>
+      <stop offset="1" stop-color="#4639B8"/>
+    </linearGradient>
+    <linearGradient id="frontCard" x1="360" y1="320" x2="720" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E7B7FF"/>
+      <stop offset=".48" stop-color="#9872F5"/>
+      <stop offset="1" stop-color="#4658E8"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="350" y1="330" x2="670" y2="660" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity=".34"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="120" y="140" width="800" height="800" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" rx="0" fill="url(#bg)"/>
+  <ellipse cx="520" cy="770" rx="310" ry="70" fill="#08052E" opacity=".38" filter="url(#shadow)"/>
+  <g transform="rotate(-8 490 480)">
+    <rect x="255" y="245" width="510" height="510" rx="100" fill="url(#backCard)" opacity=".92"/>
+    <rect x="255" y="245" width="510" height="510" rx="100" fill="url(#shine)"/>
+  </g>
+  <g transform="rotate(-3 560 560)">
+    <rect x="310" y="330" width="510" height="510" rx="100" fill="#21166C" opacity=".32"/>
+    <rect x="300" y="310" width="510" height="510" rx="100" fill="url(#frontCard)"/>
+    <path d="M400 322H710C765 322 800 357 800 412V520C700 460 550 438 300 510V412C300 357 345 322 400 322Z" fill="url(#shine)"/>
+    <circle cx="535" cy="535" r="112" stroke="#FFF" stroke-width="40"/>
+    <path d="M615 615L704 704" stroke="#FFF" stroke-width="42" stroke-linecap="round"/>
+  </g>
+</svg>
