@@ -268,3 +268,16 @@ button.row:active { background: rgba(255, 255, 255, 0.05); }
   padding: 28px var(--margin) calc(env(safe-area-inset-bottom, 0px) + 16px);
   background: linear-gradient(to bottom, rgba(21, 21, 74, 0), #15154a 45%);
 }
+
+/* ---------- Góp ý ---------- */
+.feedback { padding: 4px 4px 8px; }
+.field { display: flex; flex-direction: column; gap: 6px; margin-top: 16px; }
+.field textarea, .field input {
+  width: 100%; border-radius: var(--radius-sm); padding: 12px 14px; font: inherit; font-size: 16px; color: var(--text-primary);
+  background: rgba(23, 24, 95, 0.55); border: 1px solid rgba(176, 187, 255, 0.25); resize: vertical;
+}
+.field textarea::placeholder, .field input::placeholder { color: var(--text-tertiary); }
+.field textarea:focus, .field input:focus { outline: 2px solid rgba(176, 187, 255, 0.6); outline-offset: 1px; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.feedback-done { text-align: center; padding: 24px 8px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.avatar.big { width: 64px; height: 64px; margin-bottom: 8px; }

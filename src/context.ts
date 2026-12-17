@@ -1,7 +1,7 @@
 import { createContext, useContext } from 'react';
 import type { Db } from './lib/data';
 
-export type Tab = 'search' | 'cards' | 'wallet';
+export type Tab = 'search' | 'cards' | 'wallet' | 'manage';
 
 export type AppCtx = {
   db: Db;

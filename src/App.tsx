@@ -7,6 +7,7 @@ import { Sheet } from './components/Sheet';
 import { SearchScreen } from './screens/SearchScreen';
 import { CardsScreen } from './screens/CardsScreen';
 import { WalletScreen } from './screens/WalletScreen';
+import { ManageScreen } from './screens/ManageScreen';
 import { MerchantSheet } from './screens/MerchantSheet';
 import { CardSheet } from './screens/CardSheet';
 import { InstallScreen } from './screens/InstallScreen';
@@ -18,6 +19,7 @@ const TABS: { id: Tab; label: string; icon: string }[] = [
   { id: 'search', label: 'Tra cứu', icon: 'search' },
   { id: 'cards', label: 'Thẻ', icon: 'card' },
   { id: 'wallet', label: 'Ví', icon: 'wallet' },
+  { id: 'manage', label: 'Quản lý', icon: 'sliders' },
 ];
 
 export default function App() {
@@ -79,6 +81,7 @@ export default function App() {
         {tab === 'search' && <SearchScreen />}
         {tab === 'cards' && <CardsScreen />}
         {tab === 'wallet' && <WalletScreen />}
+        {tab === 'manage' && <ManageScreen />}
         <nav className="tabbar glass" role="tablist" aria-label="Điều hướng">
           {TABS.map((t) => (
             <button key={t.id} className="tab" role="tab" aria-selected={tab === t.id} aria-label={t.label}

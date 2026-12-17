@@ -1,11 +1,16 @@
+import { useState } from 'react';
 import { useApp } from '../context';
+import { normalize } from '../lib/format';
 import { Icon } from '../components/Icon';
 import { BankLogo } from '../components/BankLogo';
 
 /** Chọn các thẻ đang có. Lần đầu mở app, màn này là bước làm quen. */
 export function WalletScreen({ onboarding, onDone }: { onboarding?: boolean; onDone?: () => void }) {
   const { db, owned, setOwned, openCard } = useApp();
-  const products = [...db.products.entries()];
+  const [q, setQ] = useState('');
+  const nq = normalize(q);
+  const products = [...db.products.entries()]
+    .filter(([, cards]) => !nq || normalize(`${cards[0].bank} ${cards[0].name}`).includes(nq));
 
   const toggle = (product: string) => {
     const cards = db.products.get(product)!;
@@ -27,7 +32,14 @@ export function WalletScreen({ onboarding, onDone }: { onboarding?: boolean; onD
         Chọn các thẻ tín dụng bạn có. App chỉ gợi ý trong các thẻ này. Danh sách lưu trên máy bạn, không cần đăng nhập.
       </p>
 
-      <div className="list">
+      <label className="search glass" style={{ marginBottom: 16 }}>
+        <Icon name="search" />
+        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm ngân hàng hoặc tên thẻ" aria-label="Tìm thẻ" />
+        {q && <button className="round-btn" onClick={() => setQ('')} aria-label="Xóa tìm kiếm"><Icon name="close" size={18} /></button>}
+      </label>
+
+      {products.length === 0 && <p className="note">Không thấy thẻ nào khớp “{q}”.</p>}
+      <div className="list" style={products.length ? undefined : { display: 'none' }}>
         {products.map(([product, cards]) => {
           const sel = cards.find((c) => owned.includes(c.id));
           const first = cards[0];
