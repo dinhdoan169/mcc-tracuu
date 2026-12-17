@@ -6344,3 +6344,384 @@ vp_zjcb,MCC,5814,"15,0%",Di chuyển & đặt đồ ăn,dichuyen_doan,,
 vp_zjcb,NAME,GRAB,"15,0%",Di chuyển & đặt đồ ăn,dichuyen_doan,,"Thể lệ nêu Grab thuộc nhóm này, nhưng VPBank xét hoàn theo mã ngành cửa hàng nên chưa chắc mọi giao dịch Grab đều được"
 vp_zjcb,NAME,SHOPEEFOOD,"15,0%",Di chuyển & đặt đồ ăn,dichuyen_doan,,"Thể lệ nêu ShopeeFood thuộc nhóm này, nhưng VPBank xét hoàn theo mã ngành cửa hàng nên chưa chắc"
 vp_zjcb,ALL,,"0,0%",Chi tiêu khác,,,Chi tiêu ngoài 3 nhóm trên không được hoàn
+tcb_spark_t1,MCC,3000,"12,0%",Du lịch (nếu chọn),tong,,UNITED AIRLINES
+tcb_spark_t1,MCC,3001,"12,0%",Du lịch (nếu chọn),tong,,AMERICAN AIRLINES
+tcb_spark_t1,MCC,3005,"12,0%",Du lịch (nếu chọn),tong,,BRITISH AIRLINES
+tcb_spark_t1,MCC,3006,"12,0%",Du lịch (nếu chọn),tong,,JAPAN AIRLINES
+tcb_spark_t1,MCC,3007,"12,0%",Du lịch (nếu chọn),tong,,AIR FRANCE
+tcb_spark_t1,MCC,3008,"12,0%",Du lịch (nếu chọn),tong,,LUFTHANSA
+tcb_spark_t1,MCC,3009,"12,0%",Du lịch (nếu chọn),tong,,AIR CANADA
+tcb_spark_t1,MCC,3010,"12,0%",Du lịch (nếu chọn),tong,,ROYAL DUTCH AIRLINES (KLM)
+tcb_spark_t1,MCC,3013,"12,0%",Du lịch (nếu chọn),tong,,ITA AIRWAYS (FORMERLY ALITALIA)
+tcb_spark_t1,MCC,3014,"12,0%",Du lịch (nếu chọn),tong,,SAUDI ARABIAN AIRLINES
+tcb_spark_t1,MCC,3016,"12,0%",Du lịch (nếu chọn),tong,,SCANDINAVIAN AIRLINE SYSTEM (SAS)
+tcb_spark_t1,MCC,3017,"12,0%",Du lịch (nếu chọn),tong,,SOUTH AFRICAN AIRWAYS
+tcb_spark_t1,MCC,3020,"12,0%",Du lịch (nếu chọn),tong,,AIR-INDIA
+tcb_spark_t1,MCC,3022,"12,0%",Du lịch (nếu chọn),tong,,PHILIPPINE AIRLINES
+tcb_spark_t1,MCC,3024,"12,0%",Du lịch (nếu chọn),tong,,PAKISTAN INTERNATIONAL
+tcb_spark_t1,MCC,3025,"12,0%",Du lịch (nếu chọn),tong,,AIR NEW ZEALAND
+tcb_spark_t1,MCC,3026,"12,0%",Du lịch (nếu chọn),tong,,EMIRATES AIRLINES
+tcb_spark_t1,MCC,3028,"12,0%",Du lịch (nếu chọn),tong,,KM MALTA AIRLINES (FORMERLY AIR MALTA)
+tcb_spark_t1,MCC,3029,"12,0%",Du lịch (nếu chọn),tong,,SN BRUSSELS AIRLINES
+tcb_spark_t1,MCC,3030,"12,0%",Du lịch (nếu chọn),tong,,AEROLINEAS ARGENTINAS
+tcb_spark_t1,MCC,3031,"12,0%",Du lịch (nếu chọn),tong,,OLYMPIC AIRWAYS
+tcb_spark_t1,MCC,3032,"12,0%",Du lịch (nếu chọn),tong,,EL AL
+tcb_spark_t1,MCC,3034,"12,0%",Du lịch (nếu chọn),tong,,ETIHAD AIRWAYS
+tcb_spark_t1,MCC,3037,"12,0%",Du lịch (nếu chọn),tong,,EGYPTAIR
+tcb_spark_t1,MCC,3038,"12,0%",Du lịch (nếu chọn),tong,,KUWAIT AIRWAYS
+tcb_spark_t1,MCC,3040,"12,0%",Du lịch (nếu chọn),tong,,GULF AIR (BAHRAIN)
+tcb_spark_t1,MCC,3042,"12,0%",Du lịch (nếu chọn),tong,,FINNAIR
+tcb_spark_t1,MCC,3043,"12,0%",Du lịch (nếu chọn),tong,,AER LINGUS
+tcb_spark_t1,MCC,3044,"12,0%",Du lịch (nếu chọn),tong,,AIR LANKA
+tcb_spark_t1,MCC,3047,"12,0%",Du lịch (nếu chọn),tong,,TURKISH AIRLINES
+tcb_spark_t1,MCC,3048,"12,0%",Du lịch (nếu chọn),tong,,ROYAL AIR MAROC
+tcb_spark_t1,MCC,3050,"12,0%",Du lịch (nếu chọn),tong,,ICELANDAIR
+tcb_spark_t1,MCC,3051,"12,0%",Du lịch (nếu chọn),tong,,AUSTRIAN AIRLINES
+tcb_spark_t1,MCC,3052,"12,0%",Du lịch (nếu chọn),tong,,LAN AIRLINES
+tcb_spark_t1,MCC,3058,"12,0%",Du lịch (nếu chọn),tong,,DELTA
+tcb_spark_t1,MCC,3066,"12,0%",Du lịch (nếu chọn),tong,,SOUTHWEST
+tcb_spark_t1,MCC,3068,"12,0%",Du lịch (nếu chọn),tong,,AIR ASTANA
+tcb_spark_t1,MCC,3070,"12,0%",Du lịch (nếu chọn),tong,,FLY DUBAI
+tcb_spark_t1,MCC,3072,"12,0%",Du lịch (nếu chọn),tong,,CEBU PACIFIC AIRLINES
+tcb_spark_t1,MCC,3075,"12,0%",Du lịch (nếu chọn),tong,,SINGAPORE AIRLINES
+tcb_spark_t1,MCC,3076,"12,0%",Du lịch (nếu chọn),tong,,AEROMEXICO
+tcb_spark_t1,MCC,3077,"12,0%",Du lịch (nếu chọn),tong,,THAI AIRWAYS
+tcb_spark_t1,MCC,3078,"12,0%",Du lịch (nếu chọn),tong,,CHINA AIRLINES
+tcb_spark_t1,MCC,3079,"12,0%",Du lịch (nếu chọn),tong,,JETSTAR AIRWAYS
+tcb_spark_t1,MCC,3080,"12,0%",Du lịch (nếu chọn),tong,,SWOOP INC
+tcb_spark_t1,MCC,3082,"12,0%",Du lịch (nếu chọn),tong,,KOREAN AIRLINES
+tcb_spark_t1,MCC,3084,"12,0%",Du lịch (nếu chọn),tong,,EVA AIRWAYS
+tcb_spark_t1,MCC,3098,"12,0%",Du lịch (nếu chọn),tong,,ASIANA AIRLINES
+tcb_spark_t1,MCC,3099,"12,0%",Du lịch (nếu chọn),tong,,CATHAY PACIFIC
+tcb_spark_t1,MCC,3100,"12,0%",Du lịch (nếu chọn),tong,,MALAYSIAN AIRLINE SYSTEM
+tcb_spark_t1,MCC,3102,"12,0%",Du lịch (nếu chọn),tong,,IBERIA
+tcb_spark_t1,MCC,3103,"12,0%",Du lịch (nếu chọn),tong,,GARUDA (INDONESIA)
+tcb_spark_t1,MCC,3132,"12,0%",Du lịch (nếu chọn),tong,,FRONTIER
+tcb_spark_t1,MCC,3136,"12,0%",Du lịch (nếu chọn),tong,,QATAR AIRWAYS
+tcb_spark_t1,MCC,3144,"12,0%",Du lịch (nếu chọn),tong,,VIRGIN ATLANTIC
+tcb_spark_t1,MCC,3161,"12,0%",Du lịch (nếu chọn),tong,,ALL NIPPON AIRWAYS
+tcb_spark_t1,MCC,3174,"12,0%",Du lịch (nếu chọn),tong,,JETBLUE AIRWAYS
+tcb_spark_t1,MCC,3180,"12,0%",Du lịch (nếu chọn),tong,,WESTJET AIRLINES
+tcb_spark_t1,MCC,3182,"12,0%",Du lịch (nếu chọn),tong,,LOT (POLAND)
+tcb_spark_t1,MCC,3183,"12,0%",Du lịch (nếu chọn),tong,,OMAN AVIATION SERVICES
+tcb_spark_t1,MCC,3196,"12,0%",Du lịch (nếu chọn),tong,,HAWAIIAN AIR
+tcb_spark_t1,MCC,3206,"12,0%",Du lịch (nếu chọn),tong,,CHINA EASTERN AIRLINES
+tcb_spark_t1,MCC,3211,"12,0%",Du lịch (nếu chọn),tong,,NORWEGIAN
+tcb_spark_t1,MCC,3219,"12,0%",Du lịch (nếu chọn),tong,,COMPANIA PANAMENA DE AVIACION (COPA)
+tcb_spark_t1,MCC,3236,"12,0%",Du lịch (nếu chọn),tong,,AIR ARABIA AIRLINE-AIR ARAB
+tcb_spark_t1,MCC,3246,"12,0%",Du lịch (nếu chọn),tong,,RYANAIR
+tcb_spark_t1,MCC,3248,"12,0%",Du lịch (nếu chọn),tong,,TAM AIRLINES - TAM
+tcb_spark_t1,MCC,3256,"12,0%",Du lịch (nếu chọn),tong,,ALASKA AIRLINES INC.
+tcb_spark_t1,MCC,3260,"12,0%",Du lịch (nếu chọn),tong,,SPIRIT AIRLINES-SPIRIT
+tcb_spark_t1,MCC,3261,"12,0%",Du lịch (nếu chọn),tong,,AIR CHINA
+tcb_spark_t1,MCC,3294,"12,0%",Du lịch (nếu chọn),tong,,ETHIOPIAN AIRLINES
+tcb_spark_t1,MCC,3301,"12,0%",Du lịch (nếu chọn),tong,,WIZZ AIR
+tcb_spark_t1,MCC,3303,"12,0%",Du lịch (nếu chọn),tong,,TIGERAIR
+tcb_spark_t1,MCC,3308,"12,0%",Du lịch (nếu chọn),tong,,CHINA SOUTHERN AIRLINES
+tcb_spark_t1,MCC,4511,"12,0%",Du lịch (nếu chọn),tong,,AIR CARRIERS AIRLINES-NOT ELSEWHERE CLASSIFIED
+tcb_spark_t1,MCC,3245,"12,0%",Du lịch (nếu chọn),tong,,EASYJET AIRLINES
+tcb_spark_t1,MCC,3299,"12,0%",Du lịch (nếu chọn),tong,,WIDEROE'S FLYVESELSKAP
+tcb_spark_t1,MCC,4722,"12,0%",Du lịch (nếu chọn),tong,,TRAVEL AGENCIES AND TOUR OPERATORS
+tcb_spark_t1,MCC,7011,"12,0%",Du lịch (nếu chọn),tong,,"Khách sạn, resort, đặt phòng"
+tcb_spark_t1,MCC,5611,"12,0%",Thời trang (nếu chọn),tong,,MEN'S AND BOY'S CLOTHING AND ACCESSORIES STORES
+tcb_spark_t1,MCC,5631,"12,0%",Thời trang (nếu chọn),tong,,WOMEN'S ACCESSORY AND SPECIALTY STORES
+tcb_spark_t1,MCC,5641,"12,0%",Thời trang (nếu chọn),tong,,CHILDREN'S AND INFANT'S WEAR STORES
+tcb_spark_t1,MCC,5651,"12,0%",Thời trang (nếu chọn),tong,,FAMILY CLOTHING STORES
+tcb_spark_t1,MCC,5691,"12,0%",Thời trang (nếu chọn),tong,,MEN'S AND WOMEN'S CLOTHING STORES
+tcb_spark_t1,MCC,5699,"12,0%",Thời trang (nếu chọn),tong,,MISCELLANEOUS APPAREL AND ACCESSORY SHOPS
+tcb_spark_t1,MCC,5621,"12,0%",Thời trang (nếu chọn),tong,,WOMEN'S READY-TO-WEAR STORES
+tcb_spark_t1,MCC,5661,"12,0%",Thời trang (nếu chọn),tong,,SHOE STORES
+tcb_spark_t1,MCC,5655,"12,0%",Thời trang (nếu chọn),tong,,SPORTS AND RIDING APPAREL STORES
+tcb_spark_t1,MCC,5977,"12,0%",Thời trang (nếu chọn),tong,,COSMETIC STORES
+tcb_spark_t1,MCC,5944,"12,0%",Thời trang (nếu chọn),tong,,"JEWELRY STORES, WATCHES, CLOCKS, AND SILVERWARE STORES"
+tcb_spark_t1,MCC,7298,"12,0%",Thời trang (nếu chọn),tong,,HEALTH AND BEAUTY SPAS
+tcb_spark_t1,MCC,5941,"12,0%",Thời trang (nếu chọn),tong,,SPORTING GOODS STORES
+tcb_spark_t1,MCC,7230,"12,0%",Thời trang (nếu chọn),tong,,BEAUTY AND BARBER SHOPS
+tcb_spark_t1,MCC,7997,"12,0%",Thời trang (nếu chọn),tong,,MEMBERSHIP CLUBS
+tcb_spark_t1,MCC,5094,"12,0%",Thời trang (nếu chọn),tong,,"PRECIOUS STONES AND METALS, WATCHES, AND JEWELRY"
+tcb_spark_t1,NAME,WINMART,"6,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t1,NAME,AEON,"6,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant (cách viết tên trên giao dịch có thể khác; danh sách gốc ghi AEON Mart)"
+tcb_spark_t1,NAME,COOPMART,"6,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t1,NAME,CO.OPMART,"6,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant (cách viết tên trên giao dịch có thể khác; danh sách gốc ghi CoopMart)"
+tcb_spark_t1,NAME,BACH HOA XANH,"6,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t1,NAME,LOTTE MART,"6,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t1,NAME,FAMILY MART,"6,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t1,NAME,FAMILYMART,"6,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant (cách viết tên trên giao dịch có thể khác; danh sách gốc ghi Family Mart)"
+tcb_spark_t1,NAME,BIG C,"6,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t1,NAME,7-ELEVEN,"6,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t1,NAME,7 ELEVEN,"6,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant (cách viết tên trên giao dịch có thể khác; danh sách gốc ghi 7-Eleven)"
+tcb_spark_t1,NAME,CIRCLE K,"6,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t1,NAME,GS25,"6,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t1,NAME,FUJIMART,"6,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t1,MCC,1349,"6,0%",Nhà hàng (nếu chọn),tong,,REPSOL-RESTAURANTS
+tcb_spark_t1,MCC,1339,"6,0%",Nhà hàng (nếu chọn),tong,,MCDONALDS
+tcb_spark_t1,MCC,0074,"6,0%",Nhà hàng (nếu chọn),tong,,FAST FOOD RESTAURANTS
+tcb_spark_t1,MCC,5814,"6,0%",Nhà hàng (nếu chọn),tong,,FAST FOOD RESTAURANTS
+tcb_spark_t1,MCC,5813,"6,0%",Nhà hàng (nếu chọn),tong,,"Quán bar, pub, nightclub"
+tcb_spark_t1,MCC,5812,"6,0%",Nhà hàng (nếu chọn),tong,,EATING PLACES AND RESTAURANTS
+tcb_spark_t1,MCC,5811,"6,0%",Nhà hàng (nếu chọn),tong,,CATERERS
+tcb_spark_t1,MCC,2340,"6,0%",Nhà hàng (nếu chọn),tong,,MCDONALDS (FRANCHISES C.A.T.)
+tcb_spark_t1,MCC,0025,"6,0%",Nhà hàng (nếu chọn),tong,,BAR LOUNGE DISCO NIGHTCLUB TAVERN-ALCOHOLIC DRINKS
+tcb_spark_t1,MCC,5821,"6,0%",Nhà hàng (nếu chọn),tong,,EATING PLACES RESTAURANTS
+tcb_spark_t1,MCC,1341,"6,0%",Nhà hàng (nếu chọn),tong,,FROIZ
+tcb_spark_t1,MCC,2002,"6,0%",Nhà hàng (nếu chọn),tong,,FAST FOOD
+tcb_spark_t1,MCC,1399,"6,0%",Nhà hàng (nếu chọn),tong,,MAKRO-RESTAURANTS
+tcb_spark_t1,MCC,1347,"6,0%",Nhà hàng (nếu chọn),tong,,ALSA-RESTAURANTS
+tcb_spark_t1,MCC,1340,"6,0%",Nhà hàng (nếu chọn),tong,,MCDONALDS (FRANCHISES)
+tcb_spark_t1,MCC,0024,"6,0%",Nhà hàng (nếu chọn),tong,,EATING PLACES RESTAURANTS
+tcb_spark_t1,CHANNEL,E-COMMERCE,"6,0%",Chi tiêu trực tuyến (nếu chọn),tong,,"Mọi giao dịch online, trừ MCC loại trừ"
+tcb_spark_t1,ALL,,"0,1%",Chi tiêu khác,tong,,Chi tiêu ngoài nhóm đã chọn
+tcb_spark_t2,MCC,3000,"10,0%",Du lịch (nếu chọn),tong,,UNITED AIRLINES
+tcb_spark_t2,MCC,3001,"10,0%",Du lịch (nếu chọn),tong,,AMERICAN AIRLINES
+tcb_spark_t2,MCC,3005,"10,0%",Du lịch (nếu chọn),tong,,BRITISH AIRLINES
+tcb_spark_t2,MCC,3006,"10,0%",Du lịch (nếu chọn),tong,,JAPAN AIRLINES
+tcb_spark_t2,MCC,3007,"10,0%",Du lịch (nếu chọn),tong,,AIR FRANCE
+tcb_spark_t2,MCC,3008,"10,0%",Du lịch (nếu chọn),tong,,LUFTHANSA
+tcb_spark_t2,MCC,3009,"10,0%",Du lịch (nếu chọn),tong,,AIR CANADA
+tcb_spark_t2,MCC,3010,"10,0%",Du lịch (nếu chọn),tong,,ROYAL DUTCH AIRLINES (KLM)
+tcb_spark_t2,MCC,3013,"10,0%",Du lịch (nếu chọn),tong,,ITA AIRWAYS (FORMERLY ALITALIA)
+tcb_spark_t2,MCC,3014,"10,0%",Du lịch (nếu chọn),tong,,SAUDI ARABIAN AIRLINES
+tcb_spark_t2,MCC,3016,"10,0%",Du lịch (nếu chọn),tong,,SCANDINAVIAN AIRLINE SYSTEM (SAS)
+tcb_spark_t2,MCC,3017,"10,0%",Du lịch (nếu chọn),tong,,SOUTH AFRICAN AIRWAYS
+tcb_spark_t2,MCC,3020,"10,0%",Du lịch (nếu chọn),tong,,AIR-INDIA
+tcb_spark_t2,MCC,3022,"10,0%",Du lịch (nếu chọn),tong,,PHILIPPINE AIRLINES
+tcb_spark_t2,MCC,3024,"10,0%",Du lịch (nếu chọn),tong,,PAKISTAN INTERNATIONAL
+tcb_spark_t2,MCC,3025,"10,0%",Du lịch (nếu chọn),tong,,AIR NEW ZEALAND
+tcb_spark_t2,MCC,3026,"10,0%",Du lịch (nếu chọn),tong,,EMIRATES AIRLINES
+tcb_spark_t2,MCC,3028,"10,0%",Du lịch (nếu chọn),tong,,KM MALTA AIRLINES (FORMERLY AIR MALTA)
+tcb_spark_t2,MCC,3029,"10,0%",Du lịch (nếu chọn),tong,,SN BRUSSELS AIRLINES
+tcb_spark_t2,MCC,3030,"10,0%",Du lịch (nếu chọn),tong,,AEROLINEAS ARGENTINAS
+tcb_spark_t2,MCC,3031,"10,0%",Du lịch (nếu chọn),tong,,OLYMPIC AIRWAYS
+tcb_spark_t2,MCC,3032,"10,0%",Du lịch (nếu chọn),tong,,EL AL
+tcb_spark_t2,MCC,3034,"10,0%",Du lịch (nếu chọn),tong,,ETIHAD AIRWAYS
+tcb_spark_t2,MCC,3037,"10,0%",Du lịch (nếu chọn),tong,,EGYPTAIR
+tcb_spark_t2,MCC,3038,"10,0%",Du lịch (nếu chọn),tong,,KUWAIT AIRWAYS
+tcb_spark_t2,MCC,3040,"10,0%",Du lịch (nếu chọn),tong,,GULF AIR (BAHRAIN)
+tcb_spark_t2,MCC,3042,"10,0%",Du lịch (nếu chọn),tong,,FINNAIR
+tcb_spark_t2,MCC,3043,"10,0%",Du lịch (nếu chọn),tong,,AER LINGUS
+tcb_spark_t2,MCC,3044,"10,0%",Du lịch (nếu chọn),tong,,AIR LANKA
+tcb_spark_t2,MCC,3047,"10,0%",Du lịch (nếu chọn),tong,,TURKISH AIRLINES
+tcb_spark_t2,MCC,3048,"10,0%",Du lịch (nếu chọn),tong,,ROYAL AIR MAROC
+tcb_spark_t2,MCC,3050,"10,0%",Du lịch (nếu chọn),tong,,ICELANDAIR
+tcb_spark_t2,MCC,3051,"10,0%",Du lịch (nếu chọn),tong,,AUSTRIAN AIRLINES
+tcb_spark_t2,MCC,3052,"10,0%",Du lịch (nếu chọn),tong,,LAN AIRLINES
+tcb_spark_t2,MCC,3058,"10,0%",Du lịch (nếu chọn),tong,,DELTA
+tcb_spark_t2,MCC,3066,"10,0%",Du lịch (nếu chọn),tong,,SOUTHWEST
+tcb_spark_t2,MCC,3068,"10,0%",Du lịch (nếu chọn),tong,,AIR ASTANA
+tcb_spark_t2,MCC,3070,"10,0%",Du lịch (nếu chọn),tong,,FLY DUBAI
+tcb_spark_t2,MCC,3072,"10,0%",Du lịch (nếu chọn),tong,,CEBU PACIFIC AIRLINES
+tcb_spark_t2,MCC,3075,"10,0%",Du lịch (nếu chọn),tong,,SINGAPORE AIRLINES
+tcb_spark_t2,MCC,3076,"10,0%",Du lịch (nếu chọn),tong,,AEROMEXICO
+tcb_spark_t2,MCC,3077,"10,0%",Du lịch (nếu chọn),tong,,THAI AIRWAYS
+tcb_spark_t2,MCC,3078,"10,0%",Du lịch (nếu chọn),tong,,CHINA AIRLINES
+tcb_spark_t2,MCC,3079,"10,0%",Du lịch (nếu chọn),tong,,JETSTAR AIRWAYS
+tcb_spark_t2,MCC,3080,"10,0%",Du lịch (nếu chọn),tong,,SWOOP INC
+tcb_spark_t2,MCC,3082,"10,0%",Du lịch (nếu chọn),tong,,KOREAN AIRLINES
+tcb_spark_t2,MCC,3084,"10,0%",Du lịch (nếu chọn),tong,,EVA AIRWAYS
+tcb_spark_t2,MCC,3098,"10,0%",Du lịch (nếu chọn),tong,,ASIANA AIRLINES
+tcb_spark_t2,MCC,3099,"10,0%",Du lịch (nếu chọn),tong,,CATHAY PACIFIC
+tcb_spark_t2,MCC,3100,"10,0%",Du lịch (nếu chọn),tong,,MALAYSIAN AIRLINE SYSTEM
+tcb_spark_t2,MCC,3102,"10,0%",Du lịch (nếu chọn),tong,,IBERIA
+tcb_spark_t2,MCC,3103,"10,0%",Du lịch (nếu chọn),tong,,GARUDA (INDONESIA)
+tcb_spark_t2,MCC,3132,"10,0%",Du lịch (nếu chọn),tong,,FRONTIER
+tcb_spark_t2,MCC,3136,"10,0%",Du lịch (nếu chọn),tong,,QATAR AIRWAYS
+tcb_spark_t2,MCC,3144,"10,0%",Du lịch (nếu chọn),tong,,VIRGIN ATLANTIC
+tcb_spark_t2,MCC,3161,"10,0%",Du lịch (nếu chọn),tong,,ALL NIPPON AIRWAYS
+tcb_spark_t2,MCC,3174,"10,0%",Du lịch (nếu chọn),tong,,JETBLUE AIRWAYS
+tcb_spark_t2,MCC,3180,"10,0%",Du lịch (nếu chọn),tong,,WESTJET AIRLINES
+tcb_spark_t2,MCC,3182,"10,0%",Du lịch (nếu chọn),tong,,LOT (POLAND)
+tcb_spark_t2,MCC,3183,"10,0%",Du lịch (nếu chọn),tong,,OMAN AVIATION SERVICES
+tcb_spark_t2,MCC,3196,"10,0%",Du lịch (nếu chọn),tong,,HAWAIIAN AIR
+tcb_spark_t2,MCC,3206,"10,0%",Du lịch (nếu chọn),tong,,CHINA EASTERN AIRLINES
+tcb_spark_t2,MCC,3211,"10,0%",Du lịch (nếu chọn),tong,,NORWEGIAN
+tcb_spark_t2,MCC,3219,"10,0%",Du lịch (nếu chọn),tong,,COMPANIA PANAMENA DE AVIACION (COPA)
+tcb_spark_t2,MCC,3236,"10,0%",Du lịch (nếu chọn),tong,,AIR ARABIA AIRLINE-AIR ARAB
+tcb_spark_t2,MCC,3246,"10,0%",Du lịch (nếu chọn),tong,,RYANAIR
+tcb_spark_t2,MCC,3248,"10,0%",Du lịch (nếu chọn),tong,,TAM AIRLINES - TAM
+tcb_spark_t2,MCC,3256,"10,0%",Du lịch (nếu chọn),tong,,ALASKA AIRLINES INC.
+tcb_spark_t2,MCC,3260,"10,0%",Du lịch (nếu chọn),tong,,SPIRIT AIRLINES-SPIRIT
+tcb_spark_t2,MCC,3261,"10,0%",Du lịch (nếu chọn),tong,,AIR CHINA
+tcb_spark_t2,MCC,3294,"10,0%",Du lịch (nếu chọn),tong,,ETHIOPIAN AIRLINES
+tcb_spark_t2,MCC,3301,"10,0%",Du lịch (nếu chọn),tong,,WIZZ AIR
+tcb_spark_t2,MCC,3303,"10,0%",Du lịch (nếu chọn),tong,,TIGERAIR
+tcb_spark_t2,MCC,3308,"10,0%",Du lịch (nếu chọn),tong,,CHINA SOUTHERN AIRLINES
+tcb_spark_t2,MCC,4511,"10,0%",Du lịch (nếu chọn),tong,,AIR CARRIERS AIRLINES-NOT ELSEWHERE CLASSIFIED
+tcb_spark_t2,MCC,3245,"10,0%",Du lịch (nếu chọn),tong,,EASYJET AIRLINES
+tcb_spark_t2,MCC,3299,"10,0%",Du lịch (nếu chọn),tong,,WIDEROE'S FLYVESELSKAP
+tcb_spark_t2,MCC,4722,"10,0%",Du lịch (nếu chọn),tong,,TRAVEL AGENCIES AND TOUR OPERATORS
+tcb_spark_t2,MCC,7011,"10,0%",Du lịch (nếu chọn),tong,,"Khách sạn, resort, đặt phòng"
+tcb_spark_t2,MCC,5611,"10,0%",Thời trang (nếu chọn),tong,,MEN'S AND BOY'S CLOTHING AND ACCESSORIES STORES
+tcb_spark_t2,MCC,5631,"10,0%",Thời trang (nếu chọn),tong,,WOMEN'S ACCESSORY AND SPECIALTY STORES
+tcb_spark_t2,MCC,5641,"10,0%",Thời trang (nếu chọn),tong,,CHILDREN'S AND INFANT'S WEAR STORES
+tcb_spark_t2,MCC,5651,"10,0%",Thời trang (nếu chọn),tong,,FAMILY CLOTHING STORES
+tcb_spark_t2,MCC,5691,"10,0%",Thời trang (nếu chọn),tong,,MEN'S AND WOMEN'S CLOTHING STORES
+tcb_spark_t2,MCC,5699,"10,0%",Thời trang (nếu chọn),tong,,MISCELLANEOUS APPAREL AND ACCESSORY SHOPS
+tcb_spark_t2,MCC,5621,"10,0%",Thời trang (nếu chọn),tong,,WOMEN'S READY-TO-WEAR STORES
+tcb_spark_t2,MCC,5661,"10,0%",Thời trang (nếu chọn),tong,,SHOE STORES
+tcb_spark_t2,MCC,5655,"10,0%",Thời trang (nếu chọn),tong,,SPORTS AND RIDING APPAREL STORES
+tcb_spark_t2,MCC,5977,"10,0%",Thời trang (nếu chọn),tong,,COSMETIC STORES
+tcb_spark_t2,MCC,5944,"10,0%",Thời trang (nếu chọn),tong,,"JEWELRY STORES, WATCHES, CLOCKS, AND SILVERWARE STORES"
+tcb_spark_t2,MCC,7298,"10,0%",Thời trang (nếu chọn),tong,,HEALTH AND BEAUTY SPAS
+tcb_spark_t2,MCC,5941,"10,0%",Thời trang (nếu chọn),tong,,SPORTING GOODS STORES
+tcb_spark_t2,MCC,7230,"10,0%",Thời trang (nếu chọn),tong,,BEAUTY AND BARBER SHOPS
+tcb_spark_t2,MCC,7997,"10,0%",Thời trang (nếu chọn),tong,,MEMBERSHIP CLUBS
+tcb_spark_t2,MCC,5094,"10,0%",Thời trang (nếu chọn),tong,,"PRECIOUS STONES AND METALS, WATCHES, AND JEWELRY"
+tcb_spark_t2,NAME,WINMART,"4,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t2,NAME,AEON,"4,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant (cách viết tên trên giao dịch có thể khác; danh sách gốc ghi AEON Mart)"
+tcb_spark_t2,NAME,COOPMART,"4,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t2,NAME,CO.OPMART,"4,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant (cách viết tên trên giao dịch có thể khác; danh sách gốc ghi CoopMart)"
+tcb_spark_t2,NAME,BACH HOA XANH,"4,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t2,NAME,LOTTE MART,"4,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t2,NAME,FAMILY MART,"4,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t2,NAME,FAMILYMART,"4,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant (cách viết tên trên giao dịch có thể khác; danh sách gốc ghi Family Mart)"
+tcb_spark_t2,NAME,BIG C,"4,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t2,NAME,7-ELEVEN,"4,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t2,NAME,7 ELEVEN,"4,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant (cách viết tên trên giao dịch có thể khác; danh sách gốc ghi 7-Eleven)"
+tcb_spark_t2,NAME,CIRCLE K,"4,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t2,NAME,GS25,"4,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t2,NAME,FUJIMART,"4,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t2,MCC,1349,"4,0%",Nhà hàng (nếu chọn),tong,,REPSOL-RESTAURANTS
+tcb_spark_t2,MCC,1339,"4,0%",Nhà hàng (nếu chọn),tong,,MCDONALDS
+tcb_spark_t2,MCC,0074,"4,0%",Nhà hàng (nếu chọn),tong,,FAST FOOD RESTAURANTS
+tcb_spark_t2,MCC,5814,"4,0%",Nhà hàng (nếu chọn),tong,,FAST FOOD RESTAURANTS
+tcb_spark_t2,MCC,5813,"4,0%",Nhà hàng (nếu chọn),tong,,"Quán bar, pub, nightclub"
+tcb_spark_t2,MCC,5812,"4,0%",Nhà hàng (nếu chọn),tong,,EATING PLACES AND RESTAURANTS
+tcb_spark_t2,MCC,5811,"4,0%",Nhà hàng (nếu chọn),tong,,CATERERS
+tcb_spark_t2,MCC,2340,"4,0%",Nhà hàng (nếu chọn),tong,,MCDONALDS (FRANCHISES C.A.T.)
+tcb_spark_t2,MCC,0025,"4,0%",Nhà hàng (nếu chọn),tong,,BAR LOUNGE DISCO NIGHTCLUB TAVERN-ALCOHOLIC DRINKS
+tcb_spark_t2,MCC,5821,"4,0%",Nhà hàng (nếu chọn),tong,,EATING PLACES RESTAURANTS
+tcb_spark_t2,MCC,1341,"4,0%",Nhà hàng (nếu chọn),tong,,FROIZ
+tcb_spark_t2,MCC,2002,"4,0%",Nhà hàng (nếu chọn),tong,,FAST FOOD
+tcb_spark_t2,MCC,1399,"4,0%",Nhà hàng (nếu chọn),tong,,MAKRO-RESTAURANTS
+tcb_spark_t2,MCC,1347,"4,0%",Nhà hàng (nếu chọn),tong,,ALSA-RESTAURANTS
+tcb_spark_t2,MCC,1340,"4,0%",Nhà hàng (nếu chọn),tong,,MCDONALDS (FRANCHISES)
+tcb_spark_t2,MCC,0024,"4,0%",Nhà hàng (nếu chọn),tong,,EATING PLACES RESTAURANTS
+tcb_spark_t2,CHANNEL,E-COMMERCE,"4,0%",Chi tiêu trực tuyến (nếu chọn),tong,,"Mọi giao dịch online, trừ MCC loại trừ"
+tcb_spark_t2,ALL,,"0,1%",Chi tiêu khác,tong,,Chi tiêu ngoài nhóm đã chọn
+tcb_spark_t3,MCC,3000,"8,0%",Du lịch (nếu chọn),tong,,UNITED AIRLINES
+tcb_spark_t3,MCC,3001,"8,0%",Du lịch (nếu chọn),tong,,AMERICAN AIRLINES
+tcb_spark_t3,MCC,3005,"8,0%",Du lịch (nếu chọn),tong,,BRITISH AIRLINES
+tcb_spark_t3,MCC,3006,"8,0%",Du lịch (nếu chọn),tong,,JAPAN AIRLINES
+tcb_spark_t3,MCC,3007,"8,0%",Du lịch (nếu chọn),tong,,AIR FRANCE
+tcb_spark_t3,MCC,3008,"8,0%",Du lịch (nếu chọn),tong,,LUFTHANSA
+tcb_spark_t3,MCC,3009,"8,0%",Du lịch (nếu chọn),tong,,AIR CANADA
+tcb_spark_t3,MCC,3010,"8,0%",Du lịch (nếu chọn),tong,,ROYAL DUTCH AIRLINES (KLM)
+tcb_spark_t3,MCC,3013,"8,0%",Du lịch (nếu chọn),tong,,ITA AIRWAYS (FORMERLY ALITALIA)
+tcb_spark_t3,MCC,3014,"8,0%",Du lịch (nếu chọn),tong,,SAUDI ARABIAN AIRLINES
+tcb_spark_t3,MCC,3016,"8,0%",Du lịch (nếu chọn),tong,,SCANDINAVIAN AIRLINE SYSTEM (SAS)
+tcb_spark_t3,MCC,3017,"8,0%",Du lịch (nếu chọn),tong,,SOUTH AFRICAN AIRWAYS
+tcb_spark_t3,MCC,3020,"8,0%",Du lịch (nếu chọn),tong,,AIR-INDIA
+tcb_spark_t3,MCC,3022,"8,0%",Du lịch (nếu chọn),tong,,PHILIPPINE AIRLINES
+tcb_spark_t3,MCC,3024,"8,0%",Du lịch (nếu chọn),tong,,PAKISTAN INTERNATIONAL
+tcb_spark_t3,MCC,3025,"8,0%",Du lịch (nếu chọn),tong,,AIR NEW ZEALAND
+tcb_spark_t3,MCC,3026,"8,0%",Du lịch (nếu chọn),tong,,EMIRATES AIRLINES
+tcb_spark_t3,MCC,3028,"8,0%",Du lịch (nếu chọn),tong,,KM MALTA AIRLINES (FORMERLY AIR MALTA)
+tcb_spark_t3,MCC,3029,"8,0%",Du lịch (nếu chọn),tong,,SN BRUSSELS AIRLINES
+tcb_spark_t3,MCC,3030,"8,0%",Du lịch (nếu chọn),tong,,AEROLINEAS ARGENTINAS
+tcb_spark_t3,MCC,3031,"8,0%",Du lịch (nếu chọn),tong,,OLYMPIC AIRWAYS
+tcb_spark_t3,MCC,3032,"8,0%",Du lịch (nếu chọn),tong,,EL AL
+tcb_spark_t3,MCC,3034,"8,0%",Du lịch (nếu chọn),tong,,ETIHAD AIRWAYS
+tcb_spark_t3,MCC,3037,"8,0%",Du lịch (nếu chọn),tong,,EGYPTAIR
+tcb_spark_t3,MCC,3038,"8,0%",Du lịch (nếu chọn),tong,,KUWAIT AIRWAYS
+tcb_spark_t3,MCC,3040,"8,0%",Du lịch (nếu chọn),tong,,GULF AIR (BAHRAIN)
+tcb_spark_t3,MCC,3042,"8,0%",Du lịch (nếu chọn),tong,,FINNAIR
+tcb_spark_t3,MCC,3043,"8,0%",Du lịch (nếu chọn),tong,,AER LINGUS
+tcb_spark_t3,MCC,3044,"8,0%",Du lịch (nếu chọn),tong,,AIR LANKA
+tcb_spark_t3,MCC,3047,"8,0%",Du lịch (nếu chọn),tong,,TURKISH AIRLINES
+tcb_spark_t3,MCC,3048,"8,0%",Du lịch (nếu chọn),tong,,ROYAL AIR MAROC
+tcb_spark_t3,MCC,3050,"8,0%",Du lịch (nếu chọn),tong,,ICELANDAIR
+tcb_spark_t3,MCC,3051,"8,0%",Du lịch (nếu chọn),tong,,AUSTRIAN AIRLINES
+tcb_spark_t3,MCC,3052,"8,0%",Du lịch (nếu chọn),tong,,LAN AIRLINES
+tcb_spark_t3,MCC,3058,"8,0%",Du lịch (nếu chọn),tong,,DELTA
+tcb_spark_t3,MCC,3066,"8,0%",Du lịch (nếu chọn),tong,,SOUTHWEST
+tcb_spark_t3,MCC,3068,"8,0%",Du lịch (nếu chọn),tong,,AIR ASTANA
+tcb_spark_t3,MCC,3070,"8,0%",Du lịch (nếu chọn),tong,,FLY DUBAI
+tcb_spark_t3,MCC,3072,"8,0%",Du lịch (nếu chọn),tong,,CEBU PACIFIC AIRLINES
+tcb_spark_t3,MCC,3075,"8,0%",Du lịch (nếu chọn),tong,,SINGAPORE AIRLINES
+tcb_spark_t3,MCC,3076,"8,0%",Du lịch (nếu chọn),tong,,AEROMEXICO
+tcb_spark_t3,MCC,3077,"8,0%",Du lịch (nếu chọn),tong,,THAI AIRWAYS
+tcb_spark_t3,MCC,3078,"8,0%",Du lịch (nếu chọn),tong,,CHINA AIRLINES
+tcb_spark_t3,MCC,3079,"8,0%",Du lịch (nếu chọn),tong,,JETSTAR AIRWAYS
+tcb_spark_t3,MCC,3080,"8,0%",Du lịch (nếu chọn),tong,,SWOOP INC
+tcb_spark_t3,MCC,3082,"8,0%",Du lịch (nếu chọn),tong,,KOREAN AIRLINES
+tcb_spark_t3,MCC,3084,"8,0%",Du lịch (nếu chọn),tong,,EVA AIRWAYS
+tcb_spark_t3,MCC,3098,"8,0%",Du lịch (nếu chọn),tong,,ASIANA AIRLINES
+tcb_spark_t3,MCC,3099,"8,0%",Du lịch (nếu chọn),tong,,CATHAY PACIFIC
+tcb_spark_t3,MCC,3100,"8,0%",Du lịch (nếu chọn),tong,,MALAYSIAN AIRLINE SYSTEM
+tcb_spark_t3,MCC,3102,"8,0%",Du lịch (nếu chọn),tong,,IBERIA
+tcb_spark_t3,MCC,3103,"8,0%",Du lịch (nếu chọn),tong,,GARUDA (INDONESIA)
+tcb_spark_t3,MCC,3132,"8,0%",Du lịch (nếu chọn),tong,,FRONTIER
+tcb_spark_t3,MCC,3136,"8,0%",Du lịch (nếu chọn),tong,,QATAR AIRWAYS
+tcb_spark_t3,MCC,3144,"8,0%",Du lịch (nếu chọn),tong,,VIRGIN ATLANTIC
+tcb_spark_t3,MCC,3161,"8,0%",Du lịch (nếu chọn),tong,,ALL NIPPON AIRWAYS
+tcb_spark_t3,MCC,3174,"8,0%",Du lịch (nếu chọn),tong,,JETBLUE AIRWAYS
+tcb_spark_t3,MCC,3180,"8,0%",Du lịch (nếu chọn),tong,,WESTJET AIRLINES
+tcb_spark_t3,MCC,3182,"8,0%",Du lịch (nếu chọn),tong,,LOT (POLAND)
+tcb_spark_t3,MCC,3183,"8,0%",Du lịch (nếu chọn),tong,,OMAN AVIATION SERVICES
+tcb_spark_t3,MCC,3196,"8,0%",Du lịch (nếu chọn),tong,,HAWAIIAN AIR
+tcb_spark_t3,MCC,3206,"8,0%",Du lịch (nếu chọn),tong,,CHINA EASTERN AIRLINES
+tcb_spark_t3,MCC,3211,"8,0%",Du lịch (nếu chọn),tong,,NORWEGIAN
+tcb_spark_t3,MCC,3219,"8,0%",Du lịch (nếu chọn),tong,,COMPANIA PANAMENA DE AVIACION (COPA)
+tcb_spark_t3,MCC,3236,"8,0%",Du lịch (nếu chọn),tong,,AIR ARABIA AIRLINE-AIR ARAB
+tcb_spark_t3,MCC,3246,"8,0%",Du lịch (nếu chọn),tong,,RYANAIR
+tcb_spark_t3,MCC,3248,"8,0%",Du lịch (nếu chọn),tong,,TAM AIRLINES - TAM
+tcb_spark_t3,MCC,3256,"8,0%",Du lịch (nếu chọn),tong,,ALASKA AIRLINES INC.
+tcb_spark_t3,MCC,3260,"8,0%",Du lịch (nếu chọn),tong,,SPIRIT AIRLINES-SPIRIT
+tcb_spark_t3,MCC,3261,"8,0%",Du lịch (nếu chọn),tong,,AIR CHINA
+tcb_spark_t3,MCC,3294,"8,0%",Du lịch (nếu chọn),tong,,ETHIOPIAN AIRLINES
+tcb_spark_t3,MCC,3301,"8,0%",Du lịch (nếu chọn),tong,,WIZZ AIR
+tcb_spark_t3,MCC,3303,"8,0%",Du lịch (nếu chọn),tong,,TIGERAIR
+tcb_spark_t3,MCC,3308,"8,0%",Du lịch (nếu chọn),tong,,CHINA SOUTHERN AIRLINES
+tcb_spark_t3,MCC,4511,"8,0%",Du lịch (nếu chọn),tong,,AIR CARRIERS AIRLINES-NOT ELSEWHERE CLASSIFIED
+tcb_spark_t3,MCC,3245,"8,0%",Du lịch (nếu chọn),tong,,EASYJET AIRLINES
+tcb_spark_t3,MCC,3299,"8,0%",Du lịch (nếu chọn),tong,,WIDEROE'S FLYVESELSKAP
+tcb_spark_t3,MCC,4722,"8,0%",Du lịch (nếu chọn),tong,,TRAVEL AGENCIES AND TOUR OPERATORS
+tcb_spark_t3,MCC,7011,"8,0%",Du lịch (nếu chọn),tong,,"Khách sạn, resort, đặt phòng"
+tcb_spark_t3,MCC,5611,"8,0%",Thời trang (nếu chọn),tong,,MEN'S AND BOY'S CLOTHING AND ACCESSORIES STORES
+tcb_spark_t3,MCC,5631,"8,0%",Thời trang (nếu chọn),tong,,WOMEN'S ACCESSORY AND SPECIALTY STORES
+tcb_spark_t3,MCC,5641,"8,0%",Thời trang (nếu chọn),tong,,CHILDREN'S AND INFANT'S WEAR STORES
+tcb_spark_t3,MCC,5651,"8,0%",Thời trang (nếu chọn),tong,,FAMILY CLOTHING STORES
+tcb_spark_t3,MCC,5691,"8,0%",Thời trang (nếu chọn),tong,,MEN'S AND WOMEN'S CLOTHING STORES
+tcb_spark_t3,MCC,5699,"8,0%",Thời trang (nếu chọn),tong,,MISCELLANEOUS APPAREL AND ACCESSORY SHOPS
+tcb_spark_t3,MCC,5621,"8,0%",Thời trang (nếu chọn),tong,,WOMEN'S READY-TO-WEAR STORES
+tcb_spark_t3,MCC,5661,"8,0%",Thời trang (nếu chọn),tong,,SHOE STORES
+tcb_spark_t3,MCC,5655,"8,0%",Thời trang (nếu chọn),tong,,SPORTS AND RIDING APPAREL STORES
+tcb_spark_t3,MCC,5977,"8,0%",Thời trang (nếu chọn),tong,,COSMETIC STORES
+tcb_spark_t3,MCC,5944,"8,0%",Thời trang (nếu chọn),tong,,"JEWELRY STORES, WATCHES, CLOCKS, AND SILVERWARE STORES"
+tcb_spark_t3,MCC,7298,"8,0%",Thời trang (nếu chọn),tong,,HEALTH AND BEAUTY SPAS
+tcb_spark_t3,MCC,5941,"8,0%",Thời trang (nếu chọn),tong,,SPORTING GOODS STORES
+tcb_spark_t3,MCC,7230,"8,0%",Thời trang (nếu chọn),tong,,BEAUTY AND BARBER SHOPS
+tcb_spark_t3,MCC,7997,"8,0%",Thời trang (nếu chọn),tong,,MEMBERSHIP CLUBS
+tcb_spark_t3,MCC,5094,"8,0%",Thời trang (nếu chọn),tong,,"PRECIOUS STONES AND METALS, WATCHES, AND JEWELRY"
+tcb_spark_t3,NAME,WINMART,"2,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t3,NAME,AEON,"2,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant (cách viết tên trên giao dịch có thể khác; danh sách gốc ghi AEON Mart)"
+tcb_spark_t3,NAME,COOPMART,"2,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t3,NAME,CO.OPMART,"2,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant (cách viết tên trên giao dịch có thể khác; danh sách gốc ghi CoopMart)"
+tcb_spark_t3,NAME,BACH HOA XANH,"2,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t3,NAME,LOTTE MART,"2,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t3,NAME,FAMILY MART,"2,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t3,NAME,FAMILYMART,"2,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant (cách viết tên trên giao dịch có thể khác; danh sách gốc ghi Family Mart)"
+tcb_spark_t3,NAME,BIG C,"2,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t3,NAME,7-ELEVEN,"2,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t3,NAME,7 ELEVEN,"2,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant (cách viết tên trên giao dịch có thể khác; danh sách gốc ghi 7-Eleven)"
+tcb_spark_t3,NAME,CIRCLE K,"2,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t3,NAME,GS25,"2,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t3,NAME,FUJIMART,"2,0%",Siêu thị (nếu chọn),tong,,"Chỉ các chuỗi siêu thị trong danh sách, xác định theo tên merchant"
+tcb_spark_t3,MCC,1349,"2,0%",Nhà hàng (nếu chọn),tong,,REPSOL-RESTAURANTS
+tcb_spark_t3,MCC,1339,"2,0%",Nhà hàng (nếu chọn),tong,,MCDONALDS
+tcb_spark_t3,MCC,0074,"2,0%",Nhà hàng (nếu chọn),tong,,FAST FOOD RESTAURANTS
+tcb_spark_t3,MCC,5814,"2,0%",Nhà hàng (nếu chọn),tong,,FAST FOOD RESTAURANTS
+tcb_spark_t3,MCC,5813,"2,0%",Nhà hàng (nếu chọn),tong,,"Quán bar, pub, nightclub"
+tcb_spark_t3,MCC,5812,"2,0%",Nhà hàng (nếu chọn),tong,,EATING PLACES AND RESTAURANTS
+tcb_spark_t3,MCC,5811,"2,0%",Nhà hàng (nếu chọn),tong,,CATERERS
+tcb_spark_t3,MCC,2340,"2,0%",Nhà hàng (nếu chọn),tong,,MCDONALDS (FRANCHISES C.A.T.)
+tcb_spark_t3,MCC,0025,"2,0%",Nhà hàng (nếu chọn),tong,,BAR LOUNGE DISCO NIGHTCLUB TAVERN-ALCOHOLIC DRINKS
+tcb_spark_t3,MCC,5821,"2,0%",Nhà hàng (nếu chọn),tong,,EATING PLACES RESTAURANTS
+tcb_spark_t3,MCC,1341,"2,0%",Nhà hàng (nếu chọn),tong,,FROIZ
+tcb_spark_t3,MCC,2002,"2,0%",Nhà hàng (nếu chọn),tong,,FAST FOOD
+tcb_spark_t3,MCC,1399,"2,0%",Nhà hàng (nếu chọn),tong,,MAKRO-RESTAURANTS
+tcb_spark_t3,MCC,1347,"2,0%",Nhà hàng (nếu chọn),tong,,ALSA-RESTAURANTS
+tcb_spark_t3,MCC,1340,"2,0%",Nhà hàng (nếu chọn),tong,,MCDONALDS (FRANCHISES)
+tcb_spark_t3,MCC,0024,"2,0%",Nhà hàng (nếu chọn),tong,,EATING PLACES RESTAURANTS
+tcb_spark_t3,CHANNEL,E-COMMERCE,"2,0%",Chi tiêu trực tuyến (nếu chọn),tong,,"Mọi giao dịch online, trừ MCC loại trừ"
+tcb_spark_t3,ALL,,"0,1%",Chi tiêu khác,tong,,Chi tiêu ngoài nhóm đã chọn

@@ -54,3 +54,6 @@ vib_max_starter,tong,500.000,Kỳ sao kê,"Tổng điểm thưởng tối đa/k�
 vp_zjcb,an_uong,500.000,Kỳ sao kê,Ăn uống; tổng mọi nhóm tối đa 1.000.000đ/kỳ
 vp_zjcb,giaitri_fitness,500.000,Kỳ sao kê,Giải trí & Fitness; tổng mọi nhóm tối đa 1.000.000đ/kỳ
 vp_zjcb,dichuyen_doan,500.000,Kỳ sao kê,Di chuyển & đặt đồ ăn; tổng mọi nhóm tối đa 1.000.000đ/kỳ
+tcb_spark_t1,tong,1.000.000,Tháng,"Tổng điểm U-Point tối đa/tháng (1 điểm = 1đ), gồm cả mức 0,1%; tính chung cho mỗi khách hàng và mỗi tài khoản thẻ (gồm thẻ chính và phụ)"
+tcb_spark_t2,tong,700.000,Tháng,"Tổng điểm U-Point tối đa/tháng (1 điểm = 1đ), gồm cả mức 0,1%; tính chung cho mỗi khách hàng và mỗi tài khoản thẻ (gồm thẻ chính và phụ)"
+tcb_spark_t3,tong,500.000,Tháng,"Tổng điểm U-Point tối đa/tháng (1 điểm = 1đ), gồm cả mức 0,1%; tính chung cho mỗi khách hàng và mỗi tài khoản thẻ (gồm thẻ chính và phụ)"
