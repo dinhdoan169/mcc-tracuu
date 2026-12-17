@@ -9,6 +9,8 @@ import { CardsScreen } from './screens/CardsScreen';
 import { WalletScreen } from './screens/WalletScreen';
 import { MerchantSheet } from './screens/MerchantSheet';
 import { CardSheet } from './screens/CardSheet';
+import { InstallScreen } from './screens/InstallScreen';
+import { isStandalone } from './lib/pwa';
 
 type SheetItem = { type: 'merchant'; key: string } | { type: 'card'; product: string };
 
@@ -24,6 +26,8 @@ export default function App() {
   const [ownedRaw, setOwnedRaw] = useOwnedCards();
   // Chỉ quyết định một lần lúc mở app, để việc chọn thẻ trong lúc onboarding không thoát màn hình
   const [onboarding, setOnboarding] = useState(() => ownedRaw === null);
+  // Mở bằng trình duyệt thì bước đầu là hướng dẫn cài app; mở từ app đã cài thì bỏ qua
+  const [installStep, setInstallStep] = useState(() => ownedRaw === null && !isStandalone());
   const [tab, setTab] = useState<Tab>('search');
   const [sheets, setSheets] = useState<SheetItem[]>([]);
 
@@ -50,6 +54,10 @@ export default function App() {
     goTab: (t) => { setSheets([]); setTab(t); window.scrollTo(0, 0); },
   }, [db, owned, push, setOwnedRaw]);
 
+  // Hướng dẫn cài không cần dữ liệu nên hiện ngay, không chờ tải
+  if (onboarding && installStep) {
+    return <Shell><InstallScreen onSkip={() => { setInstallStep(false); window.scrollTo(0, 0); }} /></Shell>;
+  }
   if (error) return <Shell><div className="loading"><p>Không tải được dữ liệu. Kiểm tra mạng rồi thử lại.<br /><small>{error}</small></p></div></Shell>;
   if (!ctx) return <Shell><div className="loading"><div><div className="spinner" />Đang tải dữ liệu…</div></div></Shell>;
 

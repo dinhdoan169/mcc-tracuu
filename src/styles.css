@@ -244,3 +244,19 @@ button.row:active { background: rgba(255, 255, 255, 0.05); }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 .clamp3 { display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* ---------- Onboarding: cài app ---------- */
+.btn-secondary {
+  height: 50px; width: 100%; border-radius: 999px; background: var(--surface-pill); color: var(--text-primary);
+  font-weight: 600; font-size: 17px;
+}
+.install-icon { display: block; width: 72px; height: 72px; border-radius: 18px; margin: 8px 0 16px; box-shadow: 0 10px 30px rgba(5, 8, 40, 0.5); }
+.install-steps { display: flex; flex-direction: column; gap: 14px; }
+.install-step { display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.45; }
+.install-step b { font-weight: 600; }
+.install-n {
+  flex: none; width: 26px; height: 26px; border-radius: 13px; background: #fff; color: #15154a;
+  font-size: 14px; font-weight: 700; display: grid; place-items: center; margin-top: 1px;
+}
+.inline-ic { display: inline-block; vertical-align: -3px; margin: 0 2px; }
+.install-actions { display: flex; flex-direction: column; gap: 10px; margin-top: 24px; }
