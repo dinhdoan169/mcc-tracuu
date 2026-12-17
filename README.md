@@ -48,6 +48,8 @@ Thư mục `dist/` là app hoàn chỉnh. Cách đơn giản nhất: kéo thả 
 
 **GitHub Pages (miễn phí, có sẵn trong repo):** file `.github/workflows/deploy.yml` tự build và đăng app mỗi khi đẩy code lên nhánh `main`. Chỉ cần bật một lần: vào repo → Settings → Pages → mục Source chọn **GitHub Actions**. App sẽ có địa chỉ `https://<tên-tài-khoản>.github.io/<tên-repo>/`. Lưu ý: tài khoản GitHub miễn phí chỉ dùng Pages được với repo Public.
 
+**Tên miền riêng:** app đang chạy tại `https://cashback.congcutienich.com`. Cấu hình gồm: bản ghi DNS `CNAME` tên `cashback` trỏ về `dinhdoan169.github.io`, ô Custom domain trong Settings → Pages, và file `public/CNAME`.
+
 **Quy trình cập nhật dữ liệu:** sửa Sheet → `npm run sync` → đẩy code lên GitHub (Pages tự đăng lại); nếu dùng Netlify Drop thì `npm run build` rồi kéo thả lại `dist/`. Người dùng sẽ nhận dữ liệu mới ở lần mở app kế tiếp.
 
 ## Cấu trúc code
