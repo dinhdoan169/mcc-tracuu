@@ -30,11 +30,15 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png}'],
-        // data.json: dùng bản đã lưu ngay, đồng thời tải bản mới ở nền
+        // Có bản mới thì dùng ngay, không đợi đóng hết tab
+        skipWaiting: true,
+        clientsClaim: true,
+        cleanupOutdatedCaches: true,
+        // data.json: ưu tiên tải bản mới; mạng chậm/mất mạng thì dùng bản đã lưu
         runtimeCaching: [{
           urlPattern: ({ url }) => url.pathname.endsWith('/data.json'),
-          handler: 'StaleWhileRevalidate',
-          options: { cacheName: 'data' },
+          handler: 'NetworkFirst',
+          options: { cacheName: 'data', networkTimeoutSeconds: 4 },
         }],
       },
     }),
