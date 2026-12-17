@@ -22,7 +22,7 @@ export function InstallScreen({ onSkip }: { onSkip: () => void }) {
       <h1 className="screen-title">{done ? 'Đã cài xong' : 'Cài app vào màn hình chính'}</h1>
       <p className="screen-sub">
         {done
-          ? 'Mở app Thẻ Hoàn Tiền từ màn hình chính để bắt đầu chọn thẻ.'
+          ? 'Mở app Tra cứu Cashback từ màn hình chính để bắt đầu chọn thẻ.'
           : 'Mở nhanh như app thật, chạy toàn màn hình và tra được cả khi mất mạng. Miễn phí, không cần tải từ kho ứng dụng.'}
       </p>
 

@@ -13,8 +13,8 @@ export default defineConfig({
       filename: 'sw.js',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
       manifest: {
-        name: 'Thẻ Hoàn Tiền',
-        short_name: 'Hoàn Tiền',
+        name: 'Tra cứu Cashback',
+        short_name: 'Tra cứu Cashback',
         description: 'Tra cứu cửa hàng để biết nên quẹt thẻ nào được hoàn tiền nhiều nhất.',
         lang: 'vi',
         start_url: './',

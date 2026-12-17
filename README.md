@@ -1,4 +1,4 @@
-# Thẻ Hoàn Tiền
+# Tra cứu Cashback
 
 App (PWA, ưu tiên điện thoại): gõ tên cửa hàng **trước khi quẹt**, app cho biết thẻ nào trong ví của bạn hoàn tiền nhiều nhất. Không cần đăng nhập, danh sách thẻ lưu ngay trên máy người dùng.
 
