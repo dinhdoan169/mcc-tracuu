@@ -31,6 +31,11 @@ export function CardSheet({ product }: { product: string }) {
         <span className="mn">{card.name}</span>
       </div>
       <h2 className="title3" style={{ textAlign: 'center' }}>{card.bank} {card.name}</h2>
+      {card.status && (
+        <p style={{ textAlign: 'center', marginTop: 8 }}>
+          <span className="badge warn"><Icon name="info" size={13} /> {card.status === 'Chưa xác minh' ? 'Chưa xác minh với thể lệ gốc, vui lòng kiểm tra lại với ngân hàng' : card.status}</span>
+        </p>
+      )}
 
       {cards.length > 1 && (
         <>
@@ -121,7 +126,10 @@ export function CardSheet({ product }: { product: string }) {
 function CategoryRow({ c }: { c: CategorySummary }) {
   const { db } = useApp();
   const [open, setOpen] = useState(false);
-  const scope = c.type === 'ALL' ? 'Mọi giao dịch còn lại' : c.type === 'CHANNEL' ? 'Mọi giao dịch online' : `${c.values.length} mã MCC`;
+  const expandable = c.type === 'MCC' || c.type === 'NAME';
+  const scope = c.type === 'ALL' ? 'Mọi giao dịch còn lại'
+    : c.type === 'CHANNEL' ? (c.values.includes('POS') ? 'Mọi giao dịch tại quầy' : 'Mọi giao dịch online')
+    : c.type === 'NAME' ? `${c.values.length} cửa hàng` : `${c.values.length} mã MCC`;
   const sub = [
     scope,
     c.minAmount ? `GD từ ${fmtShortMoney(c.minAmount)}` : '',
@@ -129,17 +137,17 @@ function CategoryRow({ c }: { c: CategorySummary }) {
   ].filter(Boolean).join(' · ');
   return (
     <>
-      <button className="row" onClick={() => c.type === 'MCC' && setOpen(!open)} aria-expanded={c.type === 'MCC' ? open : undefined}>
+      <button className="row" onClick={() => expandable && setOpen(!open)} aria-expanded={expandable ? open : undefined}>
         <div className="grow">
           <div className="t">{c.category}</div>
           <div className="s">{sub}</div>
         </div>
         <span className="v">{fmtRate(c.rate)}</span>
-        {c.type === 'MCC' && <span className="chev" style={{ transform: open ? 'rotate(90deg)' : undefined }}><Icon name="chevron" size={18} /></span>}
+        {expandable && <span className="chev" style={{ transform: open ? 'rotate(90deg)' : undefined }}><Icon name="chevron" size={18} /></span>}
       </button>
       {open && (
         <div className="chips">
-          {c.values.map((v) => <span key={v} className="chip"><b>{v}</b>{db.mcc[v] ?? ''}</span>)}
+          {c.values.map((v) => <span key={v} className="chip"><b>{v}</b>{c.type === 'MCC' ? db.mcc[v] ?? '' : ''}</span>)}
         </div>
       )}
     </>

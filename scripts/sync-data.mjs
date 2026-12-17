@@ -165,7 +165,7 @@ const data = {
   generatedAt: new Date().toISOString(),
   cards: t.cards.map((c) => ({
     id: c.card_id, product: c.product_id || c.card_id, bank: c.bank, name: c.card_name,
-    tier: c.tier || '', note: c.note || '', source: c.source || '', logo: bankLogo[c.bank] || '',
+    tier: c.tier || '', note: c.note || '', source: c.source || '', status: c.status || '', logo: bankLogo[c.bank] || '',
   })),
   caps: t.caps.map((c) => ({
     card: c.card_id, group: c.cap_group, amount: parseAmount(c.cap_amount), period: c.period || '', note: c.note || '',

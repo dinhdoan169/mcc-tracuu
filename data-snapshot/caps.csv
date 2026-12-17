@@ -8,3 +8,36 @@ vp_stepup_t2,online,700.000,Kỳ sao kê,
 vp_stepup_t2,an_uong,200.000,Kỳ sao kê,
 vp_stepup_t3,online,300.000,Kỳ sao kê,
 vp_stepup_t3,an_uong,100.000,Kỳ sao kê,
+hsbc_liveplus,amthuc_muasam,200.000,Tháng dương lịch,"Dùng chung cho Ẩm thực và Mua sắm; tính từ ngày 1 đến cuối tháng, không theo kỳ sao kê"
+bidv_cbo_t1,shopee_tiktok,300.000,Tháng,"Shopee, TiktokShop. Nằm trong tổng 500.000/tháng (KH Private/Elite: tổng 600.000)"
+bidv_cbo_t1,tong,500.000,Tháng,"Tổng hoàn tối đa/tháng, gồm cả Shopee/TiktokShop. KH Private/Elite: 600.000. Trang sản phẩm ghi 600.000"
+bidv_cbo_t2,shopee_tiktok,150.000,Tháng,"Shopee, TiktokShop. Nằm trong tổng 200.000/tháng (KH Private/Elite: tổng 300.000)"
+bidv_cbo_t2,tong,200.000,Tháng,"Tổng hoàn tối đa/tháng, gồm cả Shopee/TiktokShop. KH Private/Elite: 300.000. Trang sản phẩm ghi 300.000"
+bidv_cb360,sieuthi,300.000,Tháng,Siêu thị. Nằm trong tổng 500.000/tháng (KH Private/Elite: tổng 600.000)
+bidv_cb360,tong,500.000,Tháng,"Tổng hoàn tối đa/tháng, gồm cả siêu thị. KH Private/Elite: 600.000"
+acb_visa_plat,an_uong,100.000,Tháng,Điểm ACB Rewards
+acb_visa_plat,mua_sam,100.000,Tháng,Điểm ACB Rewards. Tổng 3 hạng mục tối đa 300.000 điểm/tháng
+tcb_sig_t1,nhahang_dulich,2.000.000,Tháng,"Điểm hoàn tiền, dùng chung cho Nhà hàng đối tác, Nhà hàng, Du lịch/Khách sạn. Trang sản phẩm có chỗ ghi tối đa 3.000.000 điểm/tháng (chưa thống nhất)."
+tcb_sig_t1,thuong_100tr,2.000.000,Tháng,"Điểm U-Point thưởng; đồng thời tối đa 10.000.000 điểm/năm. Dùng chung cho Giáo dục, Bảo hiểm và mua sắm trực tiếp tại nước ngoài."
+tcb_sig_t2,nhahang_dulich,2.000.000,Tháng,"Điểm hoàn tiền, dùng chung cho Nhà hàng đối tác, Nhà hàng, Du lịch/Khách sạn. Trang sản phẩm có chỗ ghi tối đa 3.000.000 điểm/tháng (chưa thống nhất)."
+shinhan_365cb,sieuthi,400.000,Kỳ sao kê,"Hoàn tiền đặc biệt I (siêu thị, cửa hàng thực phẩm)"
+vib_cashback_t1,danh_muc,2.000.000,Kỳ sao kê,Dùng chung cho nhóm danh mục đã đăng ký
+vib_cashback_t2,danh_muc,1.000.000,Kỳ sao kê,Chưa xác minh: mức 1 triệu chỉ thấy ở nguồn thứ cấp (Rabbit Care 11/2026)
+vib_cashback_t3,danh_muc,800.000,Kỳ sao kê,Chưa xác minh: mức 800.000 lấy từ trang VIB cũ + nguồn thứ cấp
+vib_online_plus,tong,600.000,Kỳ sao kê,"Chưa xác minh: chưa rõ hạn mức áp dụng chung cả mức 0,1% hay chỉ mức online"
+cake_freedom,tmdt,200.000,Kỳ sao kê,Sàn thương mại điện tử; tổng mọi danh mục tối đa 1.000.000đ/kỳ
+cake_freedom,dulich,200.000,Kỳ sao kê,"Đại lý du lịch, vận hành tour; tổng mọi danh mục tối đa 1.000.000đ/kỳ"
+cake_freedom,thoitrang,200.000,Kỳ sao kê,Thời trang; tổng mọi danh mục tối đa 1.000.000đ/kỳ
+cake_freedom,sieuthi,200.000,Kỳ sao kê,Siêu thị; tổng mọi danh mục tối đa 1.000.000đ/kỳ
+cake_freedom,anuong,200.000,Kỳ sao kê,Ăn uống; tổng mọi danh mục tối đa 1.000.000đ/kỳ
+cake_freedom,dichuyen,200.000,Kỳ sao kê,Di chuyển; tổng mọi danh mục tối đa 1.000.000đ/kỳ
+cake_freedom,tienloi,200.000,Kỳ sao kê,Cửa hàng tiện lợi; tổng mọi danh mục tối đa 1.000.000đ/kỳ
+cake_freedom,baohiem,200.000,Kỳ sao kê,Bảo hiểm; tổng mọi danh mục tối đa 1.000.000đ/kỳ
+cake_freedom,khachsan,200.000,Kỳ sao kê,Khách sạn & lưu trú; tổng mọi danh mục tối đa 1.000.000đ/kỳ
+cake_freedom,dvcn_vi,200.000,Kỳ sao kê,"Dịch vụ chuyên nghiệp, Ví điện tử; tổng mọi danh mục tối đa 1.000.000đ/kỳ"
+cake_freedom,hangkhong,200.000,Kỳ sao kê,Hàng không; tổng mọi danh mục tối đa 1.000.000đ/kỳ
+cake_freedom,rapphim,200.000,Kỳ sao kê,Rạp chiếu phim; tổng mọi danh mục tối đa 1.000.000đ/kỳ
+cake_freedom,tong_ky,1.000.000,Kỳ sao kê,Tổng tiền hoàn tối đa/khách hàng/kỳ cho tất cả danh mục; cần tổng chi tiêu hợp lệ từ 5.000.000đ/kỳ
+tpbank_evo_t1,online,500.000,Kỳ sao kê,Hoàn tối đa/KH/thẻ chính/kỳ (từ 21/10/2025)
+tpbank_evo_t2,online,500.000,Kỳ sao kê,Hoàn tối đa/KH/thẻ chính/kỳ (từ 21/10/2025)
+tpbank_evo_t3,online,500.000,Kỳ sao kê,Hoàn tối đa/KH/thẻ chính/kỳ (từ 21/10/2025)

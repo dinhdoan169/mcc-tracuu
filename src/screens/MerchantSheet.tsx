@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { cardLabel, useApp } from '../context';
 import { Icon } from '../components/Icon';
 import { BankLogo } from '../components/BankLogo';
-import { bestOfProduct, rank, suggest, variantsOf, type Result } from '../lib/engine';
+import { bestOfProduct, isIssuing, rank, suggest, variantsOf, type Result } from '../lib/engine';
 import { fmtRate, fmtShortMoney } from '../lib/format';
 import type { Channel } from '../lib/types';
 
@@ -21,7 +21,7 @@ export function MerchantSheet({ entityKey }: { entityKey: string }) {
   const ownedCards = owned.map((id) => db.cardById.get(id)!).filter(Boolean);
   const hasOwned = ownedCards.length > 0;
   // Chưa chọn thẻ: so sánh mọi sản phẩm (mỗi sản phẩm lấy bậc tốt nhất)
-  const pool = hasOwned ? ownedCards : [...db.products.values()].map((cards) => bestOfProduct(db, cards, txn, null).card);
+  const pool = hasOwned ? ownedCards : [...db.products.values()].filter((cards) => isIssuing(cards[0])).map((cards) => bestOfProduct(db, cards, txn, null).card);
   const results = rank(db, pool, txn, null);
   const best = results.filter((r) => r.best);
   const others = results.filter((r) => !r.best);
@@ -124,9 +124,10 @@ function Hero({ r, onOpen, tie }: { r: Result; onOpen: () => void; tie: boolean 
       <div className="label" style={{ marginTop: 6 }}>{r.rule?.category}</div>
       <div className="cond">
         {conditions(r).map((c) => <span key={c} className="badge">{c}</span>)}
+        {r.card.status && <span className="badge warn"><Icon name="info" size={13} /> {r.card.status}</span>}
         {r.blocked.map((b) => <span key={b.note} className="badge warn"><Icon name="info" size={13} /> {b.note.split(',')[0]}: không tính {b.appliesTo.toLowerCase()}</span>)}
       </div>
-      {r.card.note && <p className="note" style={{ padding: 0, marginTop: 10 }}>{r.card.note}</p>}
+      {r.card.note && <p className="note clamp3" style={{ padding: 0, marginTop: 10 }}>{r.card.note}</p>}
     </button>
   );
 }
@@ -137,6 +138,7 @@ function ResultRow({ r, onOpen, showTier }: { r: Result; onOpen: () => void; sho
       <BankLogo card={r.card} size={36} />
       <div className="grow">
         <div className="t">{cardLabel(r.card)}</div>
+        {r.card.status && <div className="s" style={{ color: '#ffb79f' }}>{r.card.status}</div>}
         {showTier && r.card.tier && <div className="s">{r.card.tier}</div>}
         <div className="s" style={r.excluded ? { color: '#ffb79f' } : undefined}>
           {r.excluded && <Icon name="block" size={12} />} {reason(r)}

@@ -167,7 +167,7 @@ button.row:active { background: rgba(255, 255, 255, 0.05); }
   font-size: 12px; font-weight: 600; background: rgba(176, 187, 255, 0.16); color: var(--text-secondary);
 }
 .badge.best { background: #fff; color: #15154a; }
-.badge.warn { background: rgba(194, 96, 63, 0.22); color: #ffb79f; }
+.badge.warn { background: rgba(194, 96, 63, 0.22); color: #ffb79f; height: auto; min-height: 22px; padding: 3px 8px; text-align: left; }
 
 /* ---------- Thẻ tốt nhất ---------- */
 .hero {
@@ -243,3 +243,4 @@ button.row:active { background: rgba(255, 255, 255, 0.05); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+.clamp3 { display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }

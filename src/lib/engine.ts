@@ -33,6 +33,8 @@ function exclusionMatches(e: Exclusion, txn: Txn): boolean {
 function ruleMatches(r: Rule, txn: Txn): boolean {
   if (r.type === 'ALL') return true;
   if (r.type === 'MCC') return r.value === txn.mcc;
+  // NAME: tên merchant in trên giao dịch có chứa chuỗi này (ví dụ SHOPEE, GRAB)
+  if (r.type === 'NAME') return up(txn.name).includes(r.value);
   return r.value === txn.channel;
 }
 
@@ -88,11 +90,15 @@ export function bestOfProduct(db: Db, cards: Card[], txn: Txn, amount: number | 
 }
 
 /** Thẻ người dùng chưa có mà hoàn cao hơn thẻ tốt nhất của họ (mỗi sản phẩm lấy bậc tốt nhất) */
+/** Thẻ còn mở mới được không (status chứa "Ngừng" nghĩa là không) */
+export const isIssuing = (card: Card) => !/ngừng/i.test(card.status);
+
 export function suggest(db: Db, ownedIds: string[], txn: Txn, amount: number | null, bestOwned: number): Result[] {
   const ownedProducts = new Set(ownedIds.map((id) => db.cardById.get(id)?.product));
   const out: Result[] = [];
   for (const [product, cards] of db.products) {
     if (ownedProducts.has(product)) continue;
+    if (!isIssuing(cards[0])) continue; // không gợi ý thẻ đã ngừng phát hành
     const top = bestOfProduct(db, cards, txn, amount);
     const val = amount != null ? (top.cashback ?? 0) : top.rate;
     if (val > bestOwned + 1e-9) out.push(top);

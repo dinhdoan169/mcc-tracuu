@@ -84,3 +84,1247 @@ vp_stepup_t3,MCC,5813,"2,0%",Ăn uống,an_uong,,
 vp_stepup_t3,MCC,5814,"2,0%",Ăn uống,an_uong,,
 vp_stepup_t3,MCC,5921,"2,0%",Ăn uống,an_uong,,
 vp_stepup_t3,ALL,,"0,1%",Chi tiêu khác,,,
+hsbc_liveplus,MCC,5812,"6,0%",Ẩm thực,amthuc_muasam,,6%; 8% nếu có lương chuyển khoản qua HSBC từ 10 triệu/tháng
+hsbc_liveplus,MCC,5813,"6,0%",Ẩm thực,amthuc_muasam,,6%; 8% nếu có lương chuyển khoản qua HSBC từ 10 triệu/tháng
+hsbc_liveplus,MCC,5814,"6,0%",Ẩm thực,amthuc_muasam,,6%; 8% nếu có lương chuyển khoản qua HSBC từ 10 triệu/tháng
+hsbc_liveplus,MCC,5137,"6,0%",Mua sắm,amthuc_muasam,,6%; 8% nếu có lương chuyển khoản qua HSBC từ 10 triệu/tháng
+hsbc_liveplus,MCC,5262,"6,0%",Mua sắm,amthuc_muasam,,6%; 8% nếu có lương chuyển khoản qua HSBC từ 10 triệu/tháng
+hsbc_liveplus,MCC,5311,"6,0%",Mua sắm,amthuc_muasam,,6%; 8% nếu có lương chuyển khoản qua HSBC từ 10 triệu/tháng
+hsbc_liveplus,MCC,5399,"6,0%",Mua sắm,amthuc_muasam,,6%; 8% nếu có lương chuyển khoản qua HSBC từ 10 triệu/tháng
+hsbc_liveplus,MCC,5611,"6,0%",Mua sắm,amthuc_muasam,,6%; 8% nếu có lương chuyển khoản qua HSBC từ 10 triệu/tháng
+hsbc_liveplus,MCC,5621,"6,0%",Mua sắm,amthuc_muasam,,6%; 8% nếu có lương chuyển khoản qua HSBC từ 10 triệu/tháng
+hsbc_liveplus,MCC,5651,"6,0%",Mua sắm,amthuc_muasam,,6%; 8% nếu có lương chuyển khoản qua HSBC từ 10 triệu/tháng
+hsbc_liveplus,MCC,5655,"6,0%",Mua sắm,amthuc_muasam,,6%; 8% nếu có lương chuyển khoản qua HSBC từ 10 triệu/tháng
+hsbc_liveplus,MCC,5661,"6,0%",Mua sắm,amthuc_muasam,,6%; 8% nếu có lương chuyển khoản qua HSBC từ 10 triệu/tháng
+hsbc_liveplus,MCC,5691,"6,0%",Mua sắm,amthuc_muasam,,6%; 8% nếu có lương chuyển khoản qua HSBC từ 10 triệu/tháng
+hsbc_liveplus,MCC,5948,"6,0%",Mua sắm,amthuc_muasam,,6%; 8% nếu có lương chuyển khoản qua HSBC từ 10 triệu/tháng
+hsbc_liveplus,MCC,5977,"6,0%",Mua sắm,amthuc_muasam,,6%; 8% nếu có lương chuyển khoản qua HSBC từ 10 triệu/tháng
+hsbc_liveplus,MCC,4812,"6,0%",Mua sắm,amthuc_muasam,,6%; 8% nếu có lương chuyển khoản qua HSBC từ 10 triệu/tháng
+hsbc_liveplus,MCC,4899,"1,0%",Giải trí,,,Không giới hạn
+hsbc_liveplus,MCC,5735,"1,0%",Giải trí,,,Không giới hạn
+hsbc_liveplus,MCC,5815,"1,0%",Giải trí,,,Không giới hạn
+hsbc_liveplus,MCC,5817,"1,0%",Giải trí,,,Không giới hạn
+hsbc_liveplus,MCC,5818,"1,0%",Giải trí,,,Không giới hạn
+hsbc_liveplus,MCC,7829,"1,0%",Giải trí,,,Không giới hạn
+hsbc_liveplus,MCC,7832,"1,0%",Giải trí,,,Không giới hạn
+hsbc_liveplus,MCC,7841,"1,0%",Giải trí,,,Không giới hạn
+hsbc_liveplus,ALL,,"0,3%",Khác,,,Không giới hạn
+sc_simplycash,ALL,,"0,5%",Mọi chi tiêu,,,"Giao dịch trong nước 0,5%; giao dịch nước ngoài 1%. Không giới hạn"
+bidv_cbo_t1,NAME,SHOPEE,"6,0%","Shopee, TiktokShop",shopee_tiktok,,"Chỉ giao dịch online tại Shopee, TiktokShop"
+bidv_cbo_t1,NAME,TIKTOK,"6,0%","Shopee, TiktokShop",shopee_tiktok,,"Chỉ giao dịch online tại Shopee, TiktokShop"
+bidv_cbo_t1,CHANNEL,E-COMMERCE,"3,0%",Giao dịch online khác,tong,,
+bidv_cbo_t2,NAME,SHOPEE,"4,0%","Shopee, TiktokShop",shopee_tiktok,,"Chỉ giao dịch online tại Shopee, TiktokShop"
+bidv_cbo_t2,NAME,TIKTOK,"4,0%","Shopee, TiktokShop",shopee_tiktok,,"Chỉ giao dịch online tại Shopee, TiktokShop"
+bidv_cbo_t2,CHANNEL,E-COMMERCE,"2,0%",Giao dịch online khác,tong,,
+bidv_cb360,MCC,5411,"2,0%",Siêu thị,sieuthi,,"Phần doanh số siêu thị vượt 10 triệu/tháng được 10,0%"
+bidv_cb360,MCC,8062,"2,0%","Y tế, sức khỏe",tong,,
+bidv_cb360,MCC,8050,"2,0%","Y tế, sức khỏe",tong,,
+bidv_cb360,MCC,8099,"2,0%","Y tế, sức khỏe",tong,,
+bidv_cb360,MCC,8021,"2,0%","Y tế, sức khỏe",tong,,
+bidv_cb360,MCC,8042,"2,0%","Y tế, sức khỏe",tong,,
+bidv_cb360,MCC,8071,"2,0%","Y tế, sức khỏe",tong,,
+bidv_cb360,MCC,8244,"2,0%",Giáo dục,tong,,
+bidv_cb360,MCC,8351,"2,0%",Giáo dục,tong,,
+bidv_cb360,MCC,8220,"2,0%",Giáo dục,tong,,
+bidv_cb360,MCC,8211,"2,0%",Giáo dục,tong,,
+bidv_cb360,MCC,8299,"2,0%",Giáo dục,tong,,
+bidv_cb360,MCC,8249,"2,0%",Giáo dục,tong,,
+bidv_cb360,MCC,8241,"2,0%",Giáo dục,tong,,
+acb_visa_plat,MCC,5812,"5,0%","Nhà hàng, địa điểm ăn uống",an_uong,,Mọi hình thức thanh toán; hoàn bằng điểm ACB Rewards
+acb_visa_plat,MCC,5814,"5,0%","Nhà hàng, địa điểm ăn uống",an_uong,,Mọi hình thức thanh toán; hoàn bằng điểm ACB Rewards
+acb_visa_plat,MCC,5977,"5,0%","Mua sắm qua ứng dụng, trang web trực tuyến",mua_sam,,"Theo MCC, áp dụng mọi hình thức thanh toán (cả tại quầy); hoàn bằng điểm ACB Rewards"
+acb_visa_plat,MCC,5941,"5,0%","Mua sắm qua ứng dụng, trang web trực tuyến",mua_sam,,"Theo MCC, áp dụng mọi hình thức thanh toán (cả tại quầy); hoàn bằng điểm ACB Rewards"
+acb_visa_plat,MCC,5732,"5,0%","Mua sắm qua ứng dụng, trang web trực tuyến",mua_sam,,"Theo MCC, áp dụng mọi hình thức thanh toán (cả tại quầy); hoàn bằng điểm ACB Rewards"
+acb_visa_plat,MCC,5722,"5,0%","Mua sắm qua ứng dụng, trang web trực tuyến",mua_sam,,"Theo MCC, áp dụng mọi hình thức thanh toán (cả tại quầy); hoàn bằng điểm ACB Rewards"
+acb_visa_plat,MCC,5699,"5,0%","Mua sắm qua ứng dụng, trang web trực tuyến",mua_sam,,"Theo MCC, áp dụng mọi hình thức thanh toán (cả tại quầy); hoàn bằng điểm ACB Rewards"
+acb_visa_plat,MCC,5691,"5,0%","Mua sắm qua ứng dụng, trang web trực tuyến",mua_sam,,"Theo MCC, áp dụng mọi hình thức thanh toán (cả tại quầy); hoàn bằng điểm ACB Rewards"
+acb_visa_plat,MCC,5661,"5,0%","Mua sắm qua ứng dụng, trang web trực tuyến",mua_sam,,"Theo MCC, áp dụng mọi hình thức thanh toán (cả tại quầy); hoàn bằng điểm ACB Rewards"
+acb_visa_plat,MCC,5655,"5,0%","Mua sắm qua ứng dụng, trang web trực tuyến",mua_sam,,"Theo MCC, áp dụng mọi hình thức thanh toán (cả tại quầy); hoàn bằng điểm ACB Rewards"
+acb_visa_plat,MCC,5651,"5,0%","Mua sắm qua ứng dụng, trang web trực tuyến",mua_sam,,"Theo MCC, áp dụng mọi hình thức thanh toán (cả tại quầy); hoàn bằng điểm ACB Rewards"
+acb_visa_plat,MCC,5641,"5,0%","Mua sắm qua ứng dụng, trang web trực tuyến",mua_sam,,"Theo MCC, áp dụng mọi hình thức thanh toán (cả tại quầy); hoàn bằng điểm ACB Rewards"
+acb_visa_plat,MCC,5631,"5,0%","Mua sắm qua ứng dụng, trang web trực tuyến",mua_sam,,"Theo MCC, áp dụng mọi hình thức thanh toán (cả tại quầy); hoàn bằng điểm ACB Rewards"
+acb_visa_plat,MCC,5621,"5,0%","Mua sắm qua ứng dụng, trang web trực tuyến",mua_sam,,"Theo MCC, áp dụng mọi hình thức thanh toán (cả tại quầy); hoàn bằng điểm ACB Rewards"
+acb_visa_plat,MCC,5611,"5,0%","Mua sắm qua ứng dụng, trang web trực tuyến",mua_sam,,"Theo MCC, áp dụng mọi hình thức thanh toán (cả tại quầy); hoàn bằng điểm ACB Rewards"
+acb_visa_plat,MCC,5311,"5,0%","Mua sắm qua ứng dụng, trang web trực tuyến",mua_sam,,"Theo MCC, áp dụng mọi hình thức thanh toán (cả tại quầy); hoàn bằng điểm ACB Rewards"
+acb_visa_plat,MCC,5262,"5,0%","Mua sắm qua ứng dụng, trang web trực tuyến",mua_sam,,"Theo MCC, áp dụng mọi hình thức thanh toán (cả tại quầy); hoàn bằng điểm ACB Rewards"
+tcb_sig_t1,NAME,MANWAH,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t1,NAME,CRYSTAL JADE,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t1,NAME,ISUSHI,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t1,NAME,GGG ASHIMA,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t1,NAME,ASHIMA NGUYEN,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t1,NAME,HUTONG,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t1,NAME,WOOMASTER,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t1,NAME,DIM TU TAC,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t1,NAME,LE17,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t1,NAME,GINZA SUSHI ICHI,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t1,NAME,MELLOW SIX,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t1,MCC,5812,"5,0%",Nhà hàng,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,5814,"5,0%",Nhà hàng,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,4722,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,4112,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,4121,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,4131,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,4411,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,4511,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,4789,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,5962,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,7512,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3000,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3001,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3002,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3003,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3004,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3005,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3006,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3007,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3008,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3009,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3010,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3011,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3012,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3013,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3014,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3015,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3016,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3017,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3018,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3019,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3020,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3021,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3022,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3023,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3024,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3025,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3026,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3027,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3028,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3029,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3030,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3031,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3032,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3033,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3034,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3035,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3036,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3037,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3038,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3039,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3040,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3041,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3042,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3043,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3044,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3045,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3046,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3047,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3048,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3049,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3050,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3051,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3052,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3053,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3054,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3055,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3056,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3057,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3058,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3059,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3060,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3061,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3062,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3063,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3064,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3065,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3066,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3067,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3068,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3069,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3070,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3071,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3072,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3075,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3076,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3077,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3078,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3079,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3080,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3081,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3082,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3083,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3084,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3085,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3086,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3087,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3088,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3089,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3090,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3094,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3096,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3097,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3098,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3099,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3100,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3102,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3103,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3106,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3110,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3111,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3112,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3115,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3117,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3118,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3125,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3126,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3127,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3129,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3130,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3131,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3132,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3133,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3135,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3136,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3137,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3138,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3143,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3144,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3145,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3146,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3148,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3151,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3154,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3156,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3159,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3161,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3164,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3165,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3167,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3170,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3171,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3172,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3174,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3175,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3176,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3177,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3178,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3180,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3181,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3182,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3183,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3184,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3185,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3186,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3187,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3188,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3190,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3191,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3193,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3196,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3197,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3200,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3203,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3204,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3206,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3211,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3212,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3213,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3215,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3216,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3217,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3218,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3219,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3220,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3221,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3222,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3223,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3226,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3228,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3229,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3231,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3233,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3234,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3235,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3236,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3238,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3239,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3240,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3241,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3242,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3243,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3245,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3246,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3247,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3248,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3251,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3252,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3254,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3256,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3259,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3260,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3261,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3262,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3263,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3266,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3267,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3280,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3282,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3284,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3285,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3286,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3287,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3292,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3293,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3294,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3295,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3296,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3297,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3298,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3299,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3300,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3301,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3302,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3303,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3308,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,7011,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3501,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3502,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3503,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3504,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3505,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3506,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3507,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3508,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3509,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3510,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3511,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3512,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3513,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3514,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3515,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3516,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3517,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3518,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3519,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3520,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3521,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3522,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3523,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3524,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3525,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3526,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3527,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3528,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3529,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3530,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3531,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3532,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3533,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3534,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3535,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3536,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3537,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3538,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3539,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3540,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3541,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3542,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3543,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3544,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3545,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3546,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3548,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3549,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3550,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3551,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3552,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3553,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3554,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3555,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3556,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3557,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3558,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3559,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3560,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3561,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3562,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3563,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3564,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3565,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3566,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3567,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3568,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3569,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3570,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3571,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3572,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3573,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3574,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3575,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3576,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3577,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3578,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3579,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3580,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3581,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3582,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3583,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3584,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3585,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3586,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3587,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3588,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3589,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3590,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3591,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3592,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3593,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3594,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3595,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3596,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3597,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3598,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3599,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3600,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3601,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3602,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3603,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3604,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3607,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3608,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3609,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3612,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3613,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3614,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3615,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3617,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3618,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3619,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3620,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3621,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3622,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3623,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3624,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3625,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3626,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3627,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3628,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3629,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3630,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3631,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3632,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3633,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3634,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3635,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3636,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3637,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3638,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3639,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3640,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3641,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3642,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3643,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3644,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3645,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3646,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3647,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3648,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3649,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3650,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3651,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3652,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3653,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3654,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3655,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3656,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3657,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3658,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3659,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3660,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3661,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3662,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3663,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3664,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3665,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3666,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3667,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3668,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3669,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3670,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3671,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3672,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3673,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3674,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3675,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3676,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3677,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3678,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3679,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3680,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3681,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3682,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3683,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3684,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3685,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3686,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3687,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3688,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3689,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3690,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3691,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3692,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3693,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3694,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3695,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3696,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3697,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3698,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3699,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3700,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3701,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3702,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3703,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3704,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3705,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3706,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3707,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3708,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3709,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3710,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3711,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3712,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3713,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3714,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3715,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3716,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3717,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3718,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3719,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3720,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3721,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3722,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3723,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3724,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3725,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3726,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3727,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3728,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3729,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3730,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3731,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3732,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3734,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3735,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3736,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3737,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3738,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3739,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3740,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3741,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3742,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3743,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3744,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3745,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3746,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3747,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3748,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3749,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3750,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3751,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3752,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3753,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3754,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3755,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3757,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3758,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3759,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3760,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3761,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3762,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3763,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3764,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3765,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3766,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3767,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3768,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3769,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3770,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3771,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3772,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3773,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3774,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3775,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3776,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3777,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3778,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3779,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3780,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3781,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3782,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3783,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3784,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3785,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3786,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3787,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3788,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3789,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3790,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3791,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3792,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3793,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3794,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3795,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3796,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3797,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3798,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3799,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3800,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3801,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3802,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3807,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3808,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3811,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3812,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3813,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3814,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3815,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3816,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3818,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3819,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3820,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3821,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3822,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3823,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3824,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3825,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3826,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3827,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3828,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3829,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3830,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3831,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3832,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3833,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3834,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3835,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,3836,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,NAME,MANWAH,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t2,NAME,CRYSTAL JADE,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t2,NAME,ISUSHI,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t2,NAME,GGG ASHIMA,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t2,NAME,ASHIMA NGUYEN,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t2,NAME,HUTONG,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t2,NAME,WOOMASTER,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t2,NAME,DIM TU TAC,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t2,NAME,LE17,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t2,NAME,GINZA SUSHI ICHI,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t2,NAME,MELLOW SIX,"10,0%",Nhà hàng đối tác,nhahang_dulich,,Danh sách nhà hàng đối tác áp dụng từ 29/09/2025; tên in trên giao dịch có thể khác (chưa xác minh)
+tcb_sig_t2,MCC,5812,"5,0%",Nhà hàng,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,5814,"5,0%",Nhà hàng,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,4722,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,4112,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,4121,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,4131,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,4411,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,4511,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,4789,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,5962,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,7512,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3000,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3001,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3002,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3003,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3004,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3005,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3006,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3007,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3008,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3009,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3010,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3011,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3012,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3013,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3014,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3015,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3016,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3017,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3018,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3019,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3020,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3021,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3022,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3023,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3024,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3025,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3026,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3027,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3028,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3029,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3030,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3031,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3032,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3033,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3034,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3035,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3036,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3037,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3038,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3039,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3040,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3041,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3042,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3043,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3044,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3045,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3046,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3047,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3048,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3049,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3050,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3051,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3052,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3053,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3054,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3055,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3056,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3057,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3058,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3059,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3060,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3061,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3062,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3063,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3064,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3065,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3066,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3067,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3068,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3069,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3070,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3071,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3072,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3075,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3076,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3077,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3078,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3079,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3080,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3081,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3082,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3083,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3084,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3085,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3086,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3087,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3088,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3089,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3090,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3094,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3096,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3097,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3098,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3099,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3100,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3102,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3103,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3106,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3110,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3111,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3112,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3115,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3117,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3118,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3125,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3126,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3127,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3129,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3130,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3131,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3132,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3133,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3135,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3136,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3137,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3138,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3143,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3144,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3145,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3146,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3148,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3151,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3154,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3156,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3159,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3161,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3164,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3165,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3167,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3170,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3171,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3172,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3174,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3175,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3176,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3177,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3178,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3180,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3181,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3182,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3183,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3184,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3185,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3186,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3187,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3188,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3190,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3191,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3193,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3196,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3197,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3200,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3203,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3204,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3206,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3211,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3212,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3213,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3215,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3216,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3217,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3218,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3219,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3220,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3221,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3222,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3223,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3226,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3228,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3229,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3231,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3233,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3234,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3235,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3236,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3238,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3239,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3240,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3241,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3242,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3243,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3245,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3246,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3247,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3248,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3251,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3252,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3254,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3256,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3259,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3260,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3261,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3262,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3263,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3266,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3267,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3280,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3282,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3284,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3285,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3286,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3287,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3292,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3293,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3294,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3295,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3296,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3297,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3298,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3299,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3300,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3301,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3302,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3303,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3308,"3,0%",Du lịch,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,7011,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3501,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3502,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3503,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3504,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3505,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3506,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3507,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3508,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3509,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3510,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3511,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3512,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3513,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3514,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3515,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3516,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3517,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3518,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3519,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3520,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3521,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3522,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3523,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3524,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3525,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3526,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3527,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3528,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3529,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3530,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3531,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3532,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3533,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3534,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3535,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3536,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3537,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3538,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3539,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3540,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3541,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3542,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3543,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3544,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3545,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3546,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3548,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3549,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3550,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3551,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3552,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3553,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3554,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3555,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3556,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3557,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3558,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3559,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3560,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3561,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3562,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3563,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3564,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3565,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3566,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3567,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3568,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3569,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3570,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3571,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3572,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3573,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3574,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3575,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3576,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3577,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3578,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3579,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3580,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3581,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3582,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3583,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3584,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3585,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3586,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3587,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3588,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3589,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3590,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3591,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3592,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3593,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3594,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3595,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3596,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3597,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3598,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3599,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3600,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3601,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3602,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3603,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3604,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3607,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3608,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3609,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3612,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3613,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3614,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3615,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3617,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3618,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3619,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3620,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3621,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3622,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3623,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3624,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3625,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3626,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3627,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3628,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3629,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3630,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3631,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3632,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3633,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3634,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3635,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3636,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3637,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3638,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3639,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3640,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3641,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3642,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3643,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3644,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3645,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3646,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3647,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3648,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3649,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3650,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3651,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3652,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3653,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3654,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3655,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3656,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3657,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3658,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3659,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3660,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3661,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3662,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3663,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3664,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3665,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3666,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3667,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3668,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3669,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3670,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3671,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3672,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3673,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3674,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3675,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3676,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3677,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3678,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3679,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3680,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3681,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3682,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3683,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3684,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3685,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3686,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3687,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3688,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3689,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3690,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3691,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3692,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3693,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3694,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3695,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3696,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3697,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3698,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3699,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3700,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3701,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3702,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3703,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3704,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3705,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3706,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3707,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3708,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3709,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3710,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3711,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3712,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3713,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3714,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3715,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3716,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3717,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3718,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3719,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3720,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3721,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3722,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3723,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3724,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3725,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3726,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3727,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3728,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3729,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3730,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3731,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3732,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3734,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3735,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3736,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3737,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3738,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3739,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3740,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3741,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3742,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3743,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3744,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3745,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3746,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3747,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3748,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3749,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3750,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3751,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3752,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3753,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3754,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3755,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3757,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3758,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3759,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3760,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3761,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3762,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3763,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3764,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3765,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3766,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3767,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3768,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3769,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3770,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3771,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3772,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3773,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3774,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3775,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3776,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3777,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3778,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3779,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3780,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3781,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3782,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3783,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3784,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3785,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3786,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3787,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3788,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3789,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3790,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3791,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3792,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3793,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3794,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3795,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3796,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3797,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3798,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3799,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3800,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3801,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3802,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3807,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3808,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3811,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3812,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3813,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3814,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3815,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3816,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3818,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3819,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3820,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3821,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3822,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3823,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3824,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3825,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3826,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3827,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3828,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3829,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3830,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3831,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3832,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3833,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3834,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3835,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t2,MCC,3836,"3,0%",Khách sạn,nhahang_dulich,,Trong nước và quốc tế
+tcb_sig_t1,MCC,8299,"2,0%",Giáo dục,thuong_100tr,30.000.000,"Điểm U-Point thưởng, chỉ khi tổng chi tiêu từ 100 triệu/tháng"
+tcb_sig_t1,MCC,8211,"2,0%",Giáo dục,thuong_100tr,30.000.000,"Điểm U-Point thưởng, chỉ khi tổng chi tiêu từ 100 triệu/tháng"
+tcb_sig_t1,MCC,8220,"2,0%",Giáo dục,thuong_100tr,30.000.000,"Điểm U-Point thưởng, chỉ khi tổng chi tiêu từ 100 triệu/tháng"
+tcb_sig_t1,MCC,6300,"2,0%",Bảo hiểm,thuong_100tr,30.000.000,"Điểm U-Point thưởng, chỉ khi tổng chi tiêu từ 100 triệu/tháng"
+shinhan_365cb,MCC,5411,"10,0%","Siêu thị, cửa hàng thực phẩm",sieuthi,,"Chỉ quẹt thẻ tại POS, không áp dụng online. 12% nếu có thẻ ghi nợ Be-SAFE. Cần tổng chi tiêu kỳ từ 3 triệu. Thể lệ chỉ nêu MCC 5411 (Mastercard)."
+shinhan_365cb,ALL,,"0,4%",Mọi chi tiêu khác,,,"Hoàn cố định, không giới hạn"
+vib_cashback_t1,MCC,5811,"10,0%",Ẩm thực (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t1,MCC,5812,"10,0%",Ẩm thực (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t1,MCC,5813,"10,0%",Ẩm thực (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t1,MCC,5814,"10,0%",Ẩm thực (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t1,MCC,5815,"10,0%",Giải trí (nếu đăng ký),danh_muc,,"Chỉ khi đã đăng ký nhóm này. Chưa xác minh: chỉ xác nhận được 5815, 5816; danh sách đầy đủ nhóm Giải trí trong thể lệ có thể còn mã khác (vd 7832 rạp phim)"
+vib_cashback_t1,MCC,5816,"10,0%",Giải trí (nếu đăng ký),danh_muc,,"Chỉ khi đã đăng ký nhóm này. Chưa xác minh: chỉ xác nhận được 5815, 5816; danh sách đầy đủ nhóm Giải trí trong thể lệ có thể còn mã khác (vd 7832 rạp phim)"
+vib_cashback_t1,MCC,5966,"10,0%",Marketing/Quảng cáo (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t1,MCC,5967,"10,0%",Marketing/Quảng cáo (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t1,MCC,5968,"10,0%",Marketing/Quảng cáo (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t1,MCC,5969,"10,0%",Marketing/Quảng cáo (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t1,MCC,7311,"10,0%",Marketing/Quảng cáo (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t1,MCC,6300,"10,0%",Bảo hiểm (nếu đăng ký),danh_muc,,"Chỉ khi đã đăng ký nhóm này. Chưa xác minh: bài cẩm nang VIB liệt kê nhóm Bảo hiểm nhưng bản thể lệ tiếng Anh chỉ có 3 nhóm (Ẩm thực, Giải trí, Marketing)"
+vib_cashback_t1,ALL,,"0,1%",Chi tiêu khác,,,"Không giới hạn. Chưa xác minh: một số nguồn mô tả 0,1% và hoàn theo danh mục là 2 lựa chọn"
+vib_cashback_t2,MCC,5811,"8,0%",Ẩm thực (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t2,MCC,5812,"8,0%",Ẩm thực (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t2,MCC,5813,"8,0%",Ẩm thực (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t2,MCC,5814,"8,0%",Ẩm thực (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t2,MCC,5815,"8,0%",Giải trí (nếu đăng ký),danh_muc,,"Chỉ khi đã đăng ký nhóm này. Chưa xác minh: chỉ xác nhận được 5815, 5816; danh sách đầy đủ nhóm Giải trí trong thể lệ có thể còn mã khác (vd 7832 rạp phim)"
+vib_cashback_t2,MCC,5816,"8,0%",Giải trí (nếu đăng ký),danh_muc,,"Chỉ khi đã đăng ký nhóm này. Chưa xác minh: chỉ xác nhận được 5815, 5816; danh sách đầy đủ nhóm Giải trí trong thể lệ có thể còn mã khác (vd 7832 rạp phim)"
+vib_cashback_t2,MCC,5966,"8,0%",Marketing/Quảng cáo (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t2,MCC,5967,"8,0%",Marketing/Quảng cáo (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t2,MCC,5968,"8,0%",Marketing/Quảng cáo (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t2,MCC,5969,"8,0%",Marketing/Quảng cáo (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t2,MCC,7311,"8,0%",Marketing/Quảng cáo (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t2,MCC,6300,"8,0%",Bảo hiểm (nếu đăng ký),danh_muc,,"Chỉ khi đã đăng ký nhóm này. Chưa xác minh: bài cẩm nang VIB liệt kê nhóm Bảo hiểm nhưng bản thể lệ tiếng Anh chỉ có 3 nhóm (Ẩm thực, Giải trí, Marketing)"
+vib_cashback_t2,ALL,,"0,1%",Chi tiêu khác,,,"Không giới hạn. Chưa xác minh: một số nguồn mô tả 0,1% và hoàn theo danh mục là 2 lựa chọn"
+vib_cashback_t3,MCC,5811,"5,0%",Ẩm thực (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t3,MCC,5812,"5,0%",Ẩm thực (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t3,MCC,5813,"5,0%",Ẩm thực (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t3,MCC,5814,"5,0%",Ẩm thực (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t3,MCC,5815,"5,0%",Giải trí (nếu đăng ký),danh_muc,,"Chỉ khi đã đăng ký nhóm này. Chưa xác minh: chỉ xác nhận được 5815, 5816; danh sách đầy đủ nhóm Giải trí trong thể lệ có thể còn mã khác (vd 7832 rạp phim)"
+vib_cashback_t3,MCC,5816,"5,0%",Giải trí (nếu đăng ký),danh_muc,,"Chỉ khi đã đăng ký nhóm này. Chưa xác minh: chỉ xác nhận được 5815, 5816; danh sách đầy đủ nhóm Giải trí trong thể lệ có thể còn mã khác (vd 7832 rạp phim)"
+vib_cashback_t3,MCC,5966,"5,0%",Marketing/Quảng cáo (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t3,MCC,5967,"5,0%",Marketing/Quảng cáo (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t3,MCC,5968,"5,0%",Marketing/Quảng cáo (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t3,MCC,5969,"5,0%",Marketing/Quảng cáo (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t3,MCC,7311,"5,0%",Marketing/Quảng cáo (nếu đăng ký),danh_muc,,Chỉ khi đã đăng ký nhóm này
+vib_cashback_t3,MCC,6300,"5,0%",Bảo hiểm (nếu đăng ký),danh_muc,,"Chỉ khi đã đăng ký nhóm này. Chưa xác minh: bài cẩm nang VIB liệt kê nhóm Bảo hiểm nhưng bản thể lệ tiếng Anh chỉ có 3 nhóm (Ẩm thực, Giải trí, Marketing)"
+vib_cashback_t3,ALL,,"0,1%",Chi tiêu khác,,,"Không giới hạn. Chưa xác minh: một số nguồn mô tả 0,1% và hoàn theo danh mục là 2 lựa chọn"
+vib_online_plus,CHANNEL,E-COMMERCE,"3,0%",Chi tiêu trực tuyến,tong,,Trực tuyến trong nước 3% (kể cả Grab); trực tuyến tại nước ngoài 5%
+vib_online_plus,ALL,,"0,1%",Chi tiêu khác,,,
+cake_freedom,MCC,5262,"20,0%",Sàn thương mại điện tử,tmdt,,Mỗi GD hoàn tối đa 50.000đ (GD từ 200.000đ) / 10.000đ (GD dưới 200.000đ)
+cake_freedom,MCC,4722,"20,0%","Đại lý du lịch, vận hành tour",dulich,,Mỗi GD hoàn tối đa 50.000đ (GD từ 200.000đ) / 10.000đ (GD dưới 200.000đ)
+cake_freedom,MCC,5611,"20,0%",Thời trang,thoitrang,,Mỗi GD hoàn tối đa 50.000đ (GD từ 200.000đ) / 10.000đ (GD dưới 200.000đ)
+cake_freedom,MCC,5411,"20,0%",Siêu thị (nếu chọn),sieuthi,,Mỗi GD hoàn tối đa 50.000đ (GD từ 200.000đ) / 10.000đ (GD dưới 200.000đ). Chỉ khi chọn danh mục này trong 2 danh mục Hoàn tiền linh hoạt. Chỉ hoàn 1 GD đầu tiên/ngày
+cake_freedom,MCC,5812,"20,0%",Ăn uống (nếu chọn),anuong,,Mỗi GD hoàn tối đa 50.000đ (GD từ 200.000đ) / 10.000đ (GD dưới 200.000đ). Chỉ khi chọn danh mục này trong 2 danh mục Hoàn tiền linh hoạt
+cake_freedom,MCC,5814,"20,0%",Ăn uống (nếu chọn),anuong,,Mỗi GD hoàn tối đa 50.000đ (GD từ 200.000đ) / 10.000đ (GD dưới 200.000đ). Chỉ khi chọn danh mục này trong 2 danh mục Hoàn tiền linh hoạt
+cake_freedom,MCC,4121,"20,0%",Di chuyển (nếu chọn),dichuyen,,Mỗi GD hoàn tối đa 50.000đ (GD từ 200.000đ) / 10.000đ (GD dưới 200.000đ). Chỉ khi chọn danh mục này trong 2 danh mục Hoàn tiền linh hoạt
+cake_freedom,MCC,5499,"20,0%",Cửa hàng tiện lợi (nếu chọn),tienloi,,Mỗi GD hoàn tối đa 50.000đ (GD từ 200.000đ) / 10.000đ (GD dưới 200.000đ). Chỉ khi chọn danh mục này trong 2 danh mục Hoàn tiền linh hoạt
+cake_freedom,MCC,6300,"20,0%",Bảo hiểm (nếu chọn),baohiem,,Mỗi GD hoàn tối đa 50.000đ (GD từ 200.000đ) / 10.000đ (GD dưới 200.000đ). Chỉ khi chọn danh mục này trong 2 danh mục Hoàn tiền linh hoạt
+cake_freedom,MCC,7011,"20,0%",Khách sạn & lưu trú (nếu chọn),khachsan,,Mỗi GD hoàn tối đa 50.000đ (GD từ 200.000đ) / 10.000đ (GD dưới 200.000đ). Chỉ khi chọn danh mục này trong 2 danh mục Hoàn tiền linh hoạt
+cake_freedom,MCC,8999,"20,0%","Dịch vụ chuyên nghiệp, Ví điện tử (nếu chọn)",dvcn_vi,,Mỗi GD hoàn tối đa 50.000đ (GD từ 200.000đ) / 10.000đ (GD dưới 200.000đ). Chỉ khi chọn danh mục này trong 2 danh mục Hoàn tiền linh hoạt
+cake_freedom,MCC,4511,"20,0%",Hàng không (nếu chọn),hangkhong,,Mỗi GD hoàn tối đa 50.000đ (GD từ 200.000đ) / 10.000đ (GD dưới 200.000đ). Chỉ khi chọn danh mục này trong 2 danh mục Hoàn tiền linh hoạt
+cake_freedom,MCC,7832,"20,0%",Rạp chiếu phim (nếu chọn),rapphim,,Mỗi GD hoàn tối đa 50.000đ (GD từ 200.000đ) / 10.000đ (GD dưới 200.000đ). Chỉ khi chọn danh mục này trong 2 danh mục Hoàn tiền linh hoạt
+tpbank_evo_t1,CHANNEL,E-COMMERCE,"10,0%",Mua sắm trực tuyến,online,,Card data input mode e-commerce; GD tại quầy không được hoàn
+tpbank_evo_t2,CHANNEL,E-COMMERCE,"5,0%",Mua sắm trực tuyến,online,,Card data input mode e-commerce; GD tại quầy không được hoàn
+tpbank_evo_t3,CHANNEL,E-COMMERCE,"1,0%",Mua sắm trực tuyến,online,,Card data input mode e-commerce; GD tại quầy không được hoàn
