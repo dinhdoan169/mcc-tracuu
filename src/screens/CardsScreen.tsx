@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { useApp } from '../context';
 import { Icon } from '../components/Icon';
+import { BankLogo } from '../components/BankLogo';
 import { summarizeCard } from '../lib/engine';
 import { fmtRate, normalize } from '../lib/format';
 
@@ -31,7 +32,7 @@ export function CardsScreen() {
       <div className="list" style={{ marginTop: 16 }}>
         {shown.map((p) => (
           <button key={p.product} className="row" onClick={() => openCard(p.product)}>
-            <div className="avatar"><Icon name="card" size={20} /></div>
+            <BankLogo card={p.first} />
             <div className="grow">
               <div className="t">{p.first.bank} {p.first.name}</div>
               <div className="s">

@@ -1,5 +1,6 @@
 import { useApp } from '../context';
 import { Icon } from '../components/Icon';
+import { BankLogo } from '../components/BankLogo';
 
 /** Chọn các thẻ đang có. Lần đầu mở app, màn này là bước làm quen. */
 export function WalletScreen({ onboarding, onDone }: { onboarding?: boolean; onDone?: () => void }) {
@@ -37,6 +38,7 @@ export function WalletScreen({ onboarding, onDone }: { onboarding?: boolean; onD
                   aria-label={`${first.bank} ${first.name}`}>
                   {sel && <Icon name="check" size={16} stroke={2.4} />}
                 </button>
+                <BankLogo card={first} size={36} />
                 <button className="grow" style={{ textAlign: 'left' }} onClick={() => toggle(product)}>
                   <div className="t">{first.bank} {first.name}</div>
                   {cards.length > 1 && <div className="s">{sel ? sel.tier : `${cards.length} bậc theo chi tiêu`}</div>}

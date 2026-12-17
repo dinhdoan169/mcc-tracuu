@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { useApp } from '../context';
 import { Icon } from '../components/Icon';
+import { BankLogo } from '../components/BankLogo';
 import { searchEntities } from '../lib/search';
 import { rank, variantsOf } from '../lib/engine';
 import { fmtRate } from '../lib/format';
@@ -110,7 +111,7 @@ export function SearchScreen() {
           const angle = n === 1 ? 0 : (i - (n - 1) / 2) * 9;
           return (
             <div key={c.id} className="mini-card" style={{ transform: `rotate(${angle}deg)`, zIndex: i }}>
-              <span className="mb">{c.bank}</span>
+              <span className="card-top"><span className="mb">{c.bank}</span>{'logo' in c && <BankLogo card={c} size={26} />}</span>
               <span className="chip-ic" />
               <span className="mn">{c.name}</span>
             </div>

@@ -36,6 +36,8 @@ npm run sync:local
 
 Script sẽ cảnh báo nếu có `card_id` hoặc brand không tồn tại.
 
+**Logo ngân hàng** được tải tự động từ [VietQR](https://www.vietqr.io/api-bank) mỗi lần chạy sync, lưu vào `public/banks/`. Script khớp theo tên ngân hàng ở cột `bank` (ví dụ Vietcombank, VPBank). Nếu tên không khớp, script sẽ cảnh báo: khi đó thêm cột `bank_code` vào tab `cards` và điền mã VietQR (ví dụ `VCB`, `STB`, `TCB`, `MB`, `ACB`).
+
 ## Đưa lên mạng
 
 ```bash

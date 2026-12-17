@@ -8,6 +8,8 @@ export type Card = {
   tier: string;
   note: string;
   source: string;
+  /** Đường dẫn logo ngân hàng, ví dụ banks/VCB.png (rỗng nếu không có) */
+  logo: string;
 };
 
 export type Cap = { card: string; group: string; amount: number | null; period: string; note: string };

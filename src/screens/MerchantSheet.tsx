@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { cardLabel, useApp } from '../context';
 import { Icon } from '../components/Icon';
+import { BankLogo } from '../components/BankLogo';
 import { bestOfProduct, rank, suggest, variantsOf, type Result } from '../lib/engine';
 import { fmtMoney, fmtRate, fmtShortMoney } from '../lib/format';
 import type { Channel } from '../lib/types';
@@ -142,7 +143,7 @@ function Hero({ r, amount, onOpen, tie }: { r: Result; amount: number | null; on
   return (
     <button className="hero" style={{ width: '100%', textAlign: 'left', display: 'block' }} onClick={onOpen}>
       <span className="badge best top-badge"><Icon name="star" size={13} stroke={2} /> {tie ? 'Đồng hạng' : 'Tốt nhất'}</span>
-      <div className="bank">{r.card.bank}{r.card.tier ? ` · ${r.card.tier}` : ''}</div>
+      <div className="bank"><BankLogo card={r.card} size={24} /><span>{r.card.bank}{r.card.tier ? ` · ${r.card.tier}` : ''}</span></div>
       <div className="name">{r.card.name}</div>
       <div className="rate">
         {fmtRate(r.rate)}
@@ -164,6 +165,7 @@ function Hero({ r, amount, onOpen, tie }: { r: Result; amount: number | null; on
 function ResultRow({ r, amount, onOpen, showTier }: { r: Result; amount: number | null; onOpen: () => void; showTier?: boolean }) {
   return (
     <button className="row" onClick={onOpen}>
+      <BankLogo card={r.card} size={36} />
       <div className="grow">
         <div className="t">{cardLabel(r.card)}</div>
         {showTier && r.card.tier && <div className="s">{r.card.tier}</div>}

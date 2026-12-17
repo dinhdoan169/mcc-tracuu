@@ -6,7 +6,7 @@
 //
 // Script tự gán brand cho từng merchant theo tab brand_keywords, nên app không phải tính lại.
 
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, access } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -123,11 +123,49 @@ const merchants = t.merchants
 const cardIds = new Set(t.cards.map((c) => c.card_id));
 for (const r of t.rules) if (!cardIds.has(r.card_id)) warnings.push(`rules: card_id không tồn tại ${r.card_id}`);
 
+// ---------- Logo ngân hàng (nguồn: VietQR, https://www.vietqr.io/api-bank) ----------
+// Tải logo tròn về public/banks/, thu nhỏ còn 128px để app nhẹ và chạy được offline.
+// Khớp theo cột bank_code trong tab cards (nếu có, ví dụ VCB), không thì theo tên ngân hàng.
+const key = (s) => (s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+const exists = (f) => access(f).then(() => true, () => false);
+const bankLogo = {};
+{
+  let list = [];
+  try {
+    const res = await fetch('https://api.vietqr.io/v2/banks');
+    list = (await res.json()).data || [];
+  } catch (e) {
+    console.warn('Không tải được danh sách ngân hàng VietQR, dùng logo đã có:', e.message);
+  }
+  const { default: sharp } = await import('sharp').catch(() => ({ default: null }));
+  await mkdir(path.join(ROOT, 'public/banks'), { recursive: true });
+  const wanted = new Map(t.cards.map((c) => [c.bank, c.bank_code || '']));
+  for (const [bank, code] of wanted) {
+    const k = key(code || bank);
+    const b = list.find((x) => [x.code, x.shortName, x.short_name].some((v) => key(v) === k));
+    const fileCode = (b?.code || code || bank).replace(/[^A-Za-z0-9]/g, '').toUpperCase();
+    const rel = `banks/${fileCode}.png`;
+    const file = path.join(ROOT, 'public', rel);
+    if (b && sharp) {
+      try {
+        const img = await fetch(b.roundLogo || b.logo);
+        const buf = Buffer.from(await img.arrayBuffer());
+        await sharp(buf).resize(128, 128, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } }).png({ compressionLevel: 9, palette: true }).toFile(file);
+      } catch (e) {
+        warnings.push(`logo ${bank}: tải lỗi (${e.message})`);
+      }
+    } else if (list.length && !b) {
+      warnings.push(`logo: không tìm thấy ngân hàng "${bank}" trên VietQR, thêm cột bank_code (ví dụ VCB) trong tab cards`);
+    }
+    if (await exists(file)) bankLogo[bank] = rel;
+  }
+}
+
 const data = {
   generatedAt: new Date().toISOString(),
   cards: t.cards.map((c) => ({
     id: c.card_id, product: c.product_id || c.card_id, bank: c.bank, name: c.card_name,
-    tier: c.tier || '', note: c.note || '', source: c.source || '',
+    tier: c.tier || '', note: c.note || '', source: c.source || '', logo: bankLogo[c.bank] || '',
   })),
   caps: t.caps.map((c) => ({
     card: c.card_id, group: c.cap_group, amount: parseAmount(c.cap_amount), period: c.period || '', note: c.note || '',

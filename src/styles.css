@@ -159,6 +159,7 @@ button.row:active { background: rgba(255, 255, 255, 0.05); }
   width: 40px; height: 40px; border-radius: 50%; flex: none; display: grid; place-items: center;
   background: rgba(108, 113, 182, 0.55); font-weight: 600; font-size: 16px;
 }
+.bank-logo { border-radius: 50%; flex: none; display: block; object-fit: cover; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14); }
 .avatar.lg { width: 64px; height: 64px; font-size: 26px; }
 
 .badge {
@@ -174,7 +175,7 @@ button.row:active { background: rgba(255, 255, 255, 0.05); }
   background: linear-gradient(160deg, rgba(75, 120, 255, 0.28), rgba(54, 68, 153, 0.7) 55%);
   border: 1px solid rgba(75, 120, 255, 0.7);
 }
-.hero .bank { font-size: 13px; color: var(--text-secondary); padding-right: 110px; }
+.hero .bank { font-size: 13px; color: var(--text-secondary); padding-right: 110px; display: flex; align-items: center; gap: 8px; }
 .hero .name { font-size: 20px; font-weight: 600; margin: 2px 0 10px; }
 .hero .rate { font-size: 44px; font-weight: 600; line-height: 1; letter-spacing: -0.02em; }
 .hero .rate small { font-size: 15px; font-weight: 400; color: var(--text-secondary); margin-left: 8px; letter-spacing: 0; }
@@ -234,7 +235,8 @@ button.row:active { background: rgba(255, 255, 255, 0.05); }
   background: linear-gradient(140deg, rgba(108, 113, 182, 0.9), rgba(50, 61, 143, 0.9));
   display: flex; flex-direction: column; justify-content: space-between; transform-origin: 50% 120%;
 }
-.mini-card .mb { font-size: 12px; color: #e6e9ff; }
+.mini-card .mb { font-size: 12px; color: #e6e9ff; display: flex; align-items: center; gap: 6px; }
+.mini-card .card-top { display: flex; justify-content: space-between; align-items: center; }
 .mini-card .mn { font-size: 15px; font-weight: 600; }
 .mini-card .chip-ic { width: 28px; height: 20px; border-radius: 5px; background: rgba(255, 255, 255, 0.35); }
 

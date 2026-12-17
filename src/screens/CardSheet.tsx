@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { useApp } from '../context';
 import { Icon } from '../components/Icon';
+import { BankLogo } from '../components/BankLogo';
 import { summarizeCard, topBrandsFor, type CategorySummary, type ExclusionGroup } from '../lib/engine';
 import { fmtRate, fmtShortMoney } from '../lib/format';
 
@@ -25,7 +26,7 @@ export function CardSheet({ product }: { product: string }) {
   return (
     <>
       <div className="mini-card" style={{ position: 'relative', left: 0, top: 0, margin: '4px auto 18px', width: 230, height: 140 }}>
-        <span className="mb">{card.bank}</span>
+        <span className="card-top"><span className="mb">{card.bank}</span><BankLogo card={card} size={30} /></span>
         <span className="chip-ic" />
         <span className="mn">{card.name}</span>
       </div>
