@@ -67,7 +67,7 @@ export function WalletScreen({ onboarding, onDone }: { onboarding?: boolean; onD
       <p className="note" style={{ marginTop: 14 }}>Chưa có thẻ của bạn? Danh sách thẻ sẽ được bổ sung dần.</p>
 
       {onboarding && (
-        <div style={{ marginTop: 24 }}>
+        <div className="bottom-cta">
           <button className="btn-primary" onClick={onDone}>{owned.length ? `Xong, đã chọn ${owned.length} thẻ` : 'Bỏ qua, xem tất cả thẻ'}</button>
         </div>
       )}

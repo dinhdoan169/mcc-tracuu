@@ -260,3 +260,11 @@ button.row:active { background: rgba(255, 255, 255, 0.05); }
 }
 .inline-ic { display: inline-block; vertical-align: -3px; margin: 0 2px; }
 .install-actions { display: flex; flex-direction: column; gap: 10px; margin-top: 24px; }
+
+/* Nút xác nhận onboarding luôn nằm ở đáy màn hình */
+.bottom-cta {
+  position: fixed; z-index: 5; left: 50%; transform: translateX(-50%); bottom: 0;
+  width: 100%; max-width: 560px;
+  padding: 28px var(--margin) calc(env(safe-area-inset-bottom, 0px) + 16px);
+  background: linear-gradient(to bottom, rgba(21, 21, 74, 0), #15154a 45%);
+}
