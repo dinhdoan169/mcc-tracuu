@@ -51,3 +51,6 @@ vib_max_elite,tong,1.500.000,Kỳ sao kê,"Tổng điểm thưởng tối đa/k�
 vib_max_pro,tong,1.000.000,Kỳ sao kê,"Tổng điểm thưởng tối đa/kỳ (gồm cả mức 0,1%) - Chưa xác minh"
 vib_max_plus,tong,500.000,Kỳ sao kê,"Tổng điểm thưởng tối đa/kỳ (gồm cả mức 0,1%) - Chưa xác minh"
 vib_max_starter,tong,500.000,Kỳ sao kê,"Tổng điểm thưởng tối đa/kỳ (gồm cả mức 0,1%) - Chưa xác minh"
+vp_zjcb,an_uong,500.000,Kỳ sao kê,Ăn uống; tổng mọi nhóm tối đa 1.000.000đ/kỳ
+vp_zjcb,giaitri_fitness,500.000,Kỳ sao kê,Giải trí & Fitness; tổng mọi nhóm tối đa 1.000.000đ/kỳ
+vp_zjcb,dichuyen_doan,500.000,Kỳ sao kê,Di chuyển & đặt đồ ăn; tổng mọi nhóm tối đa 1.000.000đ/kỳ

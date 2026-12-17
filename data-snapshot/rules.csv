@@ -6330,3 +6330,17 @@ vib_max_starter,MCC,7997,"0,5%",Giải trí (nếu chọn),tong,,"Danh sách Gi�
 vib_max_starter,MCC,7998,"0,5%",Giải trí (nếu chọn),tong,,"Danh sách Giải trí theo trích đoạn trang VIB, có thể chưa đủ"
 vib_max_starter,CHANNEL,E-COMMERCE,"0,5%",Giao dịch trực tuyến (nếu chọn),tong,,"Mọi giao dịch online, trừ MCC 6300 và 7399"
 vib_max_starter,ALL,,"0,1%",Chi tiêu khác,,,
+vp_zjcb,MCC,5811,"15,0%",Ăn uống,an_uong,,
+vp_zjcb,MCC,5812,"15,0%",Ăn uống,an_uong,,
+vp_zjcb,MCC,5813,"15,0%",Ăn uống,an_uong,,
+vp_zjcb,MCC,5921,"15,0%",Ăn uống,an_uong,,
+vp_zjcb,MCC,5462,"15,0%",Ăn uống,an_uong,,
+vp_zjcb,MCC,5734,"15,0%",Giải trí & Fitness,giaitri_fitness,,
+vp_zjcb,MCC,5735,"15,0%",Giải trí & Fitness,giaitri_fitness,,
+vp_zjcb,MCC,7832,"15,0%",Giải trí & Fitness,giaitri_fitness,,
+vp_zjcb,MCC,7997,"15,0%",Giải trí & Fitness,giaitri_fitness,,
+vp_zjcb,MCC,4121,"15,0%",Di chuyển & đặt đồ ăn,dichuyen_doan,,
+vp_zjcb,MCC,5814,"15,0%",Di chuyển & đặt đồ ăn,dichuyen_doan,,
+vp_zjcb,NAME,GRAB,"15,0%",Di chuyển & đặt đồ ăn,dichuyen_doan,,"Thể lệ nêu Grab thuộc nhóm này, nhưng VPBank xét hoàn theo mã ngành cửa hàng nên chưa chắc mọi giao dịch Grab đều được"
+vp_zjcb,NAME,SHOPEEFOOD,"15,0%",Di chuyển & đặt đồ ăn,dichuyen_doan,,"Thể lệ nêu ShopeeFood thuộc nhóm này, nhưng VPBank xét hoàn theo mã ngành cửa hàng nên chưa chắc"
+vp_zjcb,ALL,,"0,0%",Chi tiêu khác,,,Chi tiêu ngoài 3 nhóm trên không được hoàn
