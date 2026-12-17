@@ -8,6 +8,7 @@ import { SearchScreen } from './screens/SearchScreen';
 import { CardsScreen } from './screens/CardsScreen';
 import { WalletScreen } from './screens/WalletScreen';
 import { ManageScreen } from './screens/ManageScreen';
+import { SHOW_MANAGE_TAB } from './config';
 import { MerchantSheet } from './screens/MerchantSheet';
 import { CardSheet } from './screens/CardSheet';
 import { InstallScreen } from './screens/InstallScreen';
@@ -20,7 +21,7 @@ const TABS: { id: Tab; label: string; icon: string }[] = [
   { id: 'cards', label: 'Thẻ', icon: 'card' },
   { id: 'wallet', label: 'Ví', icon: 'wallet' },
   { id: 'manage', label: 'Quản lý', icon: 'sliders' },
-];
+].filter((t) => SHOW_MANAGE_TAB || t.id !== 'manage') as { id: Tab; label: string; icon: string }[];
 
 export default function App() {
   const [db, setDb] = useState<Db | null>(null);
@@ -81,7 +82,7 @@ export default function App() {
         {tab === 'search' && <SearchScreen />}
         {tab === 'cards' && <CardsScreen />}
         {tab === 'wallet' && <WalletScreen />}
-        {tab === 'manage' && <ManageScreen />}
+        {SHOW_MANAGE_TAB && tab === 'manage' && <ManageScreen />}
         <nav className="tabbar glass" role="tablist" aria-label="Điều hướng">
           {TABS.map((t) => (
             <button key={t.id} className="tab" role="tab" aria-selected={tab === t.id} aria-label={t.label}
