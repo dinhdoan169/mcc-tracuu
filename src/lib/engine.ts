@@ -3,7 +3,7 @@
 // 2. Lấy các quy tắc khớp (MCC, CHANNEL, ALL), bỏ quy tắc bị loại trừ theo category.
 // 3. Lấy mức cao nhất.
 
-import type { Db } from './data';
+import type { Db } from './db';
 import type { Cap, Card, Channel, Entity, Exclusion, Rule, Txn } from './types';
 
 export type Result = {

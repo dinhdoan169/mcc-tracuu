@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Ctx, type AppCtx, type Tab } from './context';
 import { loadDb, type Db } from './lib/data';
 import { useOwnedCards } from './lib/storage';
@@ -24,6 +24,14 @@ const TABS: { id: Tab; label: string; icon: string }[] = [
   { id: 'manage', label: 'Quản lý', icon: 'sliders' },
 ].filter((t) => SHOW_MANAGE_TAB || t.id !== 'manage') as { id: Tab; label: string; icon: string }[];
 
+// Link từ trang SEO: ?m=<merchant key> hoặc ?the=<product id> mở thẳng màn chi tiết
+const deepLink = (() => {
+  const q = new URLSearchParams(window.location.search);
+  const m = q.get('m');
+  const the = q.get('the');
+  return m ? { type: 'merchant' as const, key: m } : the ? { type: 'card' as const, product: the } : null;
+})();
+
 export default function App() {
   const [db, setDb] = useState<Db | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -31,7 +39,7 @@ export default function App() {
   // Chỉ quyết định một lần lúc mở app, để việc chọn thẻ trong lúc onboarding không thoát màn hình
   const [onboarding, setOnboarding] = useState(() => ownedRaw === null);
   // Mở bằng trình duyệt thì bước đầu là hướng dẫn cài app; mở từ app đã cài thì bỏ qua
-  const [installStep, setInstallStep] = useState(() => ownedRaw === null && !isStandalone());
+  const [installStep, setInstallStep] = useState(() => ownedRaw === null && !isStandalone() && !deepLink);
   const [tab, setTab] = useState<Tab>('search');
   const [sheets, setSheets] = useState<SheetItem[]>([]);
 
@@ -65,6 +73,15 @@ export default function App() {
     },
     goTab: (t) => { setSheets([]); setTab(t); window.scrollTo(0, 0); track('tab_view', { tab: t }); },
   }, [db, owned, push, setOwnedRaw]);
+
+  const deepLinkDone = useRef(false);
+  useEffect(() => {
+    if (!ctx || !deepLink || deepLinkDone.current) return;
+    deepLinkDone.current = true;
+    if (deepLink.type === 'merchant' && ctx.db.entityByKey.has(deepLink.key)) ctx.openMerchant(deepLink.key);
+    if (deepLink.type === 'card' && ctx.db.products.has(deepLink.product)) ctx.openCard(deepLink.product);
+    window.history.replaceState(null, '', window.location.pathname);
+  }, [ctx]);
 
   // Hướng dẫn cài không cần dữ liệu nên hiện ngay, không chờ tải
   if (onboarding && installStep) {

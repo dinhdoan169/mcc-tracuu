@@ -71,6 +71,10 @@ export function InstallScreen({ onSkip }: { onSkip: () => void }) {
         </p>
       )}
 
+      <p className="note" style={{ marginTop: 16 }}>
+        Xem nhanh không cần cài: <a href="./cua-hang/">thẻ hoàn nhiều nhất theo cửa hàng</a> · <a href="./the/">so sánh thẻ hoàn tiền</a>
+      </p>
+
       <div className="install-actions">
         {prompt && !done && <button className="btn-primary" onClick={() => { track('install_click'); promptInstall(); }}>Cài app</button>}
         <button className={done ? 'btn-primary' : 'btn-secondary'} onClick={onSkip}>

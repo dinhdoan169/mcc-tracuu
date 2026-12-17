@@ -34,6 +34,8 @@ export default defineConfig({
         skipWaiting: true,
         clientsClaim: true,
         cleanupOutdatedCaches: true,
+        // Trang SEO (cửa hàng, thẻ) là trang tĩnh riêng, không trả về app khi mở link
+        navigateFallbackDenylist: [/\/cua-hang\//, /\/the\//, /privacy\.html$/, /sitemap\.xml$/, /robots\.txt$/],
         // data.json: ưu tiên tải bản mới; mạng chậm/mất mạng thì dùng bản đã lưu
         runtimeCaching: [{
           urlPattern: ({ url }) => url.pathname.endsWith('/data.json'),
