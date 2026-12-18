@@ -73,7 +73,7 @@ Vào https://appstoreconnect.apple.com → **Apps** → "+" → **New App**, r�
 | Price | Free |
 | Keywords | hoàn tiền,cashback,thẻ tín dụng,MCC,ưu đãi,ngân hàng,credit card |
 
-**Lưu ý:** Apple yêu cầu có cách liên hệ hỗ trợ. Hãy thêm email liên hệ của bạn vào mục "6. Liên hệ" trong `public/privacy.html`.
+**Email hỗ trợ:** dinhdoan.info@gmail.com (đã ghi trong trang chính sách quyền riêng tư).
 
 ### App Privacy (nhãn quyền riêng tư)
 
