@@ -10,3 +10,10 @@ export const GA_ID = 'G-L7T3R6EG54';
 
 // Địa chỉ web của app. App iOS tải dữ liệu mới nhất từ đây mỗi lần mở.
 export const SITE_URL = 'https://cashback.congcutienich.com/';
+
+// Trang app trên App Store
+export const APP_STORE_ID = '6852799089';
+export const APP_STORE_URL = `https://apps.apple.com/vn/app/id${APP_STORE_ID}`;
+
+// Email hỗ trợ hiển thị cho người dùng
+export const SUPPORT_EMAIL = 'dinhdoan.info@gmail.com';

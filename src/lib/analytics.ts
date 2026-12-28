@@ -3,12 +3,13 @@
 import { GA_ID } from '../config';
 import { isStandalone } from './pwa';
 import { isNative } from './native';
+import { isEmbed } from './mode';
 
 type Gtag = (...args: unknown[]) => void;
 declare global { interface Window { dataLayer?: unknown[]; gtag?: Gtag } }
 
 const enabled = !!GA_ID && import.meta.env.PROD && (isNative() || /(^|\.)congcutienich\.com$/.test(location.hostname));
-const mode = () => (isNative() ? 'ios_app' : isStandalone() ? 'installed' : 'browser');
+const mode = () => (isNative() ? 'ios_app' : isEmbed ? 'desktop_demo' : isStandalone() ? 'installed' : 'browser');
 
 // Trong app iOS không dùng được cookie của trình duyệt, nên tự giữ mã người dùng ẩn danh
 function nativeClientId() {
@@ -35,7 +36,8 @@ export function initAnalytics() {
     });
   } else {
     // cookie_domain 'auto' đặt cookie ở congcutienich.com để đo chung mọi subdomain
-    window.gtag('config', GA_ID, { cookie_domain: 'auto' });
+    // Khung dùng thử trên máy tính không tính thêm lượt xem trang (trang ngoài đã tính)
+    window.gtag('config', GA_ID, { cookie_domain: 'auto', send_page_view: !isEmbed });
   }
   const s = document.createElement('script');
   s.async = true;

@@ -13,6 +13,8 @@ import { MerchantSheet } from './screens/MerchantSheet';
 import { CardSheet } from './screens/CardSheet';
 import { InstallScreen } from './screens/InstallScreen';
 import { isStandalone } from './lib/pwa';
+import { isBrowser, isDesktopLanding, isEmbed } from './lib/mode';
+import { DesktopLanding } from './screens/WebLanding';
 import { track } from './lib/analytics';
 
 type SheetItem = { type: 'merchant'; key: string } | { type: 'card'; product: string };
@@ -33,13 +35,19 @@ const deepLink = (() => {
 })();
 
 export default function App() {
+  if (isDesktopLanding) return <DesktopLanding />;
+  return <MainApp />;
+}
+
+function MainApp() {
   const [db, setDb] = useState<Db | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [ownedRaw, setOwnedRaw] = useOwnedCards();
   // Chỉ quyết định một lần lúc mở app, để việc chọn thẻ trong lúc onboarding không thoát màn hình
-  const [onboarding, setOnboarding] = useState(() => ownedRaw === null);
+  // Mở bằng trình duyệt thì vào thẳng màn Tra cứu (kiêm trang giới thiệu), chọn thẻ sau
+  const [onboarding, setOnboarding] = useState(() => ownedRaw === null && !isBrowser && !isEmbed);
   // Mở bằng trình duyệt thì bước đầu là hướng dẫn cài app; mở từ app đã cài thì bỏ qua
-  const [installStep, setInstallStep] = useState(() => ownedRaw === null && !isStandalone() && !deepLink);
+  const [installStep, setInstallStep] = useState(() => onboarding && !isStandalone() && !deepLink);
   const [tab, setTab] = useState<Tab>('search');
   const [sheets, setSheets] = useState<SheetItem[]>([]);
 

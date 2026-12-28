@@ -6,6 +6,8 @@ import { searchEntities } from '../lib/search';
 import { rank, variantsOf } from '../lib/engine';
 import { fmtRate } from '../lib/format';
 import type { Entity } from '../lib/types';
+import { isBrowser } from '../lib/mode';
+import { MobileLanding } from './WebLanding';
 
 /** Màn chính: hình (ví thẻ) trước, ô tìm kiếm ở giữa, số liệu chỉ hiện khi mở chi tiết */
 export function SearchScreen() {
@@ -42,6 +44,9 @@ export function SearchScreen() {
           <p className="subhead" style={{ textAlign: 'center', margin: '6px 12px 20px' }}>
             Gõ tên cửa hàng, app chỉ ra thẻ nào trong ví của bạn hoàn nhiều nhất.
           </p>
+          {!owned.length && (
+            <button className="btn-primary" style={{ marginBottom: 16 }} onClick={() => goTab('wallet')}>Chọn thẻ bạn đang có</button>
+          )}
         </>
       )}
 
@@ -70,6 +75,7 @@ export function SearchScreen() {
               <button key={e.key} className="pill ghost" onClick={() => openMerchant(e.key)}>{e.title}</button>
             ))}
           </div>
+          {isBrowser && <MobileLanding />}
         </>
       )}
 
