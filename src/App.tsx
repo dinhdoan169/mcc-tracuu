@@ -52,7 +52,7 @@ function MainApp() {
   const [sheets, setSheets] = useState<SheetItem[]>([]);
 
   useEffect(() => {
-    loadDb(setDb).then(setDb).catch((e) => setError(String(e)));
+    loadDb(setDb).then(setDb).catch((e) => { setError(String(e)); track('data_error', { message: String(e).slice(0, 90) }); });
   }, []);
 
   const push = useCallback((s: SheetItem) => setSheets((st) => [...st, s]), []);
@@ -95,7 +95,19 @@ function MainApp() {
   if (onboarding && installStep) {
     return <Shell><InstallScreen onSkip={() => { setInstallStep(false); window.scrollTo(0, 0); track('install_skip'); }} /></Shell>;
   }
-  if (error) return <Shell><div className="loading"><p>Không tải được dữ liệu. Kiểm tra mạng rồi thử lại.<br /><small>{error}</small></p></div></Shell>;
+  if (error) {
+    return (
+      <Shell>
+        <div className="loading">
+          <div>
+            <p>Không tải được dữ liệu. Kiểm tra mạng rồi thử lại.<br /><small>{error}</small></p>
+            <button className="btn-primary" style={{ width: 'auto', padding: '0 28px', marginTop: 12 }}
+              onClick={() => { track('data_retry'); window.location.reload(); }}>Thử lại</button>
+          </div>
+        </div>
+      </Shell>
+    );
+  }
   if (!ctx) return <Shell><div className="loading"><div><div className="spinner" />Đang tải dữ liệu…</div></div></Shell>;
 
   // Lần đầu mở app: chọn thẻ

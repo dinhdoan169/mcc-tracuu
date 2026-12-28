@@ -5,10 +5,25 @@ import { buildDb, type Db } from './db';
 
 export { buildDb, type Db };
 
-async function fetchRaw(url: string, init?: RequestInit): Promise<RawData> {
+async function fetchOnce(url: string, init?: RequestInit): Promise<RawData> {
   const res = await fetch(url, init);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return (await res.json()) as RawData;
+}
+
+/** Tải dữ liệu, lỗi mạng thì thử lại tối đa 3 lần (mạng chập chờn, hoặc trình duyệt đang đổi sang bản app mới) */
+async function fetchRaw(url: string, init?: RequestInit): Promise<RawData> {
+  let err: unknown;
+  for (let i = 0; i < 3; i++) {
+    try {
+      // Lần thử lại bỏ qua bộ nhớ đệm của trình duyệt
+      return await fetchOnce(i ? `${url}${url.includes('?') ? '&' : '?'}r=${Date.now()}` : url, i ? { ...init, cache: 'no-store' } : init);
+    } catch (e) {
+      err = e;
+      await new Promise((r) => setTimeout(r, 800 * (i + 1)));
+    }
+  }
+  throw err;
 }
 
 /**
