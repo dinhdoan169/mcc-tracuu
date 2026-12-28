@@ -11,8 +11,6 @@ import { ManageScreen } from './screens/ManageScreen';
 import { SHOW_MANAGE_TAB } from './config';
 import { MerchantSheet } from './screens/MerchantSheet';
 import { CardSheet } from './screens/CardSheet';
-import { InstallScreen } from './screens/InstallScreen';
-import { isStandalone } from './lib/pwa';
 import { isBrowser, isDesktopLanding, isEmbed } from './lib/mode';
 import { DesktopLanding } from './screens/WebLanding';
 import { track } from './lib/analytics';
@@ -46,8 +44,6 @@ function MainApp() {
   // Chỉ quyết định một lần lúc mở app, để việc chọn thẻ trong lúc onboarding không thoát màn hình
   // Mở bằng trình duyệt thì vào thẳng màn Tra cứu (kiêm trang giới thiệu), chọn thẻ sau
   const [onboarding, setOnboarding] = useState(() => ownedRaw === null && !isBrowser && !isEmbed);
-  // Mở bằng trình duyệt thì bước đầu là hướng dẫn cài app; mở từ app đã cài thì bỏ qua
-  const [installStep, setInstallStep] = useState(() => onboarding && !isStandalone() && !deepLink);
   const [tab, setTab] = useState<Tab>('search');
   const [sheets, setSheets] = useState<SheetItem[]>([]);
 
@@ -91,10 +87,6 @@ function MainApp() {
     window.history.replaceState(null, '', window.location.pathname);
   }, [ctx]);
 
-  // Hướng dẫn cài không cần dữ liệu nên hiện ngay, không chờ tải
-  if (onboarding && installStep) {
-    return <Shell><InstallScreen onSkip={() => { setInstallStep(false); window.scrollTo(0, 0); track('install_skip'); }} /></Shell>;
-  }
   if (error) {
     return (
       <Shell>
